@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import AccentControl from "@/components/AccentControl";
 import Card from "@/components/Card";
 import ThemeControl from "@/components/ThemeControl";
 
@@ -79,8 +80,9 @@ export default function SettingsPage() {
         Settings
       </h1>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-cs-gray-dark/75">
-        Your theme works right now and is saved on this device. The rest of
-        this page activates with your account when the Founding 100 opens —{" "}
+        Your theme and accent color work right now and are saved on this
+        device. The rest of this page activates with your account when the
+        Founding 100 opens —{" "}
         <Link
           href="/pricing#founding-100"
           className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy"
@@ -94,7 +96,7 @@ export default function SettingsPage() {
         <Section
           title="Appearance"
           description="How CareerStack looks on this device."
-          badge="Theme is live"
+          badge="Theme & accent are live"
         >
           <p className="mb-3 text-sm font-bold tracking-wide text-cs-navy">
             Theme
@@ -104,20 +106,11 @@ export default function SettingsPage() {
             <p className="text-sm font-bold tracking-wide text-cs-navy">
               Accent color
             </p>
-            <div className="mt-2 flex gap-2" aria-hidden="true">
-              {["#1557B0", "#2563EB", "#0B1F3A", "#F5B301", "#16A34A"].map(
-                (hex) => (
-                  <span
-                    key={hex}
-                    className="h-8 w-8 rounded-full opacity-40"
-                    style={{ backgroundColor: hex }}
-                  />
-                ),
-              )}
-            </div>
-            <p className="mt-2 text-sm text-cs-gray-dark/50">
-              Coming with accounts.
+            <p className="mt-1 mb-3 text-sm text-cs-gray-dark/60">
+              Recolors buttons, links, and highlights across the whole site.
+              Navy headings and certification gold stay as they are.
             </p>
+            <AccentControl />
           </div>
         </Section>
 

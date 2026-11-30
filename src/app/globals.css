@@ -53,7 +53,8 @@ body {
 }
 
 .dark .bg-cs-light {
-  background-color: rgba(37, 99, 235, 0.18);
+  /* Derives from the current accent so dark tints follow the accent. */
+  background-color: color-mix(in srgb, var(--color-cs-blue) 22%, transparent);
 }
 
 .dark .bg-cs-gray-light {

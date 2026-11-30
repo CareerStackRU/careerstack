@@ -20,7 +20,7 @@ export default function Home() {
     <>
       {/* Hero — the hook */}
       <section className="bg-gradient-to-b from-cs-light to-white">
-        <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-20 text-center sm:px-6">
+        <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-20 pb-10 text-center sm:px-6">
           <p className="text-sm font-bold tracking-[0.18em] text-cs-blue uppercase">
             Learn. Build. Prove.
           </p>
