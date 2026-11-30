@@ -123,11 +123,7 @@ export default function Home() {
             <Button href="/supply-chain" size="lg">
               Start your first project
             </Button>
-            <Button
-              href="/supply-chain/certifications/supply-chain-fundamentals"
-              variant="secondary"
-              size="lg"
-            >
+            <Button href="/supply-chain#certifications" variant="secondary" size="lg">
               Explore certifications
             </Button>
           </div>

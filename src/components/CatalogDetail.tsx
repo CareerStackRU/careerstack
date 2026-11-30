@@ -24,7 +24,7 @@ export default function CatalogDetail({
     <div className="mx-auto w-full max-w-4xl px-4 py-14 sm:px-6">
       <nav aria-label="Breadcrumb">
         <Link
-          href="/supply-chain"
+          href={isProject ? "/supply-chain#projects" : "/supply-chain#certifications"}
           className="text-sm font-semibold text-cs-blue hover:text-cs-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
         >
           ← Back to the Supply Chain hub

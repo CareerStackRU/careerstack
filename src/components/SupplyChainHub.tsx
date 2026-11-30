@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Button from "./Button";
 import CatalogCard from "./CatalogCard";
 import CertProjectsToggle, { type CatalogMode } from "./CertProjectsToggle";
@@ -21,6 +21,25 @@ export default function SupplyChainHub() {
   const [mode, setMode] = useState<CatalogMode>("projects");
   const items = mode === "certifications" ? certifications : projects;
 
+  // Deep-link support: /supply-chain#certifications (or a detail page's
+  // back link) must LAND on Certifications, not silently default to
+  // Projects — arriving somewhere other than where you tapped is a bug.
+  useEffect(() => {
+    if (window.location.hash === "#certifications") {
+      setMode("certifications");
+    }
+  }, []);
+
+  const handleChange = (next: CatalogMode) => {
+    setMode(next);
+    // Keep the URL in sync without navigating, so refresh/share keeps mode.
+    window.history.replaceState(
+      null,
+      "",
+      next === "certifications" ? "#certifications" : "#projects",
+    );
+  };
+
   return (
     <section id="catalog" className="mx-auto w-full max-w-4xl px-4 py-16 sm:px-6">
       <div className="flex flex-col items-center text-center">
@@ -31,7 +50,7 @@ export default function SupplyChainHub() {
           Choose how you want to grow your skills.
         </p>
         <div className="mt-8 flex w-full justify-center">
-          <CertProjectsToggle value={mode} onChange={setMode} />
+          <CertProjectsToggle value={mode} onChange={handleChange} />
         </div>
       </div>
 
