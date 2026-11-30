@@ -1,28 +1,16 @@
 import Card from "./Card";
-import { AwardIcon, TruckIcon, UserIcon } from "./icons";
 
 /**
  * Homepage "why it matters" section from the founder's Nov 30 sketch:
  * a visual on the left, text explaining the importance of projects and
  * certifications on the right.
  *
- * HONESTY NOTE: the founder sketched "a screenshot of a LinkedIn comment
- * about the importance of projects." We do NOT fabricate social proof —
- * no invented person, quote, or LinkedIn screenshot. The visual is our
- * own clearly-labeled example portfolio card instead. Swap in a real
- * screenshot/quote only when a real one exists (with permission).
+ * The visual is a REAL attributed quote (founder's pick, Nov 30):
+ * Chike Aguh, former Chief Innovation Officer at the U.S. Department of
+ * Labor, quoted in Salesforce's "The death of the resume" — linked as
+ * the source. It is styled as an editorial pull-quote, NOT dressed up
+ * as a screenshot or social post.
  */
-const exampleProjects = [
-  {
-    title: "Inventory Optimization",
-    line: "Analyzed real inventory data to reduce holding costs.",
-  },
-  {
-    title: "Procurement Spend Analysis",
-    line: "Found cost-saving patterns in real company spend data.",
-  },
-];
-
 const points = [
   "Recruiters skim a resume in seconds. A transcript tells them you passed — finished projects give them something real to land on.",
   "Projects become your interview stories: the dataset you worked, the decision you made, the result you can point to.",
@@ -36,66 +24,50 @@ export default function ImportanceSection() {
       className="mx-auto w-full max-w-6xl px-4 pt-20 sm:px-6"
     >
       <div className="grid items-center gap-10 md:grid-cols-2">
-        {/* Visual: example portfolio (our own mock, labeled as an example) */}
+        {/* Visual: the Aguh pull-quote */}
         <div>
-          <Card className="overflow-hidden p-0 shadow-lg">
-            <div className="flex items-center gap-3 bg-cs-navy px-6 py-4">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white">
-                <UserIcon className="h-6 w-6" />
+          <Card className="p-8 shadow-lg">
+            <span
+              aria-hidden="true"
+              className="text-6xl leading-none font-extrabold text-cs-blue"
+            >
+              &ldquo;
+            </span>
+            <blockquote className="-mt-4">
+              <p className="text-2xl leading-snug font-bold text-cs-navy">
+                Instead of showing me your resume, show me the work
+                you&rsquo;ve done, things you&rsquo;ve built. It&rsquo;s the
+                portfolio model.
+              </p>
+            </blockquote>
+            <div className="mt-6 flex items-center gap-3">
+              <span
+                aria-hidden="true"
+                className="flex h-11 w-11 items-center justify-center rounded-full bg-cs-navy text-sm font-extrabold text-white"
+              >
+                CA
               </span>
               <span>
-                <span className="block font-bold text-white">
-                  Supply Chain Student
+                <span className="block font-bold text-cs-navy">
+                  Chike Aguh
                 </span>
-                <span className="block text-sm text-white/70">
-                  Rutgers Business School · Portfolio
+                <span className="block text-sm text-cs-gray-dark/60">
+                  Former Chief Innovation Officer, U.S. Department of Labor
                 </span>
               </span>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
-                Projects
-              </p>
-              <div className="mt-3 flex flex-col gap-3">
-                {exampleProjects.map((p) => (
-                  <div key={p.title} className="flex items-start gap-3">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cs-light text-cs-blue">
-                      <TruckIcon className="h-5 w-5" />
-                    </span>
-                    <span className="min-w-0">
-                      <span className="flex flex-wrap items-center gap-2 font-bold text-cs-navy">
-                        {p.title}
-                        <span className="rounded-full bg-cs-light px-2 py-0.5 text-[11px] font-bold text-cs-blue">
-                          Real dataset
-                        </span>
-                      </span>
-                      <span className="block text-sm text-cs-gray-dark/70">
-                        {p.line}
-                      </span>
-                    </span>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-5 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
-                Certifications
-              </p>
-              <div className="mt-3 flex items-center gap-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cs-light text-cs-gold">
-                  <AwardIcon className="h-5 w-5" />
-                </span>
-                <span className="font-bold text-cs-navy">
-                  Supply Chain Fundamentals
-                  <span className="block text-sm font-normal text-cs-gray-dark/70">
-                    Verified CareerStack certificate
-                  </span>
-                </span>
-              </div>
-            </div>
+            <p className="mt-5 text-sm text-cs-gray-dark/50">
+              Quoted in{" "}
+              <a
+                href="https://www.salesforce.com/blog/death-of-resume/?bc=OTH"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
+              >
+                &ldquo;The death of the resume&rdquo; — Salesforce
+              </a>
+            </p>
           </Card>
-          <p className="mt-3 text-center text-sm text-cs-gray-dark/50">
-            An example portfolio — the kind every CareerStack student
-            graduates with.
-          </p>
         </div>
 
         {/* Text: why projects and certifications matter */}
