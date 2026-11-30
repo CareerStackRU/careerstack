@@ -7,7 +7,7 @@ import ToggleDemo from "@/components/ToggleDemo";
 import { certifications, projects } from "@/data/catalog";
 
 export const metadata: Metadata = {
-  title: "CareerStack — Design System",
+  title: "Design System",
   description: "CareerStack brand tokens and component reference.",
 };
 

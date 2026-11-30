@@ -4,40 +4,33 @@ import { useState } from "react";
 import Link from "next/link";
 import Logo from "./Logo";
 import { buttonClasses } from "./Button";
-import { CloseIcon, MenuIcon, UserIcon } from "./icons";
+import { CloseIcon, MenuIcon } from "./icons";
 
 /**
  * Header — founder requirement: logo top-left, links home, on every page.
  *
- * DEVIATION FROM SKETCHES (founder-approved partner call, Nov 21 2026):
- * the sketches are hamburger-only. On desktop (md+) we instead show a real
- * inline top nav (Home, Certifications, Projects, Portfolio, Pricing) plus a
- * Log In / Sign Up button, because hiding the product behind a hamburger on
- * desktop hurts discoverability. The secondary/account items live in an
- * "Account" dropdown on desktop (no duplication of the primary nav) and in
- * the hamburger menu on mobile.
+ * Desktop shows an inline top nav (a partner call carried from Chunk 1:
+ * hiding the product behind a hamburger on desktop hurts discoverability).
+ * Chunk 2 wired the nav to the real public routes. The Chunk 1 "Account"
+ * dropdown was removed: its destinations (account, billing, help, news)
+ * do not exist yet, and dead links on a live site break trust. Accounts
+ * arrive in a later chunk; until then the Log In / Sign Up button points
+ * at the Founding 100 section of /pricing, honestly labeled by context.
  */
 
 const primaryNav = [
   { label: "Home", href: "/" },
-  { label: "Certifications", href: "/#catalog" },
-  { label: "Projects", href: "/#catalog" },
-  { label: "Portfolio", href: "/portfolio" },
+  { label: "Supply Chain", href: "/supply-chain" },
   { label: "Pricing", href: "/pricing" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
-const accountNav = [
-  { label: "My Account", href: "/account" },
-  { label: "My Progress", href: "/progress" },
-  { label: "Billing", href: "/billing" },
-  { label: "Help Center", href: "/help" },
-  { label: "Contact Us", href: "/contact" },
-  { label: "News", href: "/news" },
-];
+/** Accounts launch in a later chunk — this is where joining happens until then. */
+export const JOIN_HREF = "/pricing#founding-100";
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [accountOpen, setAccountOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-40 border-b border-cs-gray-light bg-white/95 backdrop-blur">
@@ -50,7 +43,7 @@ export default function Header() {
             <Link
               key={item.label}
               href={item.href}
-              className="rounded-lg px-3 py-2 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light hover:text-cs-blue"
+              className="rounded-lg px-3 py-2 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light hover:text-cs-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
             >
               {item.label}
             </Link>
@@ -58,40 +51,8 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          {/* Desktop account dropdown (secondary items only) */}
-          <div className="relative hidden md:block">
-            <button
-              type="button"
-              onClick={() => setAccountOpen((v) => !v)}
-              aria-expanded={accountOpen}
-              aria-haspopup="menu"
-              className="inline-flex items-center gap-2 rounded-lg px-3 py-2 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light"
-            >
-              <UserIcon className="h-5 w-5" />
-              Account
-            </button>
-            {accountOpen && (
-              <div
-                role="menu"
-                className="absolute right-0 top-full mt-2 w-52 rounded-xl border border-cs-gray-light bg-white py-2 shadow-lg"
-              >
-                {accountNav.map((item) => (
-                  <Link
-                    key={item.label}
-                    href={item.href}
-                    role="menuitem"
-                    onClick={() => setAccountOpen(false)}
-                    className="block px-4 py-2 text-sm font-medium text-cs-gray-dark transition-colors hover:bg-cs-light hover:text-cs-blue"
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
-
           <Link
-            href="/login"
+            href={JOIN_HREF}
             className={`${buttonClasses("primary", "md")} hidden md:inline-flex`}
           >
             Log In / Sign Up
@@ -103,7 +64,7 @@ export default function Header() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            className="inline-flex items-center justify-center rounded-lg p-2 text-cs-navy transition-colors hover:bg-cs-light md:hidden"
+            className="inline-flex items-center justify-center rounded-lg p-2 text-cs-navy transition-colors hover:bg-cs-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue md:hidden"
           >
             {mobileOpen ? (
               <CloseIcon className="h-6 w-6" />
@@ -114,14 +75,14 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile menu — full nav from the sketches */}
+      {/* Mobile menu */}
       {mobileOpen && (
         <nav
           aria-label="Mobile"
           className="border-t border-cs-gray-light bg-white px-4 py-3 md:hidden"
         >
           <ul className="flex flex-col">
-            {[...primaryNav, ...accountNav].map((item) => (
+            {primaryNav.map((item) => (
               <li key={item.label}>
                 <Link
                   href={item.href}
@@ -134,7 +95,7 @@ export default function Header() {
             ))}
             <li className="mt-2 px-3 pb-2">
               <Link
-                href="/login"
+                href={JOIN_HREF}
                 onClick={() => setMobileOpen(false)}
                 className={`${buttonClasses("primary", "md")} w-full`}
               >

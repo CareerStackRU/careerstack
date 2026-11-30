@@ -3,23 +3,25 @@ import Logo from "./Logo";
 
 const quickLinks = [
   { label: "Home", href: "/" },
-  { label: "Certifications", href: "/#catalog" },
-  { label: "Projects", href: "/#catalog" },
-  { label: "Portfolio", href: "/portfolio" },
-];
-
-const resources = [
-  { label: "Help Center", href: "/help" },
-  { label: "News", href: "/news" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "Supply Chain", href: "/supply-chain" },
   { label: "Pricing", href: "/pricing" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
+const legal = [
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Terms of Service", href: "/terms" },
+];
+
+/**
+ * Only social accounts that actually exist are linked (Chunk 2 honesty
+ * pass): Instagram @career_stack is real. LinkedIn, X, and YouTube are
+ * planned and get added here when the accounts exist — the Chunk 1
+ * placeholders pointed at the platforms' homepages.
+ */
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com" },
   { label: "Instagram", href: "https://www.instagram.com/career_stack/" },
-  { label: "X", href: "https://x.com" },
-  { label: "YouTube", href: "https://www.youtube.com" },
 ];
 
 export default function Footer() {
@@ -52,12 +54,12 @@ export default function Footer() {
           </ul>
         </nav>
 
-        <nav aria-label="Resources">
+        <nav aria-label="Legal">
           <h3 className="text-sm font-bold tracking-wide text-cs-navy">
-            Resources
+            Legal
           </h3>
           <ul className="mt-3 space-y-2">
-            {resources.map((item) => (
+            {legal.map((item) => (
               <li key={item.label}>
                 <Link
                   href={item.href}
@@ -88,6 +90,9 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <p className="mt-3 text-sm text-cs-gray-dark/60">
+            @career_stack — launch updates and the Founding 100 announcement.
+          </p>
         </div>
       </div>
 

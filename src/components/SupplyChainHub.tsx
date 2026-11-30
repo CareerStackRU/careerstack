@@ -4,7 +4,12 @@ import { useState } from "react";
 import Button from "./Button";
 import CatalogCard from "./CatalogCard";
 import CertProjectsToggle, { type CatalogMode } from "./CertProjectsToggle";
-import { certifications, projects } from "@/data/catalog";
+import {
+  certificationHref,
+  certifications,
+  projectHref,
+  projects,
+} from "@/data/catalog";
 
 /**
  * Supply Chain hub section from the sketches: heading, the
@@ -42,7 +47,15 @@ export default function SupplyChainHub() {
 
         <div className="mt-6 flex flex-col gap-4">
           {items.map((item) => (
-            <CatalogCard key={item.title} item={item} />
+            <CatalogCard
+              key={item.title}
+              item={item}
+              href={
+                mode === "certifications"
+                  ? certificationHref(item)
+                  : projectHref(item)
+              }
+            />
           ))}
         </div>
 
@@ -60,12 +73,12 @@ export default function SupplyChainHub() {
 
         <div className="mt-8 text-center">
           {mode === "projects" ? (
-            <Button href="/login" size="lg">
-              Start your first project
+            <Button href="/pricing#founding-100" size="lg">
+              Join the Founding 100
             </Button>
           ) : (
-            <Button href="/login" variant="gold" size="lg">
-              Explore certifications
+            <Button href="/pricing#founding-100" variant="gold" size="lg">
+              Join the Founding 100
             </Button>
           )}
         </div>

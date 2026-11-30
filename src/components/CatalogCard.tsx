@@ -1,10 +1,19 @@
 import type { ReactNode } from "react";
+import Link from "next/link";
 import Card from "./Card";
 import DifficultyStars from "./DifficultyStars";
 import { ChevronRightIcon } from "./icons";
 
+export type RoadmapStep = {
+  title: string;
+  kind: "Lesson" | "Video" | "Quiz" | "Final test" | "Check-in";
+  detail: string;
+};
+
 export type CatalogItem = {
   title: string;
+  /** URL segment for the detail page, e.g. "inventory-optimization". */
+  slug: string;
   /** Two short description lines, rendered as bullets like the sketches. */
   description: string[];
   /** 0–5 */
@@ -12,12 +21,34 @@ export type CatalogItem = {
   icon: ReactNode;
   /** Optional badge, e.g. "Real dataset" on projects. */
   badge?: string;
+  /** Detail page: one-paragraph overview. */
+  overview: string;
+  /**
+   * Detail page bullets — "What you'll do" for projects,
+   * "What you'll learn" for certifications.
+   */
+  highlights: string[];
+  /** Projects only: honest note about where the dataset comes from. */
+  datasetNote?: string;
+  /** Certifications only: ordered roadmap; steps unlock in order. */
+  roadmap?: RoadmapStep[];
 };
 
 /** Row card used for both certifications and projects in the hub lists. */
-export default function CatalogCard({ item }: { item: CatalogItem }) {
-  return (
-    <Card className="flex items-center gap-4 p-5 transition-shadow hover:shadow-md sm:gap-5 sm:p-6">
+export default function CatalogCard({
+  item,
+  href,
+}: {
+  item: CatalogItem;
+  /** When set, the whole card links to the item's detail page. */
+  href?: string;
+}) {
+  const card = (
+    <Card
+      className={`flex items-center gap-4 p-5 transition-shadow hover:shadow-md sm:gap-5 sm:p-6 ${
+        href ? "group-hover:shadow-md" : ""
+      }`}
+    >
       <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-cs-light text-cs-blue sm:h-16 sm:w-16">
         {item.icon}
       </span>
@@ -53,4 +84,17 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
       <ChevronRightIcon className="h-5 w-5 shrink-0 text-cs-bright" />
     </Card>
   );
+
+  if (href) {
+    return (
+      <Link
+        href={href}
+        aria-label={`${item.title} — view details`}
+        className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
+      >
+        {card}
+      </Link>
+    );
+  }
+  return card;
 }
