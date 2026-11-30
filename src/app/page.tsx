@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Button from "@/components/Button";
 import Card from "@/components/Card";
-import SupplyChainHub from "@/components/SupplyChainHub";
+import MajorsCarousel from "@/components/MajorsCarousel";
 import {
-  CalculatorIcon,
   CartIcon,
   ChartIcon,
   ClipboardListIcon,
@@ -29,32 +27,6 @@ const steps = [
   {
     title: "Prove",
     line: "A portfolio of finished work and verifiable certificates you can link on your resume and LinkedIn.",
-  },
-];
-
-/**
- * Majors from the founder's home sketch. Supply Chain is the live launch
- * major; Finance and Accounting are honestly badged "Coming soon" and are
- * not links — nothing to click into yet.
- */
-const majors = [
-  {
-    name: "Finance",
-    line: "Projects and certifications for finance students are in the works.",
-    icon: <ChartIcon className="h-8 w-8" />,
-    live: false,
-  },
-  {
-    name: "Supply Chain",
-    line: "The launch major — real-dataset projects and certifications, live now.",
-    icon: <TruckIcon className="h-8 w-8" />,
-    live: true,
-  },
-  {
-    name: "Accounting",
-    line: "Projects and certifications for accounting students are in the works.",
-    icon: <CalculatorIcon className="h-8 w-8" />,
-    live: false,
   },
 ];
 
@@ -130,67 +102,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Majors showcase (home sketch carousel, as a responsive showcase) */}
-      <section
-        aria-labelledby="majors-heading"
-        className="mx-auto w-full max-w-6xl px-4 pt-16 sm:px-6"
-      >
-        <h2
-          id="majors-heading"
-          className="text-center text-3xl font-extrabold tracking-tight text-cs-navy"
-        >
-          Pick your major
-        </h2>
-        <p className="mx-auto mt-2 max-w-xl text-center text-lg text-cs-gray-dark/70">
-          CareerStack launches with Supply Chain. More business majors follow.
-        </p>
-        <div className="mt-8 grid gap-4 md:grid-cols-3">
-          {majors.map((major) => {
-            const content = (
-              <Card
-                className={`flex h-full flex-col items-center p-6 text-center ${
-                  major.live
-                    ? "border-cs-blue shadow-md ring-1 ring-cs-blue"
-                    : ""
-                }`}
-              >
-                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-cs-light text-cs-blue">
-                  {major.icon}
-                </span>
-                <h3 className="mt-3 text-xl font-bold text-cs-navy">
-                  {major.name}
-                </h3>
-                <p className="mt-2 flex-1 text-[15px] leading-relaxed text-cs-gray-dark/70">
-                  {major.line}
-                </p>
-                <span
-                  className={`mt-4 rounded-full px-3 py-1 text-xs font-bold ${
-                    major.live
-                      ? "bg-cs-blue text-white"
-                      : "bg-cs-gray-light text-cs-gray-dark/60"
-                  }`}
-                >
-                  {major.live ? "Live now" : "Coming soon"}
-                </span>
-              </Card>
-            );
-            return major.live ? (
-              <Link
-                key={major.name}
-                href="/supply-chain"
-                aria-label="Supply Chain hub — live now"
-                className="order-first block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue md:order-none"
-              >
-                {content}
-              </Link>
-            ) : (
-              <div key={major.name} aria-disabled="true">
-                {content}
-              </div>
-            );
-          })}
-        </div>
-      </section>
+      {/* Major picker — the homepage hooks and routes; catalogs live on each major's own page */}
+      <MajorsCarousel />
 
       {/* How it works */}
       <section className="mx-auto w-full max-w-6xl px-4 pt-16 sm:px-6">
@@ -248,9 +161,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      {/* Supply Chain hub (toggle + catalog) */}
-      <SupplyChainHub />
 
       {/* Recent in Business — honest pre-launch preview, no fabricated news */}
       <section

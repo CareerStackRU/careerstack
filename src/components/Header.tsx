@@ -1,56 +1,156 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import { buttonClasses } from "./Button";
-import { CloseIcon, MenuIcon } from "./icons";
+import {
+  CalculatorIcon,
+  ChartIcon,
+  ChevronRightIcon,
+  CloseIcon,
+  MenuIcon,
+  TruckIcon,
+} from "./icons";
 
 /**
  * Header — founder requirement: logo top-left, links home, on every page.
  *
- * Desktop shows an inline top nav (a partner call carried from Chunk 1:
- * hiding the product behind a hamburger on desktop hurts discoverability).
- * Chunk 2 wired the nav to the real public routes. The Chunk 1 "Account"
- * dropdown was removed: its destinations (account, billing, help, news)
- * do not exist yet, and dead links on a live site break trust. Accounts
- * arrive in a later chunk; until then the Log In / Sign Up button points
- * at the Founding 100 section of /pricing, honestly labeled by context.
+ * Founder direction (Nov 30, 2026): the top nav does NOT list individual
+ * majors or utility pages. CareerStack has multiple majors, so the header
+ * carries one "Majors" picker — the nav form of the homepage carousel —
+ * and each major lives on its own page. Pricing / About / Contact live in
+ * the footer until they earn a top spot (Pricing returns when payments
+ * launch). Accounts arrive in a later chunk; until then the Log In /
+ * Sign Up button points at the Founding 100 section of /pricing.
  */
 
-const primaryNav = [
-  { label: "Home", href: "/" },
-  { label: "Supply Chain", href: "/supply-chain" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+export const JOIN_HREF = "/pricing#founding-100";
+
+const majorItems = [
+  {
+    name: "Supply Chain",
+    line: "Projects & certifications",
+    icon: <TruckIcon className="h-6 w-6" />,
+    live: true,
+    href: "/supply-chain" as string | null,
+  },
+  {
+    name: "Finance",
+    line: "Projects & certifications",
+    icon: <ChartIcon className="h-6 w-6" />,
+    live: false,
+    href: null as string | null,
+  },
+  {
+    name: "Accounting",
+    line: "Projects & certifications",
+    icon: <CalculatorIcon className="h-6 w-6" />,
+    live: false,
+    href: null as string | null,
+  },
 ];
 
-/** Accounts launch in a later chunk — this is where joining happens until then. */
-export const JOIN_HREF = "/pricing#founding-100";
+function MajorRow({
+  item,
+  onNavigate,
+}: {
+  item: (typeof majorItems)[number];
+  onNavigate?: () => void;
+}) {
+  const inner = (
+    <>
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-cs-light text-cs-blue">
+        {item.icon}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-[15px] font-bold text-cs-navy">
+          {item.name}
+        </span>
+        <span className="block text-sm text-cs-gray-dark/60">{item.line}</span>
+      </span>
+      <span
+        className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
+          item.live
+            ? "bg-cs-blue text-white"
+            : "bg-cs-gray-light text-cs-gray-dark/60"
+        }`}
+      >
+        {item.live ? "Live now" : "Coming soon"}
+      </span>
+    </>
+  );
+  const classes =
+    "flex items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors";
+  return item.live && item.href ? (
+    <Link
+      href={item.href}
+      onClick={onNavigate}
+      className={`${classes} hover:bg-cs-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue`}
+    >
+      {inner}
+    </Link>
+  ) : (
+    <div aria-disabled="true" className={`${classes} opacity-70`}>
+      {inner}
+    </div>
+  );
+}
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [majorsOpen, setMajorsOpen] = useState(false);
+  const pathname = usePathname();
+
+  // Any navigation closes both menus.
+  useEffect(() => {
+    setMobileOpen(false);
+    setMajorsOpen(false);
+  }, [pathname]);
 
   return (
     <header className="sticky top-0 z-40 border-b border-cs-gray-light bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-[72px] w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo />
 
-        {/* Desktop inline nav */}
-        <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
-          {primaryNav.map((item) => (
-            <Link
-              key={item.label}
-              href={item.href}
-              className="rounded-lg px-3 py-2 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light hover:text-cs-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
-            >
-              {item.label}
-            </Link>
-          ))}
-        </nav>
-
         <div className="flex items-center gap-2">
+          {/* Majors picker (desktop) */}
+          <div className="relative hidden md:block">
+            <button
+              type="button"
+              onClick={() => setMajorsOpen((v) => !v)}
+              aria-expanded={majorsOpen}
+              aria-haspopup="true"
+              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light hover:text-cs-blue focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
+            >
+              Majors
+              <ChevronRightIcon
+                className={`h-4 w-4 transition-transform ${majorsOpen ? "-rotate-90" : "rotate-90"}`}
+              />
+            </button>
+            {majorsOpen && (
+              <>
+                <button
+                  type="button"
+                  aria-hidden="true"
+                  tabIndex={-1}
+                  onClick={() => setMajorsOpen(false)}
+                  className="fixed inset-0 z-10 cursor-default"
+                />
+                <div className="absolute right-0 z-20 mt-2 w-80 rounded-2xl border border-cs-gray-light bg-white p-2 shadow-lg">
+                  {majorItems.map((item) => (
+                    <MajorRow
+                      key={item.name}
+                      item={item}
+                      onNavigate={() => setMajorsOpen(false)}
+                    />
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+
           <Link
             href={JOIN_HREF}
             className={`${buttonClasses("primary", "md")} hidden md:inline-flex`}
@@ -75,34 +175,33 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile menu */}
+      {/* Mobile menu: the majors picker + join */}
       {mobileOpen && (
         <nav
           aria-label="Mobile"
           className="border-t border-cs-gray-light bg-white px-4 py-3 md:hidden"
         >
-          <ul className="flex flex-col">
-            {primaryNav.map((item) => (
-              <li key={item.label}>
-                <Link
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg px-3 py-2.5 text-[15px] font-semibold text-cs-navy transition-colors hover:bg-cs-light"
-                >
-                  {item.label}
-                </Link>
-              </li>
+          <p className="px-3 pt-1 pb-2 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
+            Majors
+          </p>
+          <div className="flex flex-col">
+            {majorItems.map((item) => (
+              <MajorRow
+                key={item.name}
+                item={item}
+                onNavigate={() => setMobileOpen(false)}
+              />
             ))}
-            <li className="mt-2 px-3 pb-2">
-              <Link
-                href={JOIN_HREF}
-                onClick={() => setMobileOpen(false)}
-                className={`${buttonClasses("primary", "md")} w-full`}
-              >
-                Log In / Sign Up
-              </Link>
-            </li>
-          </ul>
+          </div>
+          <div className="mt-3 px-3 pb-2">
+            <Link
+              href={JOIN_HREF}
+              onClick={() => setMobileOpen(false)}
+              className={`${buttonClasses("primary", "md")} w-full`}
+            >
+              Log In / Sign Up
+            </Link>
+          </div>
         </nav>
       )}
     </header>
