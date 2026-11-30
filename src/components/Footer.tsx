@@ -96,8 +96,17 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-cs-gray-light py-5 text-center text-sm text-cs-gray-dark/60">
-        © CareerStack. All rights reserved.
+      <div className="border-t border-cs-gray-light py-5">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-2 px-4 text-sm text-cs-gray-dark/60 sm:flex-row sm:px-6">
+          <p>© CareerStack. All rights reserved.</p>
+          {/* Founder (Nov 30, 2026): an application link at the very bottom. */}
+          <Link
+            href="/pricing#founding-100"
+            className="font-semibold text-cs-blue transition-colors hover:text-cs-navy"
+          >
+            Apply for the Founding 100 →
+          </Link>
+        </div>
       </div>
     </footer>
   );

@@ -53,10 +53,19 @@ export default function CatalogDetail({
                 {item.badge}
               </span>
             )}
-            <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
-              Difficulty
-              <DifficultyStars value={item.difficulty} />
-            </span>
+            {item.levelLabel ? (
+              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
+                Level
+                <span className="rounded-full bg-cs-gold/15 px-3 py-1 text-sm font-bold text-cs-navy">
+                  {item.levelLabel}
+                </span>
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
+                Difficulty
+                <DifficultyStars value={item.difficulty} />
+              </span>
+            )}
           </div>
         </div>
       </div>

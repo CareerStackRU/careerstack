@@ -17,8 +17,8 @@ export default function AIBubble() {
         <div className="w-72 rounded-2xl border border-cs-gray-light bg-white p-4 shadow-xl">
           <p className="text-sm font-bold text-cs-navy">CareerStack AI</p>
           <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/70">
-            Your AI study and project assistant is on the roadmap — it arrives
-            in a later release, once courses and projects are live.
+            Not available for now — the AI assistant arrives in a later
+            release, once projects and courses are live.
           </p>
         </div>
       )}

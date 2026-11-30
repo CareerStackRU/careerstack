@@ -18,6 +18,13 @@ export type CatalogItem = {
   description: string[];
   /** 0–5 */
   difficulty: number;
+  /**
+   * Certifications only: a level word ("Beginner" / "Intermediate" /
+   * "Advanced") shown instead of difficulty stars, so switching between
+   * Projects and Certifications reads as clearly different (founder,
+   * Nov 30, 2026).
+   */
+  levelLabel?: string;
   icon: ReactNode;
   /** Optional badge, e.g. "Real dataset" on projects. */
   badge?: string;
@@ -74,12 +81,23 @@ export default function CatalogCard({
         </span>
       </span>
 
-      <span className="hidden shrink-0 flex-col items-end gap-1 sm:flex">
-        <span className="text-xs font-medium text-cs-gray-dark/50">
-          Difficulty
+      {item.levelLabel ? (
+        <span className="hidden shrink-0 flex-col items-end gap-1 sm:flex">
+          <span className="text-xs font-medium text-cs-gray-dark/50">
+            Level
+          </span>
+          <span className="rounded-full bg-cs-gold/15 px-3 py-1 text-sm font-bold text-cs-navy">
+            {item.levelLabel}
+          </span>
         </span>
-        <DifficultyStars value={item.difficulty} />
-      </span>
+      ) : (
+        <span className="hidden shrink-0 flex-col items-end gap-1 sm:flex">
+          <span className="text-xs font-medium text-cs-gray-dark/50">
+            Difficulty
+          </span>
+          <DifficultyStars value={item.difficulty} />
+        </span>
+      )}
 
       <ChevronRightIcon className="h-5 w-5 shrink-0 text-cs-bright" />
     </Card>

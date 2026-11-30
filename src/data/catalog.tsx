@@ -27,7 +27,8 @@ export const certifications: CatalogItem[] = [
       "Learn the core principles of supply chain management,",
       "from planning to delivery.",
     ],
-    difficulty: 3,
+    difficulty: 1,
+    levelLabel: "Beginner",
     icon: <TruckIcon className={iconClass} />,
     overview:
       "The starting point for the Supply Chain track. Supply Chain Fundamentals walks the full flow of a supply chain — planning, sourcing, inventory, logistics, and delivery — in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
@@ -101,7 +102,8 @@ export const certifications: CatalogItem[] = [
       "Master inventory tracking, control methods,",
       "and optimization strategies.",
     ],
-    difficulty: 2,
+    difficulty: 3,
+    levelLabel: "Intermediate",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
       "A focused certification on the discipline behind the Inventory Optimization project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions — how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
@@ -154,6 +156,7 @@ export const certifications: CatalogItem[] = [
       "and distribution strategies.",
     ],
     difficulty: 4,
+    levelLabel: "Advanced",
     icon: <GlobeIcon className={iconClass} />,
     overview:
       "The most advanced certification in the Supply Chain track. Logistics & Distribution covers how products physically move — transportation modes, warehouse and distribution center roles, and the network design choices that trade cost against speed and service. Best taken after Supply Chain Fundamentals.",
@@ -252,7 +255,7 @@ export const projects: CatalogItem[] = [
       "Design an efficient logistics network to minimize",
       "transportation costs and improve service levels.",
     ],
-    difficulty: 4,
+    difficulty: 5,
     badge: "Real dataset",
     icon: <NetworkIcon className={iconClass} />,
     overview:

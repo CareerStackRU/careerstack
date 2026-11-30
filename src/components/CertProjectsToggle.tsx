@@ -5,8 +5,9 @@ import { AwardIcon, BriefcaseIcon } from "./icons";
 export type CatalogMode = "certifications" | "projects";
 
 /**
- * Certifications / Projects switch from the Supply Chain hub sketches.
- * Certifications active state is gold; Projects active state is blue.
+ * Projects / Certifications switch on the Supply Chain hub.
+ * Founder direction (Nov 30, 2026): Projects on the LEFT, Certifications
+ * on the RIGHT. Projects active state is blue; Certifications gold.
  */
 export default function CertProjectsToggle({
   value,
@@ -22,16 +23,16 @@ export default function CertProjectsToggle({
     activeClasses: string;
   }[] = [
     {
-      mode: "certifications",
-      label: "Certifications",
-      icon: AwardIcon,
-      activeClasses: "bg-cs-gold text-cs-navy shadow-sm",
-    },
-    {
       mode: "projects",
       label: "Projects",
       icon: BriefcaseIcon,
       activeClasses: "bg-cs-blue text-white shadow-sm",
+    },
+    {
+      mode: "certifications",
+      label: "Certifications",
+      icon: AwardIcon,
+      activeClasses: "bg-cs-gold text-cs-navy shadow-sm",
     },
   ];
 
