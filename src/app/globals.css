@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* Manual dark mode: driven by a .dark class on <html>, set by the
+   Settings theme control (and a no-flash init script in the layout). */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   /* CareerStack brand tokens (Brand Identity v1) */
   --color-cs-blue: #1557b0; /* CareerStack Blue — primary */
@@ -18,4 +22,48 @@ body {
   background: #ffffff;
   color: var(--color-cs-gray-dark);
   font-family: var(--font-sans);
+}
+
+/*
+ * Dark theme (v1) — token flip. The site is built from a small palette
+ * (white surfaces, cs-navy headings, cs-gray-dark body text, cs-light
+ * tints, cs-gray-light borders), so remapping those utilities under
+ * .dark flips the whole site coherently. Component-level dark: variants
+ * can refine individual spots later.
+ */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background: #081527;
+  color: rgba(234, 242, 255, 0.85);
+}
+
+.dark [class*="bg-white"]:not([class*="bg-white/"]) {
+  background-color: #0e1e38;
+}
+
+.dark .text-cs-navy {
+  color: #eaf2ff;
+}
+
+.dark .bg-cs-navy {
+  background-color: #14335f;
+}
+
+.dark .bg-cs-light {
+  background-color: rgba(37, 99, 235, 0.18);
+}
+
+.dark .bg-cs-gray-light {
+  background-color: rgba(234, 242, 255, 0.08);
+}
+
+.dark .border-cs-gray-light {
+  border-color: rgba(234, 242, 255, 0.14);
+}
+
+.dark [class*="text-cs-gray-dark"] {
+  color: rgba(234, 242, 255, 0.75);
 }

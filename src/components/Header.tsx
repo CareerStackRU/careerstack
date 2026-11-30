@@ -110,10 +110,26 @@ function MajorRow({
  * is where accounts will open, and the panel says so.
  */
 const accountItems = [
-  { label: "My Portfolio", icon: <UserIcon className="h-5 w-5" /> },
-  { label: "My Projects", icon: <BriefcaseIcon className="h-5 w-5" /> },
-  { label: "My Certifications", icon: <AwardIcon className="h-5 w-5" /> },
-  { label: "Settings", icon: <GearIcon className="h-5 w-5" /> },
+  {
+    label: "My Portfolio",
+    icon: <UserIcon className="h-5 w-5" />,
+    href: JOIN_HREF,
+  },
+  {
+    label: "My Projects",
+    icon: <BriefcaseIcon className="h-5 w-5" />,
+    href: JOIN_HREF,
+  },
+  {
+    label: "My Certifications",
+    icon: <AwardIcon className="h-5 w-5" />,
+    href: JOIN_HREF,
+  },
+  {
+    label: "Settings",
+    icon: <GearIcon className="h-5 w-5" />,
+    href: "/settings",
+  },
 ];
 
 function AccountRow({
@@ -125,7 +141,7 @@ function AccountRow({
 }) {
   return (
     <Link
-      href={JOIN_HREF}
+      href={item.href}
       onClick={onNavigate}
       className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-cs-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
     >
@@ -154,7 +170,7 @@ export default function Header() {
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-cs-gray-light bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-cs-gray-light bg-white backdrop-blur">
       <div className="mx-auto flex h-[72px] w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo />
 
