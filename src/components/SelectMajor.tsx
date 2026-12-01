@@ -23,6 +23,7 @@ const majors = [
     icon: <ChartIcon className="h-8 w-8" />,
     live: false,
     href: null as string | null,
+    tagline: "Markets, modeling, and valuation",
     bullets: [
       "Projects and certifications for finance students are in the works.",
     ],
@@ -32,6 +33,7 @@ const majors = [
     icon: <TruckIcon className="h-8 w-8" />,
     live: true,
     href: "/supply-chain" as string | null,
+    tagline: "Projects built on real company data",
     bullets: [
       "Hands-on projects built on real company data",
       "Certifications that prove what you learned",
@@ -43,6 +45,7 @@ const majors = [
     icon: <CalculatorIcon className="h-8 w-8" />,
     live: false,
     href: null as string | null,
+    tagline: "Audit, tax, and financial reporting",
     bullets: [
       "Projects and certifications for accounting students are in the works.",
     ],
@@ -74,7 +77,7 @@ export default function SelectMajor() {
           {major.name}
         </span>
         <span className="mt-2 block text-sm leading-relaxed text-cs-gray-dark/60">
-          {major.bullets[0]}
+          {major.tagline}
         </span>
         <span
           className={`mt-3 rounded-full px-2.5 py-0.5 text-xs font-bold ${
@@ -105,7 +108,7 @@ export default function SelectMajor() {
   return (
     <section
       aria-labelledby="majors-heading"
-      className="mx-auto w-full max-w-6xl px-4 pt-2 sm:px-6"
+      className="mx-auto w-full max-w-6xl px-4 sm:px-6"
     >
       <h2
         id="majors-heading"
@@ -118,7 +121,7 @@ export default function SelectMajor() {
         one that matches yours.
       </p>
 
-      <div className="mt-10 flex items-stretch justify-center gap-3 sm:gap-5">
+      <div className="mt-8 flex items-stretch justify-center gap-3 sm:gap-5">
         {arrowButton(-1, "Previous major")}
         {sideCard(left, "left")}
 
