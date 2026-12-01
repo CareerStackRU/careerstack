@@ -66,12 +66,15 @@ export default function SelectMajor() {
       aria-label={`Bring ${major.name} to the center`}
       className="hidden w-44 shrink-0 cursor-pointer sm:block lg:w-52"
     >
-      <Card className="flex flex-col items-center p-5 text-center opacity-75 transition-opacity hover:opacity-100">
+      <Card className="flex h-full flex-col items-center justify-center p-5 text-center transition-shadow hover:shadow-md">
         <span className="flex h-11 w-11 items-center justify-center rounded-full bg-cs-light text-cs-blue">
           {major.icon}
         </span>
         <span className="mt-2.5 block text-base font-bold text-cs-navy">
           {major.name}
+        </span>
+        <span className="mt-2 block text-sm leading-relaxed text-cs-gray-dark/60">
+          {major.bullets[0]}
         </span>
         <span
           className={`mt-3 rounded-full px-2.5 py-0.5 text-xs font-bold ${
@@ -91,7 +94,7 @@ export default function SelectMajor() {
       type="button"
       onClick={() => rotate(dir)}
       aria-label={label}
-      className="inline-flex shrink-0 items-center justify-center rounded-full border border-cs-gray-light bg-white p-2.5 text-cs-navy shadow-sm transition-colors hover:bg-cs-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
+      className="inline-flex shrink-0 items-center justify-center self-center rounded-full border border-cs-gray-light bg-white p-2.5 text-cs-navy shadow-sm transition-colors hover:bg-cs-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
     >
       <ChevronRightIcon
         className={`h-5 w-5 ${dir === -1 ? "rotate-180" : ""}`}
@@ -115,12 +118,12 @@ export default function SelectMajor() {
         one that matches yours.
       </p>
 
-      <div className="mt-10 flex items-center justify-center gap-3 sm:gap-5">
+      <div className="mt-10 flex items-stretch justify-center gap-3 sm:gap-5">
         {arrowButton(-1, "Previous major")}
         {sideCard(left, "left")}
 
         {/* Featured (center) major */}
-        <Card className="w-full max-w-md shrink-0 p-7 text-center shadow-xl ring-2 ring-cs-blue sm:w-80 lg:w-96">
+        <Card className="w-full max-w-md shrink-0 p-7 text-center shadow-lg ring-2 ring-cs-blue sm:w-80 lg:w-96">
           <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-cs-light text-cs-blue">
             {featured.icon}
           </span>
