@@ -3,7 +3,6 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import AIBubble from "@/components/AIBubble";
 import CookieNotice from "@/components/CookieNotice";
 import { ACCENTS } from "@/lib/accent";
 
@@ -46,7 +45,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main className="flex flex-1 flex-col">{children}</main>
         <Footer />
-        <AIBubble />
         <CookieNotice />
       </body>
     </html>
