@@ -1,8 +1,8 @@
 /**
- * Accent color presets (founder, Nov 30, 2026 — "make the accent colors
+ * Accent color presets (founder, Nov 30, 2026, "make the accent colors
  * truly work"). An accent remaps the three blue tokens the whole site is
- * built from — primary (cs-blue), highlight (cs-bright), and tint
- * (cs-light) — so buttons, links, the toggle, icon accents, focus rings,
+ * built from, primary (cs-blue), highlight (cs-bright), and tint
+ * (cs-light), so buttons, links, the toggle, icon accents, focus rings,
  * and the AI bubble all recolor at once. Navy headings and the
  * certification gold stay fixed as brand anchors.
  *

@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 
 /**
  * Guest preview mode (founder, Dec 13, 2026). A device-local demo login
- * so Max can see and click through the logged-in experience — My
- * Portfolio, unlocked Settings — before real accounts exist. It is a
+ * so Max can see and click through the logged-in experience, My
+ * Portfolio, unlocked Settings, before real accounts exist. It is a
  * preview, not an account: everything lives in this browser's local
  * storage, nothing reaches a server, and every surface that uses it
  * is labeled "Guest preview".
@@ -60,7 +60,7 @@ export function enterDemo() {
   try {
     localStorage.setItem(DEMO_KEY, "1");
   } catch {
-    /* storage unavailable — preview simply won't persist */
+    /* storage unavailable, preview simply won't persist */
   }
   notify();
 }

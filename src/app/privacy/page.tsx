@@ -4,7 +4,7 @@ import LegalPage, { LegalSection } from "@/components/LegalPage";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Draft privacy policy for CareerStack — what information the platform collects and how it is used.",
+    "Draft privacy policy for CareerStack, what information the platform collects and how it is used.",
 };
 
 export default function PrivacyPage() {
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
           CareerStack is built to not need your data. There are no accounts,
           no sign-up forms, and no analytics on this site today, so there is
           almost nothing to collect. When a feature would need information,
-          we will ask only for what that feature requires — and this policy
+          we will ask only for what that feature requires, and this policy
           will name it before the feature launches.
         </p>
       </LegalSection>
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
       <LegalSection heading="How we use information">
         <p>
           We use information to operate and secure the website, respond to
-          messages, and — after launch — to provide the learning features you
+          messages, and, after launch, to provide the learning features you
           use. We do not sell personal information, and we do not share it
           with advertisers.
         </p>
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
         <p>
           This site does not set advertising or cross-site tracking cookies.
           Your theme and accent choices are stored only on your own device
-          (in local storage) so the site looks the way you left it — they
+          (in local storage) so the site looks the way you left it, they
           never leave your browser. The full details are in our{" "}
           <a href="/cookie-policy" className="font-semibold text-cs-blue hover:text-cs-navy">
             Cookie Policy
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
         <p>
           CareerStack sends no marketing email today. When launch emails
           begin, every one will carry a working unsubscribe link, and
-          unsubscribing will stop future launch emails — no questions, no
+          unsubscribing will stop future launch emails, no questions, no
           dark patterns. Replying to a message you sent us is not marketing
           and is not affected.
         </p>
@@ -115,8 +115,8 @@ export default function PrivacyPage() {
           To have your information deleted, email{" "}
           <strong>max@careerstack.us</strong> with the subject line{" "}
           <strong>&ldquo;Delete my data.&rdquo;</strong> We will delete what
-          we hold about you — today that means any email thread or message
-          history with us — and confirm by reply when it is done. When
+          we hold about you, today that means any email thread or message
+          history with us, and confirm by reply when it is done. When
           accounts launch, deletion will also be available inside Settings,
           and this section will be updated.
         </p>

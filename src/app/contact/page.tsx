@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const channels = [
   {
     title: "Email",
-    line: "Questions, feedback, or ideas for a project or dataset — email is the fastest way to reach CareerStack.",
+    line: "Questions, feedback, or ideas for a project or dataset, email is the fastest way to reach CareerStack.",
     detail: "max@careerstack.us",
     href: "mailto:max@careerstack.us",
     action: "Write an email",
@@ -39,7 +39,7 @@ export default function ContactPage() {
         Talk to CareerStack
       </h1>
       <p className="mt-4 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
-        CareerStack is a small, student-built project — messages go straight
+        CareerStack is a small, student-built project, messages go straight
         to the founder, and every one gets read. Rutgers students and student
         organizations: partnership and pilot ideas are welcome by email.
       </p>
@@ -107,7 +107,7 @@ export default function ContactPage() {
         </dl>
         <p className="mt-4 text-sm leading-relaxed text-cs-gray-dark/70">
           Emailing us means we keep the thread so we can reply and keep our
-          records straight — that&rsquo;s the only use. Ask at any time and
+          records straight, that&rsquo;s the only use. Ask at any time and
           we&rsquo;ll delete it; see{" "}
           <a href="/privacy" className="font-semibold text-cs-blue hover:text-cs-navy">
             Deleting your data

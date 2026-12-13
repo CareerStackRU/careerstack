@@ -4,7 +4,7 @@ import ImportanceSection from "@/components/ImportanceSection";
 import SelectMajor from "@/components/SelectMajor";
 
 export const metadata: Metadata = {
-  title: { absolute: "CareerStack — Learn. Build. Prove." },
+  title: { absolute: "CareerStack | Learn. Build. Prove." },
   description:
     "CareerStack helps business students turn coursework into real projects, portfolios, and verifiable certificates, starting with Supply Chain at Rutgers.",
 };
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      {/* Hero — the hook */}
+      {/* Hero, the hook */}
       <section className="bg-gradient-to-b from-cs-light to-white">
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 pt-20 pb-6 text-center sm:px-6">
           <p className="text-sm font-bold tracking-[0.18em] text-cs-blue uppercase">
@@ -29,13 +29,13 @@ export default function Home() {
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
             CareerStack turns your coursework into a showcase of valuable
-            skills — hands-on projects built on real company data, and
+            skills, hands-on projects built on real company data, and
             certifications that prove what you can do.
           </p>
         </div>
       </section>
 
-      {/* Select a major — carousel */}
+      {/* Select a major, carousel */}
       <SelectMajor />
 
       {/* Why projects / certifications matter */}
@@ -49,8 +49,8 @@ export default function Home() {
           </h2>
           <p className="mt-3 max-w-xl text-base leading-relaxed text-white/75">
             CareerStack is in its founding window: join before public
-            launch and it&rsquo;s free — for good. Pick your major, work a
-            real dataset, and finish with something you can actually show —
+            launch and it&rsquo;s free, for good. Pick your major, work a
+            real dataset, and finish with something you can actually show,
             not just a course you sat through.
           </p>
           <div className="mt-7">

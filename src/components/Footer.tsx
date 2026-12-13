@@ -19,7 +19,7 @@ const legal = [
 /**
  * Only social accounts that actually exist are linked (Chunk 2 honesty
  * pass): Instagram @career_stack is real. LinkedIn, X, and YouTube are
- * planned and get added here when the accounts exist — the Chunk 1
+ * planned and get added here when the accounts exist, the Chunk 1
  * placeholders pointed at the platforms' homepages.
  */
 const socials = [
@@ -103,7 +103,7 @@ export default function Footer() {
             ))}
           </ul>
           <p className="mt-3 text-sm text-cs-gray-dark/70">
-            @career_stack — launch updates and founding news.
+            @career_stack, launch updates and founding news.
           </p>
         </div>
       </div>

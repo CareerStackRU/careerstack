@@ -2,7 +2,7 @@ import Link from "next/link";
 
 /**
  * CareerStack logo: a blue "C" with an upward arrow at its opening,
- * plus the wordmark — "Career" in Deep Navy, "Stack" in CareerStack Blue.
+ * plus the wordmark, "Career" in Deep Navy, "Stack" in CareerStack Blue.
  * Optional tagline variant: "LEARN. BUILD. PROVE." in spaced capitals.
  */
 export function LogoMark({ className = "h-9 w-9" }: { className?: string }) {
@@ -57,7 +57,7 @@ export default function Logo({
 
   if (href === null) return content;
   return (
-    <Link href={href} aria-label="CareerStack — home" className="shrink-0">
+    <Link href={href} aria-label="CareerStack, home" className="shrink-0">
       {content}
     </Link>
   );

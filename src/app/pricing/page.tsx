@@ -5,7 +5,7 @@ import Card from "@/components/Card";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "CareerStack is free during Founding Access — join before public launch and keep it free. Planned post-launch pricing is about $5/month. Nothing is for sale yet.",
+    "CareerStack is free during Founding Access, join before public launch and keep it free. Planned post-launch pricing is about $5/month. Nothing is for sale yet.",
 };
 
 export default function PricingPage() {
@@ -20,7 +20,7 @@ export default function PricingPage() {
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
           CareerStack hasn&rsquo;t launched yet, and there is nothing to buy
-          today — no checkout, no payment page. Here is exactly how pricing
+          today, no checkout, no payment page. Here is exactly how pricing
           will work when signup opens.
         </p>
       </div>
@@ -36,29 +36,29 @@ export default function PricingPage() {
               Founding Access
             </h2>
             <span className="rounded-full bg-cs-blue px-3 py-1 text-xs font-bold text-white">
-              Limited time — pre-launch
+              Limited time · pre-launch
             </span>
           </div>
           <p className="mt-4 text-base leading-relaxed text-cs-gray-dark/80">
             CareerStack is in its founding window. Everyone who joins
-            before public launch gets full access <strong>free</strong> —
+            before public launch gets full access <strong>free</strong>,
             every project, certification, and portfolio feature in the
-            Supply Chain track — and keeps it free after launch. Founding
+            Supply Chain track, and keeps it free after launch. Founding
             Members are the students who help prove this works, and their
             feedback shapes what gets built next.
           </p>
           <p className="mt-3 text-base leading-relaxed text-cs-gray-dark/80">
             <strong>Founding Access closes the day CareerStack opens to
-            the public.</strong> There is no second founding window — after
-            that, new members join at the regular planned price.
+            the public.</strong> There is no second founding window. After
+            it closes, new members join at the regular planned price.
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-6 text-[15px] leading-relaxed text-cs-gray-dark/80">
             <li>Full access to the Supply Chain track at launch</li>
             <li>All launch projects and certifications included</li>
-            <li>A direct line to the founder — your feedback builds the roadmap</li>
+            <li>A direct line to the founder, your feedback builds the roadmap</li>
           </ul>
           <p className="mt-5 text-[15px] leading-relaxed text-cs-gray-dark/70">
-            <strong>How to join:</strong> signup opens at launch — accounts
+            <strong>How to join:</strong> signup opens at launch, accounts
             don&rsquo;t exist yet, so there is no form to fill out today.
             Follow{" "}
             <a
@@ -69,7 +69,7 @@ export default function PricingPage() {
             >
               @career_stack on Instagram
             </a>{" "}
-            for the launch announcement — everyone who signs up during
+            for the launch announcement, everyone who signs up during
             Founding Access is in free, for good.
           </p>
         </Card>
@@ -86,7 +86,7 @@ export default function PricingPage() {
               After Founding Access
             </h2>
             <span className="rounded-full bg-cs-gray-light px-3 py-1 text-xs font-bold text-cs-gray-dark/60">
-              Planned — not final
+              Planned · not final
             </span>
           </div>
           <p className="mt-4 text-base leading-relaxed text-cs-gray-dark/80">
@@ -97,7 +97,7 @@ export default function PricingPage() {
             without seeing it first.
           </p>
           <p className="mt-3 text-[15px] leading-relaxed text-cs-gray-dark/70">
-            Founding Members keep their free access — joining during the
+            Founding Members keep their free access. Joining during the
             founding window is the deal, and it stays honored.
           </p>
         </Card>
@@ -108,7 +108,7 @@ export default function PricingPage() {
           Want in before it closes?
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">
-          Take a look at what you&rsquo;ll get access to — the Supply Chain
+          Take a look at what you&rsquo;ll get access to, the Supply Chain
           track is already mapped out.
         </p>
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">

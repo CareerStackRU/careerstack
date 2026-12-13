@@ -9,11 +9,11 @@ import ThemeControl from "@/components/ThemeControl";
 export const metadata: Metadata = {
   title: "Settings",
   description:
-    "CareerStack settings — theme, profile, integrations, security, notifications, and privacy.",
+    "CareerStack settings, theme, profile, integrations, security, notifications, and privacy.",
 };
 
 /**
- * Settings (founder, Nov 30, 2026). The THEME is live today — saved on
+ * Settings (founder, Nov 30, 2026). The THEME is live today, saved on
  * this device. Everything else is the agreed layout shown disabled:
  * those settings belong to an account, and accounts open with the
  * Founding Access. Nothing here pretends to save to a server yet.
@@ -61,7 +61,7 @@ export default function SettingsPage() {
       </h1>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-cs-gray-dark/75">
         Your theme and accent color work right now and are saved on this
-        device. The account sections below activate with real accounts —
+        device. The account sections below activate with real accounts,
         or unlock them right now in the{" "}
         <Link
           href="/login"

@@ -16,7 +16,7 @@ export type CatalogItem = {
   slug: string;
   /**
    * Projects only: the real tool the project is paired with (founder,
-   * Dec 13, 2026) — every project is a tool + a big company's data, so
+   * Dec 13, 2026), every project is a tool + a big company's data, so
    * the pairing is the product. Shown as a chip on the card and detail.
    */
   tool?: string;
@@ -41,7 +41,7 @@ export type CatalogItem = {
   badge?: string;
   /**
    * Projects only: the downloadable files in the project kit (founder,
-   * Dec 13, 2026) — the dataset and supporting documents a student
+   * Dec 13, 2026), the dataset and supporting documents a student
    * downloads from inside the project. Downloads open with accounts;
    * the detail page lists them now so students know exactly what a
    * project includes.
@@ -56,7 +56,7 @@ export type CatalogItem = {
   /** Detail page: one-paragraph overview. */
   overview: string;
   /**
-   * Detail page bullets — "What you'll do" for projects,
+   * Detail page bullets, "What you'll do" for projects,
    * "What you'll learn" for certifications.
    */
   highlights: string[];
@@ -137,7 +137,7 @@ export default function CatalogCard({
     return (
       <Link
         href={href}
-        aria-label={`${item.title} — view details`}
+        aria-label={`${item.title}, view details`}
         className="group block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
       >
         {card}

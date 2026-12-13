@@ -14,7 +14,7 @@ import {
 } from "@/lib/demo";
 
 /**
- * The account-gated Settings sections. Normally they render disabled —
+ * The account-gated Settings sections. Normally they render disabled,
  * they belong to accounts that don't exist yet. In guest preview mode
  * (see lib/demo.ts) Profile, Notifications, Privacy, and Account unlock
  * and genuinely work, saved to this device only. Security and
@@ -134,7 +134,7 @@ export default function SettingsSections() {
     const data = {
       profile: loadProfile(),
       preferences: loadPrefs(),
-      note: "Guest preview export — demo data stored on this device only.",
+      note: "Guest preview export, demo data stored on this device only.",
     };
     const url = URL.createObjectURL(
       new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }),
@@ -150,7 +150,7 @@ export default function SettingsSections() {
 
   return (
     <>
-      {/* Profile — unlocks in guest preview */}
+      {/* Profile, unlocks in guest preview */}
       <fieldset disabled={!demo} className="border-0 p-0">
         <div className={demo ? undefined : "opacity-60"}>
           <Section
@@ -233,13 +233,13 @@ export default function SettingsSections() {
                   onChange={(e) => updateProfile({ phone: e.target.value })}
                 />
                 <span className="mt-1 block text-sm text-cs-gray-dark/70">
-                  Only if you want text notifications — never required.
+                  Only if you want text notifications, never required.
                 </span>
               </label>
             </div>
             {demo && (
               <p className="mt-3 text-sm text-cs-gray-dark/70">
-                Saved on this device only — try it: your name shows up on
+                Saved on this device only, try it: your name shows up on
                 My Portfolio.
               </p>
             )}
@@ -247,7 +247,7 @@ export default function SettingsSections() {
         </div>
       </fieldset>
 
-      {/* Integrations + Security — locked even in preview */}
+      {/* Integrations + Security, locked even in preview */}
       <fieldset disabled className="border-0 p-0">
         <div className="flex flex-col gap-6 opacity-60">
           <Section
@@ -289,7 +289,7 @@ export default function SettingsSections() {
             <div className="divide-y divide-cs-gray-light">
               <Toggle
                 label="Two-factor authentication (2FA)"
-                hint="Signing in takes a one-time code we email you — no authenticator app needed (founder decision, Dec 13, 2026)."
+                hint="Signing in takes a one-time code we email you, no authenticator app needed (founder decision, Dec 13, 2026)."
               />
               <div className="flex items-center justify-between gap-4 py-3">
                 <div>
@@ -310,7 +310,7 @@ export default function SettingsSections() {
         </div>
       </fieldset>
 
-      {/* Notifications, Privacy, Account — unlock in guest preview */}
+      {/* Notifications, Privacy, Account, unlock in guest preview */}
       <fieldset disabled={!demo} className="border-0 p-0">
         <div
           className={`flex flex-col gap-6 ${demo ? "" : "opacity-60"}`}
@@ -378,7 +378,7 @@ export default function SettingsSections() {
                 <strong className="text-cs-navy">
                   {demo ? "Guest preview" : "Not joined yet"}
                 </strong>{" "}
-                —{" "}
+                ·{" "}
                 {demo
                   ? "demo only; nothing here is saved to a server."
                   : "Founding Access is free until public launch."}

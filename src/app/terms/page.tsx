@@ -4,7 +4,7 @@ import LegalPage, { LegalSection } from "@/components/LegalPage";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Draft terms of service for CareerStack — the rules for using the site and, at launch, the platform.",
+    "Draft terms of service for CareerStack, the rules for using the site and, at launch, the platform.",
 };
 
 export default function TermsPage() {
@@ -59,7 +59,7 @@ export default function TermsPage() {
         <ul className="list-disc space-y-1 pl-6">
           <li>Use the site for any unlawful purpose</li>
           <li>
-            Misrepresent CareerStack work — for example, presenting a project
+            Misrepresent CareerStack work, for example, presenting a project
             as employment at a company, or a CareerStack certificate as a
             university credential
           </li>
@@ -78,8 +78,8 @@ export default function TermsPage() {
         <p>
           The CareerStack name, logo, site design, lessons, and project
           materials belong to CareerStack and may not be reused without
-          permission. Work you create in a project — your analysis, writing,
-          and portfolio pieces — belongs to you, and you may show it in your
+          permission. Work you create in a project, your analysis, writing,
+          and portfolio pieces, belongs to you, and you may show it in your
           portfolio and on professional profiles, provided you describe it
           honestly as a CareerStack project.
         </p>

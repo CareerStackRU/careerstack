@@ -17,7 +17,7 @@ const inputClasses =
  * Log In / Sign Up button dumped visitors halfway down the Pricing
  * page, which read as broken. Accounts do not exist yet (they arrive
  * with the Founding Access), so this page says exactly that, shows the
- * login form disabled — the same honest pattern as Settings — and
+ * login form disabled, the same honest pattern as Settings, and
  * offers the one real action available today: joining the list.
  * No credentials are collected here, and the page says so.
  */
@@ -31,7 +31,7 @@ export default function LoginPage() {
         Log in to CareerStack
       </h1>
       <p className="mt-3 text-base leading-relaxed text-cs-gray-dark/75">
-        Accounts aren&rsquo;t open yet — they open at launch. Join during
+        Accounts aren&rsquo;t open yet, they open at launch. Join during
         Founding Access, before public launch, and yours is free for
         good. Joining the list is how you claim your account.
       </p>
@@ -79,12 +79,12 @@ export default function LoginPage() {
 
         <div className="mt-6 border-t border-cs-gray-light pt-5 text-center">
           <p className="text-sm leading-relaxed text-cs-gray-dark/70">
-            Don&rsquo;t have an account yet? Nobody does — claim yours
+            Don&rsquo;t have an account yet? Nobody does, claim yours
             before launch.
           </p>
           <div className="mt-3">
             <Button href="/pricing#founding-access" size="lg" className="w-full">
-              Claim Founding Access — free
+              Claim Founding Access, free
             </Button>
           </div>
         </div>

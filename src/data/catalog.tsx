@@ -12,11 +12,11 @@ const iconClass = "h-7 w-7 sm:h-8 sm:w-8";
 
 /**
  * Honest dataset framing for every project (founder rule): projects are
- * built from real company data drawn from public sources — never imply a
+ * built from real company data drawn from public sources, never imply a
  * partnership with, or employment by, the companies behind the data.
  */
 export const DATASET_NOTE =
-  "This project is built from real company data drawn from public filings and published reports. You work with the same kinds of numbers the company's own teams publish — cleaned and structured for learning. Working a CareerStack project does not mean you worked for that company, and CareerStack is not affiliated with the companies whose public data is used.";
+  "This project is built from real company data drawn from public filings and published reports. You work with the same kinds of numbers the company's own teams publish, cleaned and structured for learning. Working a CareerStack project does not mean you worked for that company, and CareerStack is not affiliated with the companies whose public data is used.";
 
 /** Supply Chain certifications from the founder's hub sketch. */
 export const certifications: CatalogItem[] = [
@@ -31,7 +31,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <TruckIcon className={iconClass} />,
     overview:
-      "The starting point for the Supply Chain track. Supply Chain Fundamentals walks the full flow of a supply chain — planning, sourcing, inventory, logistics, and delivery — in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Supply Chain track. Supply Chain Fundamentals walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "How supply chains are structured, from suppliers to end customers",
       "The core ideas behind planning and demand forecasting",
@@ -45,7 +45,7 @@ export const certifications: CatalogItem[] = [
         title: "What Is a Supply Chain?",
         kind: "Video",
         detail:
-          "The end-to-end flow of goods, information, and money — and the roles that keep it moving.",
+          "The end-to-end flow of goods, information, and money, and the roles that keep it moving.",
       },
       {
         title: "Planning & Demand Forecasting",
@@ -85,7 +85,7 @@ export const certifications: CatalogItem[] = [
         title: "Supply Chain Metrics",
         kind: "Video",
         detail:
-          "The numbers that show whether a supply chain is healthy — cost, speed, and service level.",
+          "The numbers that show whether a supply chain is healthy, cost, speed, and service level.",
       },
       {
         title: "Final Test",
@@ -106,11 +106,11 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
-      "A focused certification on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions — how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
+      "A focused certification on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions, how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
     highlights: [
       "How inventory is tracked and counted in practice",
       "Control methods: reorder points, safety stock, and review cycles",
-      "The real cost of holding inventory — and of running out",
+      "The real cost of holding inventory, and of running out",
       "Finding slow-moving and excess stock before it becomes waste",
       "Simple optimization strategies you can apply to a real dataset",
     ],
@@ -159,7 +159,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Advanced",
     icon: <GlobeIcon className={iconClass} />,
     overview:
-      "The most advanced certification in the Supply Chain track. Logistics & Distribution covers how products physically move — transportation modes, warehouse and distribution center roles, and the network design choices that trade cost against speed and service. Best taken after Supply Chain Fundamentals.",
+      "The most advanced certification in the Supply Chain track. Logistics & Distribution covers how products physically move, transportation modes, warehouse and distribution center roles, and the network design choices that trade cost against speed and service. Best taken after Supply Chain Fundamentals.",
     highlights: [
       "Transportation modes and when each one makes sense",
       "What warehouses and distribution centers actually do",
@@ -171,7 +171,7 @@ export const certifications: CatalogItem[] = [
       {
         title: "Transportation Modes",
         kind: "Video",
-        detail: "Truck, rail, air, and ocean — cost, speed, and capacity trade-offs.",
+        detail: "Truck, rail, air, and ocean, cost, speed, and capacity trade-offs.",
       },
       {
         title: "Warehouses & Distribution Centers",
@@ -204,7 +204,7 @@ export const certifications: CatalogItem[] = [
 ];
 
 /**
- * Supply Chain projects — each one pairs a real tool with a big company's
+ * Supply Chain projects, each one pairs a real tool with a big company's
  * real public data (founder format, Nov 30 + Dec 13, 2026): a demo video
  * works the dataset in the tool, students get the same dataset, copy the
  * demo, then complete a variation of their own. Difficulties are spread
@@ -216,37 +216,37 @@ export const projects: CatalogItem[] = [
     slug: "nike-supplier-network",
     tool: "Tableau",
     description: [
-      "Build Tableau visuals from Nike's real factory data —",
+      "Build Tableau visuals from Nike's real factory data,",
       "719 factories across 38 countries.",
     ],
     difficulty: 2,
     badge: "Real dataset",
     icon: <NetworkIcon className={iconClass} />,
     overview:
-      "Nike doesn't own its factories — it runs one of the most watched supplier networks on earth, and it publishes the map. In this project you follow the demo video in Tableau, working Nike's real factory dataset: every contract factory, what it makes, where it sits, and how many people work there. You build the supplier map, measure where production concentrates, and finish with a dashboard and a sourcing-risk take a recruiter can actually read.",
+      "Nike doesn't own its factories, it runs one of the most watched supplier networks on earth, and it publishes the map. In this project you follow the demo video in Tableau, working Nike's real factory dataset: every contract factory, what it makes, where it sits, and how many people work there. You build the supplier map, measure where production concentrates, and finish with a dashboard and a sourcing-risk take a recruiter can actually read.",
     highlights: [
       "Follow the demo video: clean Nike's factory export and load it into Tableau",
       "Build an interactive map of 719 factories by country and product type",
-      "Measure concentration — Vietnam alone holds 44.1% of Nike's footwear workers",
+      "Measure concentration, Vietnam alone holds 44.1% of Nike's footwear workers",
       "Rank the supplier groups Nike depends on most (Taekwang, Changshin, Pou Chen, Feng Tay)",
       "Your turn: pick a product line or region and write its sourcing-risk brief",
       "Publish the finished dashboard to your portfolio",
     ],
     kit: [
-      "Student dataset — Nike supplier factories (CSV · 719 factories, 38 countries)",
-      "Follow-along step sheet — every click in the demo, in order (PDF)",
-      "\"Your turn\" variation brief — the sourcing-risk write-up (PDF)",
-      "Portfolio checklist — what to publish, and where the resume bullet goes",
+      "Student dataset, Nike supplier factories (CSV · 719 factories, 38 countries)",
+      "Follow-along step sheet, every click in the demo, in order (PDF)",
+      "\"Your turn\" variation brief, the sourcing-risk write-up (PDF)",
+      "Portfolio checklist, what to publish, and where the resume bullet goes",
     ],
     toolsNeeded: [
       {
         name: "Tableau Desktop Public Edition",
-        note: "Free — the demo is recorded in it, and your dashboard publishes to a free Tableau Public profile",
+        note: "Free, the demo is recorded in it, and your dashboard publishes to a free Tableau Public profile",
         href: "https://public.tableau.com/app/about",
       },
     ],
     resumeLine:
-      "Built interactive Tableau dashboards analyzing Nike's published global supplier network — 719 factories across 38 countries — quantifying country concentration and supplier-group dependence",
+      "Built interactive Tableau dashboards analyzing Nike's published global supplier network, 719 factories across 38 countries, quantifying country concentration and supplier-group dependence",
     datasetNote:
       "The dataset is Nike's own published Manufacturing Map data (October 2026 export): factory names, locations, product types, supplier groups, and workforce figures for its Tier 1 contract factories, cleaned and structured for learning. " +
       DATASET_NOTE,
@@ -256,33 +256,33 @@ export const projects: CatalogItem[] = [
     slug: "jnj-vs-pfizer-inventory-efficiency",
     tool: "Excel",
     description: [
-      "Model real SEC filing data in Excel — inventory turns,",
+      "Model real SEC filing data in Excel, inventory turns,",
       "days on hand, and the cash conversion cycle.",
     ],
     difficulty: 3,
     badge: "Real dataset",
     icon: <ClipboardListIcon className={iconClass} />,
     overview:
-      "Two pharma giants, billions of dollars of inventory, one question: who runs it tighter? In this project you pull Johnson & Johnson's and Pfizer's real reported numbers from their SEC filings and build the Excel model an analyst would build — inventory turnover, days of inventory on hand, and the full cash conversion cycle, across ten years including the COVID demand shock. You finish with a one-page benchmark memo that takes a position and defends it with your model.",
+      "Two pharma giants, billions of dollars of inventory, one question: who runs it tighter? In this project you pull Johnson & Johnson's and Pfizer's real reported numbers from their SEC filings and build the Excel model an analyst would build, inventory turnover, days of inventory on hand, and the full cash conversion cycle, across ten years including the COVID demand shock. You finish with a one-page benchmark memo that takes a position and defends it with your model.",
     highlights: [
       "Follow the demo video: pull inventory, COGS, and revenue from SEC EDGAR filings",
-      "Build a clean Excel model from raw filing data — no pre-made template answers",
+      "Build a clean Excel model from raw filing data, no pre-made template answers",
       "Calculate inventory turns and days of inventory on hand for both companies",
       "Add receivables and payables to complete the cash conversion cycle",
       "Chart the ten-year trend and explain the COVID-era inventory spike",
       "Your turn: add a third pharma company and rerun the benchmark",
     ],
     kit: [
-      "Starter workbook — both companies' filing data, structured and ready to model (Excel)",
-      "Source sheet — every figure traced to its SEC filing, so you can check the raw numbers yourself",
-      "Follow-along step sheet — every formula in the demo, in order (PDF)",
-      "\"Your turn\" variation brief — add a third company and rerun the benchmark (PDF)",
-      "Portfolio checklist — the one-page memo format your result ships in",
+      "Starter workbook, both companies' filing data, structured and ready to model (Excel)",
+      "Source sheet, every figure traced to its SEC filing, so you can check the raw numbers yourself",
+      "Follow-along step sheet, every formula in the demo, in order (PDF)",
+      "\"Your turn\" variation brief, add a third company and rerun the benchmark (PDF)",
+      "Portfolio checklist, the one-page memo format your result ships in",
     ],
     toolsNeeded: [
       {
         name: "Microsoft Excel or Google Sheets",
-        note: "Excel is free with most school Microsoft 365 accounts; Sheets is free with a Google account — the demo works in either",
+        note: "Excel is free with most school Microsoft 365 accounts; Sheets is free with a Google account, the demo works in either",
       },
     ],
     resumeLine:
@@ -296,33 +296,33 @@ export const projects: CatalogItem[] = [
     slug: "walmart-demand-patterns",
     tool: "SQL",
     description: [
-      "Query 420,000+ rows of real Walmart sales data —",
+      "Query 420,000+ rows of real Walmart sales data,",
       "holidays, markdowns, and department demand.",
     ],
     difficulty: 4,
     badge: "Real dataset",
     icon: <CartIcon className={iconClass} />,
     overview:
-      "SQL is the language supply chain data actually lives in — and this is a dataset worth querying. Walmart released real weekly sales for 45 stores and their departments, along with the holidays, markdown events, fuel prices, and local conditions around them. In this project you load it into SQL, join the tables, and answer the questions a demand planner asks: how much do holidays really lift sales, what do markdowns do to a department, and which stores behave nothing alike? The most technical project in the track — and the strongest line on the page when it's done.",
+      "SQL is the language supply chain data actually lives in, and this is a dataset worth querying. Walmart released real weekly sales for 45 stores and their departments, along with the holidays, markdown events, fuel prices, and local conditions around them. In this project you load it into SQL, join the tables, and answer the questions a demand planner asks: how much do holidays really lift sales, what do markdowns do to a department, and which stores behave nothing alike? The most technical project in the track, and the strongest line on the page when it's done.",
     highlights: [
       "Follow the demo video: load the Walmart tables and write your first joins",
       "Query weekly sales by store, department, and week across 420,000+ rows",
-      "Measure the holiday effect — Super Bowl, Thanksgiving, Christmas weeks vs. normal weeks",
+      "Measure the holiday effect, Super Bowl, Thanksgiving, Christmas weeks vs. normal weeks",
       "Test what promotional markdowns actually do to department sales",
       "Rank stores and departments, and find the ones that break the pattern",
       "Your turn: pick one store and build its demand profile from your own queries",
     ],
     kit: [
-      "Student database — Walmart store sales, ready to query (SQLite · 420,000+ rows)",
-      "Starter queries — the demo's first joins, saved as a .sql file",
-      "Follow-along step sheet — every query in the demo, in order (PDF)",
-      "\"Your turn\" variation brief — build one store's demand profile (PDF)",
-      "Portfolio checklist — the queries and charts your result ships with",
+      "Student database, Walmart store sales, ready to query (SQLite · 420,000+ rows)",
+      "Starter queries, the demo's first joins, saved as a .sql file",
+      "Follow-along step sheet, every query in the demo, in order (PDF)",
+      "\"Your turn\" variation brief, build one store's demand profile (PDF)",
+      "Portfolio checklist, the queries and charts your result ships with",
     ],
     toolsNeeded: [
       {
         name: "DB Browser for SQLite",
-        note: "Free and open source — the demo is recorded in it; runs on Windows, Mac, and Linux",
+        note: "Free and open source, the demo is recorded in it; runs on Windows, Mac, and Linux",
         href: "https://sqlitebrowser.org/dl/",
       },
     ],

@@ -13,8 +13,8 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "CareerStack — Learn. Build. Prove.",
-    template: "%s — CareerStack",
+    default: "CareerStack | Learn. Build. Prove.",
+    template: "%s | CareerStack",
   },
   description:
     "CareerStack helps business students turn coursework into real projects, portfolios, and verifiable certificates, starting with Supply Chain at Rutgers.",

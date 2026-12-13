@@ -4,7 +4,7 @@ import LegalPage, { LegalSection } from "@/components/LegalPage";
 export const metadata: Metadata = {
   title: "Cookie Policy",
   description:
-    "CareerStack's cookie policy — no tracking cookies, no advertising cookies; only on-device display preferences.",
+    "CareerStack's cookie policy, no tracking cookies, no advertising cookies; only on-device display preferences.",
 };
 
 export default function CookiePolicyPage() {
@@ -13,7 +13,7 @@ export default function CookiePolicyPage() {
       <LegalSection heading="The short version">
         <p>
           CareerStack does not use cookies for advertising, analytics, or
-          cross-site tracking — and it does not run any third-party trackers.
+          cross-site tracking, and it does not run any third-party trackers.
           There is nothing here following you around the internet.
         </p>
       </LegalSection>
@@ -25,15 +25,15 @@ export default function CookiePolicyPage() {
         </p>
         <ul className="list-disc space-y-1 pl-6">
           <li>
-            <strong>Theme</strong> — light, dark, or system, from the Settings
+            <strong>Theme</strong>, light, dark, or system, from the Settings
             page.
           </li>
           <li>
-            <strong>Accent color</strong> — the color choice from the Settings
+            <strong>Accent color</strong>, the color choice from the Settings
             page.
           </li>
           <li>
-            <strong>Notice dismissal</strong> — a flag recording that you
+            <strong>Notice dismissal</strong>, a flag recording that you
             closed the storage notice, so it does not reappear.
           </li>
         </ul>
@@ -55,8 +55,8 @@ export default function CookiePolicyPage() {
 
       <LegalSection heading="If this changes">
         <p>
-          If a future feature genuinely needs cookies — staying signed in is
-          the obvious example — this page and the Privacy Policy will be
+          If a future feature genuinely needs cookies, staying signed in is
+          the obvious example, this page and the Privacy Policy will be
           updated, and the site will ask for your consent, before that
           feature launches.
         </p>

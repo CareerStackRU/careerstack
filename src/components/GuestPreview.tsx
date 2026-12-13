@@ -22,7 +22,7 @@ export default function GuestPreview() {
           You&rsquo;re in the guest preview
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-cs-gray-dark/75">
-          Look around as a logged-in student — My Portfolio and most of
+          Look around as a logged-in student, My Portfolio and most of
           Settings actually work, saved on this device only.
         </p>
         <div className="mt-4 flex flex-col gap-3">
@@ -47,7 +47,7 @@ export default function GuestPreview() {
         Just want to look around?
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-cs-gray-dark/75">
-        Enter the guest preview to see the logged-in experience — My
+        Enter the guest preview to see the logged-in experience, My
         Portfolio, unlocked settings, the works. It&rsquo;s a demo on
         this device only, not an account, and it comes out before real
         accounts launch.

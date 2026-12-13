@@ -16,7 +16,7 @@ function applyTheme(mode: ThemeMode) {
 
 /**
  * The one live setting (founder, Nov 30, 2026): light / dark / system
- * theme. Saved in localStorage on this device — it becomes an account
+ * theme. Saved in localStorage on this device, it becomes an account
  * setting when accounts launch.
  */
 export default function ThemeControl() {

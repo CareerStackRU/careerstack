@@ -5,7 +5,7 @@ import Card from "@/components/Card";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "CareerStack is being built by a Rutgers business student for business students — proof of skill over GPA alone.",
+    "CareerStack is being built by a Rutgers business student for business students, proof of skill over GPA alone.",
 };
 
 export default function AboutPage() {
@@ -31,7 +31,7 @@ export default function AboutPage() {
           So CareerStack starts from the other end. Instead of more content
           to sit through, it gives students real work: projects built on real
           company data drawn from public filings and published reports, using
-          the same categories of tools the field uses — spreadsheets,
+          the same categories of tools the field uses, spreadsheets,
           dashboards, and ERP-style workflows. Every finished project becomes
           portfolio proof you can link on a resume and LinkedIn, and short
           certifications back it up by testing what you learned.
@@ -60,7 +60,7 @@ export default function AboutPage() {
             <h3 className="font-bold text-cs-navy">Pre-launch</h3>
             <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/70">
               The platform is in active development. Accounts, projects, and
-              certifications open at launch — no one can sign up yet, and this
+              certifications open at launch, no one can sign up yet, and this
               site doesn&rsquo;t pretend otherwise.
             </p>
           </Card>
@@ -88,7 +88,7 @@ export default function AboutPage() {
           </li>
           <li>
             No borrowed credibility. CareerStack certificates are issued by
-            CareerStack — they are not university credit, and they are not
+            CareerStack, they are not university credit, and they are not
             endorsed by Rutgers University or any employer.
           </li>
           <li>
@@ -104,7 +104,7 @@ export default function AboutPage() {
           Sound like something you&rsquo;d use?
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">
-          Join during Founding Access — before public launch — and
+          Join during Founding Access, before public launch, and
           it&rsquo;s free for good. See how it works.
         </p>
         <div className="mt-6">

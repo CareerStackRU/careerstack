@@ -14,7 +14,7 @@ export async function generateMetadata({
   const certification = getCertification(slug);
   if (!certification) return {};
   return {
-    title: `${certification.title} — Supply Chain Certification`,
+    title: `${certification.title}, Supply Chain Certification`,
     description: certification.description.join(" "),
   };
 }

@@ -8,7 +8,7 @@ import DifficultyStars from "./DifficultyStars";
  * Shared detail page for a project or certification: overview, what
  * you'll do/learn, difficulty, the honest dataset note (projects) or the
  * unlock-in-order roadmap (certifications), and the Founding Access CTA.
- * Accounts do not exist yet, so the CTA joins the Founding Access — there is
+ * Accounts do not exist yet, so the CTA joins the Founding Access, there is
  * no fake enroll button.
  */
 export default function CatalogDetail({
@@ -138,7 +138,7 @@ export default function CatalogDetail({
             {item.toolsNeeded && (
               <Card className="h-full p-5">
                 <p className="text-sm font-bold tracking-wide text-cs-navy uppercase">
-                  The tool — free
+                  The tool, free
                 </p>
                 {item.toolsNeeded.map((tool) => (
                   <div key={tool.name} className="mt-3">
@@ -179,7 +179,7 @@ export default function CatalogDetail({
               “{item.resumeLine}”
             </p>
             <p className="mt-2 text-sm text-cs-gray-dark/60">
-              That&apos;s the line this project earns you — backed by a
+              That&apos;s the line this project earns you, backed by a
               finished dashboard or analysis in your portfolio, not just a
               claim.
             </p>
@@ -214,7 +214,7 @@ export default function CatalogDetail({
             Roadmap
           </h2>
           <p className="mt-2 text-[15px] text-cs-gray-dark/70">
-            Steps unlock in order — finish each one to open the next. The
+            Steps unlock in order, finish each one to open the next. The
             roadmap below is the planned structure for this certification;
             the lessons themselves open at launch.
           </p>
@@ -265,7 +265,7 @@ export default function CatalogDetail({
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">
           CareerStack accounts open at launch. Join during Founding
-          Access — before public launch — and you&rsquo;re in free, for
+          Access, before public launch, and you&rsquo;re in free, for
           good. Claim your place on the list now.
         </p>
         <div className="mt-6">

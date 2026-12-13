@@ -11,11 +11,11 @@ import {
 } from "./icons";
 
 /**
- * "Select a major" — the homepage carousel from the founder's Nov 30
+ * "Select a major", the homepage carousel from the founder's Nov 30
  * sketch. The centered major is featured: its selling bullets and a
  * Select button. Side majors are smaller peeks; majors that aren't live
  * say "Coming soon" and have no Select. Each major's projects and
- * certifications live on that major's own page — never on the homepage.
+ * certifications live on that major's own page, never on the homepage.
  */
 const majors = [
   {

@@ -20,12 +20,12 @@ import {
 
 /**
  * My Portfolio. Before accounts exist this page has two states:
- * locked (the honest default — portfolios belong to accounts) and
+ * locked (the honest default, portfolios belong to accounts) and
  * guest preview, which shows Max exactly what a logged-in student's
  * portfolio will look like: identity, and their projects and
  * certifications inside the portfolio (founder direction, Dec 13,
  * 2026). Founder design rule, same day: the portfolio shows only
- * what a student has STARTED or earned — no zero counters (no
+ * what a student has STARTED or earned, no zero counters (no
  * "0 / 3 completed", no "0 bullets earned"), because a new student
  * should not be greeted by a wall of zeros. Sections appear and fill
  * as the student works. All demo state is device-local; see
@@ -51,7 +51,7 @@ export default function PortfolioView() {
         <p className="mt-3 text-base leading-relaxed text-cs-gray-dark/75">
           Portfolios belong to accounts, and accounts open at launch.
           Join during Founding Access and yours starts the day signup
-          opens — or take the guest preview for a look around now.
+          opens, or take the guest preview for a look around now.
         </p>
         <div className="mt-6 flex flex-col gap-3">
           <Button href="/login" size="lg" className="w-full">
@@ -80,7 +80,7 @@ export default function PortfolioView() {
     <div className="mx-auto w-full max-w-4xl px-4 py-14 sm:px-6">
       <div className="flex flex-wrap items-center gap-3 rounded-xl border border-cs-blue/40 bg-cs-light px-4 py-3">
         <p className="flex-1 text-sm leading-relaxed font-semibold text-cs-navy">
-          Guest preview — this is what a logged-in student sees. Demo
+          Guest preview, this is what a logged-in student sees. Demo
           data lives on this device only; the preview comes out before
           real accounts launch.
         </p>
@@ -107,7 +107,7 @@ export default function PortfolioView() {
             </p>
           </div>
           <span className="rounded-full bg-cs-blue px-3 py-1 text-xs font-bold text-white">
-            Founding Access — preview
+            Founding Access, preview
           </span>
         </div>
       </Card>
@@ -122,7 +122,7 @@ export default function PortfolioView() {
         <Card className="mt-4 p-6">
           <p className="text-[15px] leading-relaxed text-cs-gray-dark/75">
             No projects started yet. When you start one, it lives here
-            with your progress — until then,{" "}
+            with your progress, until then,{" "}
             <Link
               href="/supply-chain"
               className="font-semibold text-cs-blue hover:text-cs-navy"
@@ -173,7 +173,7 @@ export default function PortfolioView() {
         <Card className="mt-4 p-6">
           <p className="text-[15px] leading-relaxed text-cs-gray-dark/75">
             No certifications started yet. Certifications you begin show
-            up here with your roadmap progress —{" "}
+            up here with your roadmap progress.{" "}
             <Link
               href="/supply-chain#certifications"
               className="font-semibold text-cs-blue hover:text-cs-navy"
@@ -213,7 +213,7 @@ export default function PortfolioView() {
       )}
 
       {/* Resume bullets: the section itself only appears once a
-          student has earned one (founder rule, Dec 13, 2026) — no
+          student has earned one (founder rule, Dec 13, 2026), no
           empty "0 earned" placeholder. Earned bullets arrive with
           real project completion in Chunk 5. */}
 
@@ -224,8 +224,8 @@ export default function PortfolioView() {
           className="font-semibold text-cs-blue hover:text-cs-navy"
         >
           Open Settings
-        </Link>{" "}
-        — in preview, your profile actually saves.
+        </Link>
+        . In preview, your profile actually saves.
       </p>
     </div>
   );

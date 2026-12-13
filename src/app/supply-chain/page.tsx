@@ -5,7 +5,7 @@ import SupplyChainHub from "@/components/SupplyChainHub";
 export const metadata: Metadata = {
   title: "Supply Chain Hub",
   description:
-    "Supply Chain projects that pair a real tool with a big company's real public data — Tableau visuals on Nike's supplier network, an Excel inventory model of J&J vs. Pfizer, SQL queries over Walmart sales — plus certifications that prove what you learned.",
+    "Supply Chain projects that pair a real tool with a big company's real public data, Tableau visuals on Nike's supplier network, an Excel inventory model of J&J vs. Pfizer, SQL queries over Walmart sales, plus certifications that prove what you learned.",
 };
 
 export default function SupplyChainPage() {
@@ -23,7 +23,7 @@ export default function SupplyChainPage() {
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
             Projects come first at CareerStack: hands-on work built on real
             company data drawn from public filings and published reports.
-            Certifications support them — structured lessons and assessments
+            Certifications support them, structured lessons and assessments
             that prove what you learned along the way.
           </p>
         </div>
@@ -40,7 +40,7 @@ export default function SupplyChainPage() {
           </h2>
           <p className="mt-3 max-w-xl text-base leading-relaxed text-white/75">
             Accounts open at launch. Join during Founding Access and your
-            access is free for good — projects, certifications, and
+            access is free for good, projects, certifications, and
             portfolio included.
           </p>
           <div className="mt-7">

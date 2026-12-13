@@ -15,7 +15,7 @@ import {
  * Supply Chain hub section from the sketches: heading, the
  * Certifications/Projects toggle, and the matching catalog list.
  * Projects are the core product (real company datasets); certifications
- * are supporting credentials — the toggle order and copy reflect that.
+ * are supporting credentials, the toggle order and copy reflect that.
  */
 export default function SupplyChainHub() {
   const [mode, setMode] = useState<CatalogMode>("projects");
@@ -23,7 +23,7 @@ export default function SupplyChainHub() {
 
   // Deep-link support: /supply-chain#certifications (or a detail page's
   // back link) must LAND on Certifications, not silently default to
-  // Projects — arriving somewhere other than where you tapped is a bug.
+  // Projects, arriving somewhere other than where you tapped is a bug.
   useEffect(() => {
     if (window.location.hash === "#certifications") {
       setMode("certifications");

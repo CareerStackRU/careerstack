@@ -7,8 +7,8 @@ const KEY = "cs-cookie-notice";
 
 /**
  * Storage notice (founder checklist, Dec 13, 2026). CareerStack sets no
- * tracking cookies — the only thing stored is on-device display
- * preferences — so this is an honest notice, not a consent gate for
+ * tracking cookies, the only thing stored is on-device display
+ * preferences, so this is an honest notice, not a consent gate for
  * trackers. It renders only after mount (the server never shows it) and
  * only until dismissed; the dismissal itself is one of the preferences
  * the Cookie Policy names.
@@ -20,7 +20,7 @@ export default function CookieNotice() {
     try {
       if (!localStorage.getItem(KEY)) setVisible(true);
     } catch {
-      // Storage unavailable (private mode etc.) — show nothing rather
+      // Storage unavailable (private mode etc.), show nothing rather
       // than nag on every page.
     }
   }, []);

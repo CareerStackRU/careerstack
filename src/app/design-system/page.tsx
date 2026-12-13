@@ -60,8 +60,8 @@ export default function DesignSystemPage() {
         Tokens &amp; components
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-cs-gray-dark/70">
-        The living reference for the CareerStack brand system. Every page —
-        including this one — is built from these tokens and components.
+        The living reference for the CareerStack brand system. Every page,
+        including this one, is built from these tokens and components.
       </p>
 
       <Section title="Logo">
@@ -101,7 +101,7 @@ export default function DesignSystemPage() {
         </div>
       </Section>
 
-      <Section title="Typography — Inter">
+      <Section title="Typography, Inter">
         <div className="space-y-3">
           <p className="text-5xl font-extrabold tracking-tight text-cs-navy">
             Heading 1 / Extrabold

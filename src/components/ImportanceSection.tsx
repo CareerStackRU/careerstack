@@ -7,14 +7,14 @@ import Card from "./Card";
  *
  * The visual is a REAL attributed quote (founder's pick, Nov 30):
  * Chike Aguh, former Chief Innovation Officer at the U.S. Department of
- * Labor, quoted in Salesforce's "The death of the resume" — linked as
+ * Labor, quoted in Salesforce's "The death of the resume", linked as
  * the source. It is styled as an editorial pull-quote, NOT dressed up
  * as a screenshot or social post.
  */
 const points = [
-  "Recruiters skim a resume in seconds. A transcript tells them you passed — finished projects give them something real to land on.",
+  "Recruiters skim a resume in seconds. A transcript tells them you passed, finished projects give them something real to land on.",
   "Projects become your interview stories: the dataset you worked, the decision you made, the result you can point to.",
-  "Certifications structure the learning and verify you actually finished — proof, not promises.",
+  "Certifications structure the learning and verify you actually finished, proof, not promises.",
 ];
 
 export default function ImportanceSection() {
@@ -64,7 +64,7 @@ export default function ImportanceSection() {
                 rel="noreferrer"
                 className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
               >
-                &ldquo;The death of the resume&rdquo; — Salesforce
+                &ldquo;The death of the resume&rdquo;, Salesforce
               </a>
             </p>
           </Card>
@@ -96,7 +96,7 @@ export default function ImportanceSection() {
           </div>
           <p className="mt-5 text-base leading-relaxed text-cs-gray-dark/80">
             That&rsquo;s the whole idea behind CareerStack: you don&rsquo;t
-            just learn the concepts — you leave with the work to show for it.
+            just learn the concepts, you leave with the work to show for it.
           </p>
         </div>
       </div>

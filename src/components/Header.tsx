@@ -18,16 +18,16 @@ import {
 } from "./icons";
 
 /**
- * Header — founder requirement: logo top-left, links home, on every page.
+ * Header, founder requirement: logo top-left, links home, on every page.
  *
  * Founder direction (Nov 30, 2026): the top nav does NOT list individual
  * majors or utility pages. CareerStack has multiple majors, so the header
- * carries one "Majors" picker — the nav form of the homepage carousel —
+ * carries one "Majors" picker, the nav form of the homepage carousel,
  * and each major lives on its own page. Pricing / About / Contact live in
  * the footer until they earn a top spot (Pricing returns when payments
  * launch). Accounts arrive in a later chunk; until then the Log In /
  * Sign Up button and My Portfolio point at /login, which explains that
- * accounts open with the Founding Access and offers the join — sending
+ * accounts open with the Founding Access and offers the join, sending
  * people halfway down /pricing read as broken (founder, Dec 13, 2026).
  */
 
@@ -107,7 +107,7 @@ function MajorRow({
  * Account menu (founder, Nov 30, 2026; trimmed Dec 13, 2026): a
  * hamburger dropdown at the top right holding the student's own pages.
  * Founder direction Dec 13: projects and certifications live INSIDE the
- * portfolio, so the menu carries only two items for now — My Portfolio
+ * portfolio, so the menu carries only two items for now, My Portfolio
  * and Settings. Real accounts arrive in a later chunk; until then My
  * Portfolio leads to the Founding Access signup, where accounts will open.
  */
