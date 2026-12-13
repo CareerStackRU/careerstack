@@ -53,6 +53,11 @@ export default function CatalogDetail({
                 {item.badge}
               </span>
             )}
+            {item.tool && (
+              <span className="rounded-full bg-cs-navy px-3 py-1 text-xs font-bold text-white">
+                Tool: {item.tool}
+              </span>
+            )}
             {item.levelLabel ? (
               <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
                 Level
@@ -103,6 +108,28 @@ export default function CatalogDetail({
           ))}
         </ul>
       </section>
+
+      {/* Resume payoff (projects) */}
+      {item.resumeLine && (
+        <section aria-labelledby="resume-heading" className="mt-10">
+          <h2
+            id="resume-heading"
+            className="text-2xl font-extrabold tracking-tight text-cs-navy"
+          >
+            On your resume
+          </h2>
+          <div className="mt-4 rounded-2xl border-2 border-dashed border-cs-blue/40 bg-white px-6 py-5">
+            <p className="text-[15px] leading-relaxed font-medium text-cs-gray-dark/90">
+              “{item.resumeLine}”
+            </p>
+            <p className="mt-2 text-sm text-cs-gray-dark/60">
+              That&apos;s the line this project earns you — backed by a
+              finished dashboard or analysis in your portfolio, not just a
+              claim.
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* Dataset honesty note (projects) */}
       {item.datasetNote && (

@@ -12,8 +12,19 @@ export type RoadmapStep = {
 
 export type CatalogItem = {
   title: string;
-  /** URL segment for the detail page, e.g. "inventory-optimization". */
+  /** URL segment for the detail page, e.g. "nike-supplier-network". */
   slug: string;
+  /**
+   * Projects only: the real tool the project is paired with (founder,
+   * Dec 13, 2026) — every project is a tool + a big company's data, so
+   * the pairing is the product. Shown as a chip on the card and detail.
+   */
+  tool?: string;
+  /**
+   * Projects only: the polished resume/LinkedIn bullet a student earns
+   * by finishing the project, shown verbatim on the detail page.
+   */
+  resumeLine?: string;
   /** Two short description lines, rendered as bullets like the sketches. */
   description: string[];
   /** 0–5 */
@@ -66,6 +77,11 @@ export default function CatalogCard({
           {item.badge && (
             <span className="rounded-full bg-cs-light px-2.5 py-0.5 text-xs font-bold text-cs-blue">
               {item.badge}
+            </span>
+          )}
+          {item.tool && (
+            <span className="rounded-full bg-cs-navy px-2.5 py-0.5 text-xs font-bold text-white">
+              {item.tool}
             </span>
           )}
         </span>

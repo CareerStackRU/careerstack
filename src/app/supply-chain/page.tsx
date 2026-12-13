@@ -5,7 +5,7 @@ import SupplyChainHub from "@/components/SupplyChainHub";
 export const metadata: Metadata = {
   title: "Supply Chain Hub",
   description:
-    "Supply Chain projects built on real company datasets, plus certifications that prove what you learned — Inventory Optimization, Procurement Spend Analysis, Logistics Network Design, and more.",
+    "Supply Chain projects that pair a real tool with a big company's real public data — Tableau visuals on Nike's supplier network, an Excel inventory model of J&J vs. Pfizer, SQL queries over Walmart sales — plus certifications that prove what you learned.",
 };
 
 export default function SupplyChainPage() {

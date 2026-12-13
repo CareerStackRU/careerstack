@@ -106,7 +106,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
-      "A focused certification on the discipline behind the Inventory Optimization project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions — how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
+      "A focused certification on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions — how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
     highlights: [
       "How inventory is tracked and counted in practice",
       "Control methods: reorder points, safety stock, and review cycles",
@@ -203,72 +203,94 @@ export const certifications: CatalogItem[] = [
   },
 ];
 
-/** Supply Chain projects from the founder's hub sketch — all use real datasets. */
+/**
+ * Supply Chain projects — each one pairs a real tool with a big company's
+ * real public data (founder format, Nov 30 + Dec 13, 2026): a demo video
+ * works the dataset in the tool, students get the same dataset, copy the
+ * demo, then complete a variation of their own. Difficulties are spread
+ * 2 / 3 / 4 so the three projects read as clearly different.
+ */
 export const projects: CatalogItem[] = [
   {
-    title: "Inventory Optimization",
-    slug: "inventory-optimization",
+    title: "Nike Supplier Network",
+    slug: "nike-supplier-network",
+    tool: "Tableau",
     description: [
-      "Analyze inventory data to reduce holding costs",
-      "and improve efficiency.",
+      "Build Tableau visuals from Nike's real factory data —",
+      "719 factories across 38 countries.",
+    ],
+    difficulty: 2,
+    badge: "Real dataset",
+    icon: <NetworkIcon className={iconClass} />,
+    overview:
+      "Nike doesn't own its factories — it runs one of the most watched supplier networks on earth, and it publishes the map. In this project you follow the demo video in Tableau, working Nike's real factory dataset: every contract factory, what it makes, where it sits, and how many people work there. You build the supplier map, measure where production concentrates, and finish with a dashboard and a sourcing-risk take a recruiter can actually read.",
+    highlights: [
+      "Follow the demo video: clean Nike's factory export and load it into Tableau",
+      "Build an interactive map of 719 factories by country and product type",
+      "Measure concentration — Vietnam alone holds 44.1% of Nike's footwear workers",
+      "Rank the supplier groups Nike depends on most (Taekwang, Changshin, Pou Chen, Feng Tay)",
+      "Your turn: pick a product line or region and write its sourcing-risk brief",
+      "Publish the finished dashboard to your portfolio",
+    ],
+    resumeLine:
+      "Built interactive Tableau dashboards analyzing Nike's published global supplier network — 719 factories across 38 countries — quantifying country concentration and supplier-group dependence",
+    datasetNote:
+      "The dataset is Nike's own published Manufacturing Map data (October 2026 export): factory names, locations, product types, supplier groups, and workforce figures for its Tier 1 contract factories, cleaned and structured for learning. " +
+      DATASET_NOTE,
+  },
+  {
+    title: "J&J vs. Pfizer: Inventory Efficiency",
+    slug: "jnj-vs-pfizer-inventory-efficiency",
+    tool: "Excel",
+    description: [
+      "Model real SEC filing data in Excel — inventory turns,",
+      "days on hand, and the cash conversion cycle.",
     ],
     difficulty: 3,
     badge: "Real dataset",
     icon: <ClipboardListIcon className={iconClass} />,
     overview:
-      "Too much stock ties up cash; too little loses sales. In this project you take a real inventory dataset and do the analysis an inventory planner would do: find where holding costs are hiding, decide what healthy stock levels look like, and back your recommendations with the numbers. You finish with a portfolio-ready summary of your findings and the policy changes you'd make.",
+      "Two pharma giants, billions of dollars of inventory, one question: who runs it tighter? In this project you pull Johnson & Johnson's and Pfizer's real reported numbers from their SEC filings and build the Excel model an analyst would build — inventory turnover, days of inventory on hand, and the full cash conversion cycle, across ten years including the COVID demand shock. You finish with a one-page benchmark memo that takes a position and defends it with your model.",
     highlights: [
-      "Clean and explore a real inventory dataset in a spreadsheet",
-      "Calculate holding costs and identify where they concentrate",
-      "Flag slow-moving and excess stock using turnover analysis",
-      "Set reorder points and safety stock for key items",
-      "Write up recommendations a manager could act on",
-      "Package the finished analysis for your portfolio",
+      "Follow the demo video: pull inventory, COGS, and revenue from SEC EDGAR filings",
+      "Build a clean Excel model from raw filing data — no pre-made template answers",
+      "Calculate inventory turns and days of inventory on hand for both companies",
+      "Add receivables and payables to complete the cash conversion cycle",
+      "Chart the ten-year trend and explain the COVID-era inventory spike",
+      "Your turn: add a third pharma company and rerun the benchmark",
     ],
-    datasetNote: DATASET_NOTE,
+    resumeLine:
+      "Modeled 10 years of Johnson & Johnson and Pfizer inventory data from SEC filings in Excel, benchmarking inventory turnover, days on hand, and cash conversion cycle",
+    datasetNote:
+      "The numbers are Johnson & Johnson's and Pfizer's own reported figures from their SEC 10-K and 10-Q filings, pulled from EDGAR's public data and structured into a workbook for learning. " +
+      DATASET_NOTE,
   },
   {
-    title: "Procurement Spend Analysis",
-    slug: "procurement-spend-analysis",
+    title: "Walmart Demand Patterns",
+    slug: "walmart-demand-patterns",
+    tool: "SQL",
     description: [
-      "Evaluate procurement spending patterns and",
-      "identify cost-saving opportunities.",
+      "Query 420,000+ rows of real Walmart sales data —",
+      "holidays, markdowns, and department demand.",
     ],
-    difficulty: 2,
+    difficulty: 4,
     badge: "Real dataset",
     icon: <CartIcon className={iconClass} />,
     overview:
-      "Every company buys thousands of things from hundreds of suppliers — and few students ever see what that spending actually looks like. In this project you work through real procurement spend data, organize it the way a sourcing analyst would, and surface the savings opportunities hiding in it. A strong first project if you're newer to data work.",
+      "SQL is the language supply chain data actually lives in — and this is a dataset worth querying. Walmart released real weekly sales for 45 stores and their departments, along with the holidays, markdown events, fuel prices, and local conditions around them. In this project you load it into SQL, join the tables, and answer the questions a demand planner asks: how much do holidays really lift sales, what do markdowns do to a department, and which stores behave nothing alike? The most technical project in the track — and the strongest line on the page when it's done.",
     highlights: [
-      "Organize raw spend data by category, supplier, and time period",
-      "Find the suppliers and categories where spend concentrates",
-      "Spot patterns like duplicate suppliers and off-contract buying",
-      "Estimate realistic cost-saving opportunities from the data",
-      "Present your findings in a clear, portfolio-ready summary",
+      "Follow the demo video: load the Walmart tables and write your first joins",
+      "Query weekly sales by store, department, and week across 420,000+ rows",
+      "Measure the holiday effect — Super Bowl, Thanksgiving, Christmas weeks vs. normal weeks",
+      "Test what promotional markdowns actually do to department sales",
+      "Rank stores and departments, and find the ones that break the pattern",
+      "Your turn: pick one store and build its demand profile from your own queries",
     ],
-    datasetNote: DATASET_NOTE,
-  },
-  {
-    title: "Logistics Network Design",
-    slug: "logistics-network-design",
-    description: [
-      "Design an efficient logistics network to minimize",
-      "transportation costs and improve service levels.",
-    ],
-    difficulty: 5,
-    badge: "Real dataset",
-    icon: <NetworkIcon className={iconClass} />,
-    overview:
-      "Where should a company put its warehouses? The answer moves millions of dollars. In this project you use real location, demand, and transportation data to design a distribution network, compare design options side by side, and defend your recommendation on both cost and service level. The most advanced project in the track — and the most impressive in a portfolio.",
-    highlights: [
-      "Map demand and facility locations from a real dataset",
-      "Build and compare multiple network design options",
-      "Estimate transportation cost for each design",
-      "Weigh cost against delivery speed and service level",
-      "Recommend a design and defend the trade-offs you chose",
-      "Package the finished design study for your portfolio",
-    ],
-    datasetNote: DATASET_NOTE,
+    resumeLine:
+      "Analyzed 420,000+ rows of Walmart store sales data in SQL, quantifying holiday and markdown effects on department-level demand across 45 stores",
+    datasetNote:
+      "The dataset is Walmart's historical store sales data (2010–2012, 45 stores, store and department identifiers anonymized), released publicly by Walmart for its recruiting forecasting competition and structured here for learning. " +
+      DATASET_NOTE,
   },
 ];
 
