@@ -5,7 +5,7 @@ import Card from "@/components/Card";
 export const metadata: Metadata = {
   title: "Log In",
   description:
-    "CareerStack accounts open with the Founding 100. Join the list to claim yours — the first 100 students get in free.",
+    "CareerStack accounts open with the Founding 20. Join the list to claim yours — the first 20 students get in free.",
 };
 
 const inputClasses =
@@ -15,7 +15,7 @@ const inputClasses =
  * Log In (founder cleanup, Dec 13, 2026). Until now the header's
  * Log In / Sign Up button dumped visitors halfway down the Pricing
  * page, which read as broken. Accounts do not exist yet (they arrive
- * with the Founding 100), so this page says exactly that, shows the
+ * with the Founding 20), so this page says exactly that, shows the
  * login form disabled — the same honest pattern as Settings — and
  * offers the one real action available today: joining the list.
  * No credentials are collected here, and the page says so.
@@ -30,8 +30,8 @@ export default function LoginPage() {
         Log in to CareerStack
       </h1>
       <p className="mt-3 text-base leading-relaxed text-cs-gray-dark/75">
-        Accounts aren&rsquo;t open yet — they open with the Founding 100,
-        the first 100 students, who get in free. Joining the list is how
+        Accounts aren&rsquo;t open yet — they open with the Founding 20,
+        the first 20 students, who get in free. Joining the list is how
         you claim your account.
       </p>
 
@@ -82,8 +82,8 @@ export default function LoginPage() {
             before launch.
           </p>
           <div className="mt-3">
-            <Button href="/pricing#founding-100" size="lg" className="w-full">
-              Join the Founding 100 — free
+            <Button href="/pricing#founding-20" size="lg" className="w-full">
+              Join the Founding 20 — free
             </Button>
           </div>
         </div>

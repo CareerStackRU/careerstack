@@ -26,7 +26,7 @@ import {
  * the footer until they earn a top spot (Pricing returns when payments
  * launch). Accounts arrive in a later chunk; until then the Log In /
  * Sign Up button and My Portfolio point at /login, which explains that
- * accounts open with the Founding 100 and offers the join — sending
+ * accounts open with the Founding 20 and offers the join — sending
  * people halfway down /pricing read as broken (founder, Dec 13, 2026).
  */
 
@@ -108,7 +108,7 @@ function MajorRow({
  * Founder direction Dec 13: projects and certifications live INSIDE the
  * portfolio, so the menu carries only two items for now — My Portfolio
  * and Settings. Real accounts arrive in a later chunk; until then My
- * Portfolio leads to the Founding 100 signup, where accounts will open.
+ * Portfolio leads to the Founding 20 signup, where accounts will open.
  */
 const accountItems = [
   {

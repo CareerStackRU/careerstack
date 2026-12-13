@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 /**
  * Homepage, per the founder's Nov 30 sketch: a hook, not a catalog.
  * Header (kept) → hero message → "Select a major" carousel → why
- * projects/certifications matter → Founding 100 close → footer (kept).
+ * projects/certifications matter → Founding 20 close → footer (kept).
  * Projects and certifications live ONLY on each major's own page.
  */
 export default function Home() {
@@ -48,13 +48,14 @@ export default function Home() {
             Your first project is the first line of proof.
           </h2>
           <p className="mt-3 max-w-xl text-base leading-relaxed text-white/75">
-            The first 100 students get in free. Pick your major, work a real
+            Founding registration is limited to the first 20 students, free —
+            and it closes when the 20th joins. Pick your major, work a real
             dataset, and finish with something you can actually show — not
             just a course you sat through.
           </p>
           <div className="mt-7">
-            <Button href="/pricing#founding-100" size="lg">
-              Join the Founding 100
+            <Button href="/pricing#founding-20" size="lg">
+              Join the Founding 20
             </Button>
           </div>
         </div>

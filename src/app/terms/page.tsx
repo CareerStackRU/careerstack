@@ -87,7 +87,7 @@ export default function TermsPage() {
 
       <LegalSection heading="Pricing and payments">
         <p>
-          No products are sold through this website today. Founding 100
+          No products are sold through this website today. Founding 20
           access and any future paid plans will be offered under the pricing
           published on the Pricing page at the time of signup, with payment
           terms and any refund policy stated before purchase. See the{" "}

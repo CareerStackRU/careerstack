@@ -103,7 +103,7 @@ export default function Footer() {
             ))}
           </ul>
           <p className="mt-3 text-sm text-cs-gray-dark/70">
-            @career_stack — launch updates and the Founding 100 announcement.
+            @career_stack — launch updates and the Founding 20 announcement.
           </p>
         </div>
       </div>
@@ -113,10 +113,10 @@ export default function Footer() {
           <p>© CareerStack. All rights reserved.</p>
           {/* Founder (Nov 30, 2026): an application link at the very bottom. */}
           <Link
-            href="/pricing#founding-100"
+            href="/pricing#founding-20"
             className="font-semibold text-cs-blue transition-colors hover:text-cs-navy"
           >
-            Apply for the Founding 100 →
+            Apply for the Founding 20 →
           </Link>
         </div>
       </div>

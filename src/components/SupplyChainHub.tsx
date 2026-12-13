@@ -92,12 +92,12 @@ export default function SupplyChainHub() {
 
         <div className="mt-8 text-center">
           {mode === "projects" ? (
-            <Button href="/pricing#founding-100" size="lg">
-              Join the Founding 100
+            <Button href="/pricing#founding-20" size="lg">
+              Join the Founding 20
             </Button>
           ) : (
-            <Button href="/pricing#founding-100" variant="gold" size="lg">
-              Join the Founding 100
+            <Button href="/pricing#founding-20" variant="gold" size="lg">
+              Join the Founding 20
             </Button>
           )}
         </div>
