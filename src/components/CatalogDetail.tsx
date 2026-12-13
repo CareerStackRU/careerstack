@@ -109,6 +109,62 @@ export default function CatalogDetail({
         </ul>
       </section>
 
+      {/* Project kit: downloads + tools (projects; founder, Dec 13, 2026) */}
+      {item.kit && (
+        <section aria-labelledby="kit-heading" className="mt-10">
+          <h2
+            id="kit-heading"
+            className="text-2xl font-extrabold tracking-tight text-cs-navy"
+          >
+            Your project kit
+          </h2>
+          <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-cs-gray-dark/80">
+            Every project starts the same way: the demo video plays right
+            inside the project, and its first minutes are Max downloading
+            the tool and the data with you, step by step. Everything below
+            downloads from inside the project once accounts open.
+          </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <Card className="h-full p-5">
+              <p className="text-sm font-bold tracking-wide text-cs-navy uppercase">
+                In the download
+              </p>
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-cs-gray-dark/80">
+                {item.kit.map((file) => (
+                  <li key={file}>{file}</li>
+                ))}
+              </ul>
+            </Card>
+            {item.toolsNeeded && (
+              <Card className="h-full p-5">
+                <p className="text-sm font-bold tracking-wide text-cs-navy uppercase">
+                  The tool — free
+                </p>
+                {item.toolsNeeded.map((tool) => (
+                  <div key={tool.name} className="mt-3">
+                    {tool.href ? (
+                      <a
+                        href={tool.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-bold text-cs-blue hover:text-cs-navy"
+                      >
+                        {tool.name} →
+                      </a>
+                    ) : (
+                      <p className="font-bold text-cs-navy">{tool.name}</p>
+                    )}
+                    <p className="mt-1 text-[15px] leading-relaxed text-cs-gray-dark/80">
+                      {tool.note}
+                    </p>
+                  </div>
+                ))}
+              </Card>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* Resume payoff (projects) */}
       {item.resumeLine && (
         <section aria-labelledby="resume-heading" className="mt-10">

@@ -232,6 +232,19 @@ export const projects: CatalogItem[] = [
       "Your turn: pick a product line or region and write its sourcing-risk brief",
       "Publish the finished dashboard to your portfolio",
     ],
+    kit: [
+      "Student dataset — Nike supplier factories (CSV · 719 factories, 38 countries)",
+      "Follow-along step sheet — every click in the demo, in order (PDF)",
+      "\"Your turn\" variation brief — the sourcing-risk write-up (PDF)",
+      "Portfolio checklist — what to publish, and where the resume bullet goes",
+    ],
+    toolsNeeded: [
+      {
+        name: "Tableau Desktop Public Edition",
+        note: "Free — the demo is recorded in it, and your dashboard publishes to a free Tableau Public profile",
+        href: "https://public.tableau.com/app/about",
+      },
+    ],
     resumeLine:
       "Built interactive Tableau dashboards analyzing Nike's published global supplier network — 719 factories across 38 countries — quantifying country concentration and supplier-group dependence",
     datasetNote:
@@ -259,6 +272,19 @@ export const projects: CatalogItem[] = [
       "Chart the ten-year trend and explain the COVID-era inventory spike",
       "Your turn: add a third pharma company and rerun the benchmark",
     ],
+    kit: [
+      "Starter workbook — both companies' filing data, structured and ready to model (Excel)",
+      "Source sheet — every figure traced to its SEC filing, so you can check the raw numbers yourself",
+      "Follow-along step sheet — every formula in the demo, in order (PDF)",
+      "\"Your turn\" variation brief — add a third company and rerun the benchmark (PDF)",
+      "Portfolio checklist — the one-page memo format your result ships in",
+    ],
+    toolsNeeded: [
+      {
+        name: "Microsoft Excel or Google Sheets",
+        note: "Excel is free with most school Microsoft 365 accounts; Sheets is free with a Google account — the demo works in either",
+      },
+    ],
     resumeLine:
       "Modeled 10 years of Johnson & Johnson and Pfizer inventory data from SEC filings in Excel, benchmarking inventory turnover, days on hand, and cash conversion cycle",
     datasetNote:
@@ -285,6 +311,20 @@ export const projects: CatalogItem[] = [
       "Test what promotional markdowns actually do to department sales",
       "Rank stores and departments, and find the ones that break the pattern",
       "Your turn: pick one store and build its demand profile from your own queries",
+    ],
+    kit: [
+      "Student database — Walmart store sales, ready to query (SQLite · 420,000+ rows)",
+      "Starter queries — the demo's first joins, saved as a .sql file",
+      "Follow-along step sheet — every query in the demo, in order (PDF)",
+      "\"Your turn\" variation brief — build one store's demand profile (PDF)",
+      "Portfolio checklist — the queries and charts your result ships with",
+    ],
+    toolsNeeded: [
+      {
+        name: "DB Browser for SQLite",
+        note: "Free and open source — the demo is recorded in it; runs on Windows, Mac, and Linux",
+        href: "https://sqlitebrowser.org/dl/",
+      },
     ],
     resumeLine:
       "Analyzed 420,000+ rows of Walmart store sales data in SQL, quantifying holiday and markdown effects on department-level demand across 45 stores",

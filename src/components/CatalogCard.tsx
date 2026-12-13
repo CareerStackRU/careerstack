@@ -39,6 +39,20 @@ export type CatalogItem = {
   icon: ReactNode;
   /** Optional badge, e.g. "Real dataset" on projects. */
   badge?: string;
+  /**
+   * Projects only: the downloadable files in the project kit (founder,
+   * Dec 13, 2026) — the dataset and supporting documents a student
+   * downloads from inside the project. Downloads open with accounts;
+   * the detail page lists them now so students know exactly what a
+   * project includes.
+   */
+  kit?: string[];
+  /**
+   * Projects only: the free tool(s) the project runs in, with the
+   * official download page where one exists. Max demonstrates
+   * downloading the tool and the data in the demo video.
+   */
+  toolsNeeded?: { name: string; note: string; href?: string }[];
   /** Detail page: one-paragraph overview. */
   overview: string;
   /**
