@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import { buttonClasses } from "./Button";
+import { exitDemo, useDemoMode } from "@/lib/demo";
 import {
   CalculatorIcon,
   ChartIcon,
@@ -110,24 +111,30 @@ function MajorRow({
  * and Settings. Real accounts arrive in a later chunk; until then My
  * Portfolio leads to the Founding Access signup, where accounts will open.
  */
-const accountItems = [
-  {
-    label: "My Portfolio",
-    icon: <UserIcon className="h-5 w-5" />,
-    href: JOIN_HREF,
-  },
-  {
-    label: "Settings",
-    icon: <GearIcon className="h-5 w-5" />,
-    href: "/settings",
-  },
-];
+type AccountItem = { label: string; icon: ReactNode; href: string };
+
+function accountItems(demo: boolean): AccountItem[] {
+  return [
+    {
+      label: "My Portfolio",
+      icon: <UserIcon className="h-5 w-5" />,
+      // In guest preview the portfolio is real (device-local demo);
+      // otherwise it leads to /login, where accounts will open.
+      href: demo ? "/portfolio" : JOIN_HREF,
+    },
+    {
+      label: "Settings",
+      icon: <GearIcon className="h-5 w-5" />,
+      href: "/settings",
+    },
+  ];
+}
 
 function AccountRow({
   item,
   onNavigate,
 }: {
-  item: (typeof accountItems)[number];
+  item: AccountItem;
   onNavigate?: () => void;
 }) {
   return (
@@ -152,6 +159,22 @@ export default function Header() {
   const [majorsOpen, setMajorsOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const pathname = usePathname();
+  const demo = useDemoMode();
+  const items = accountItems(demo);
+
+  const exitRow = demo ? (
+    <button
+      type="button"
+      onClick={() => {
+        exitDemo();
+        setAccountOpen(false);
+        setMobileOpen(false);
+      }}
+      className="mt-1 w-full rounded-xl border-t border-cs-gray-light px-3 pt-3 pb-2 text-left text-[15px] font-bold text-cs-gray-dark/70 transition-colors hover:text-cs-navy"
+    >
+      Exit guest preview
+    </button>
+  ) : null;
 
   // Any navigation closes all menus.
   useEffect(() => {
@@ -216,12 +239,26 @@ export default function Header() {
             )}
           </div>
 
-          <Link
-            href={JOIN_HREF}
-            className={`${buttonClasses("primary", "md")} hidden md:inline-flex`}
-          >
-            Log In / Sign Up
-          </Link>
+          {demo ? (
+            <button
+              type="button"
+              onClick={() => setAccountOpen((v) => !v)}
+              aria-expanded={accountOpen}
+              className={`${buttonClasses("secondary", "md")} hidden md:inline-flex`}
+            >
+              <span className="flex h-5 w-5 items-center justify-center rounded-full bg-cs-blue text-[11px] font-extrabold text-white">
+                G
+              </span>
+              Guest preview
+            </button>
+          ) : (
+            <Link
+              href={JOIN_HREF}
+              className={`${buttonClasses("primary", "md")} hidden md:inline-flex`}
+            >
+              Log In / Sign Up
+            </Link>
+          )}
 
           {/* Account hamburger (desktop) */}
           <div className="relative hidden md:block">
@@ -248,13 +285,14 @@ export default function Header() {
                   <p className="px-3 pt-2 pb-1 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/70 uppercase">
                     Your account
                   </p>
-                  {accountItems.map((item) => (
+                  {items.map((item) => (
                     <AccountRow
                       key={item.label}
                       item={item}
                       onNavigate={() => setAccountOpen(false)}
                     />
                   ))}
+                  {exitRow}
                 </div>
               </>
             )}
@@ -299,23 +337,26 @@ export default function Header() {
             Your account
           </p>
           <div className="flex flex-col">
-            {accountItems.map((item) => (
+            {items.map((item) => (
               <AccountRow
                 key={item.label}
                 item={item}
                 onNavigate={() => setMobileOpen(false)}
               />
             ))}
+            {exitRow}
           </div>
-          <div className="mt-3 px-3 pb-2">
-            <Link
-              href={JOIN_HREF}
-              onClick={() => setMobileOpen(false)}
-              className={`${buttonClasses("primary", "md")} w-full`}
-            >
-              Log In / Sign Up
-            </Link>
-          </div>
+          {!demo && (
+            <div className="mt-3 px-3 pb-2">
+              <Link
+                href={JOIN_HREF}
+                onClick={() => setMobileOpen(false)}
+                className={`${buttonClasses("primary", "md")} w-full`}
+              >
+                Log In / Sign Up
+              </Link>
+            </div>
+          )}
         </nav>
       )}
     </header>

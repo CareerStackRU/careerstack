@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Button from "@/components/Button";
 import Card from "@/components/Card";
+import GuestPreview from "@/components/GuestPreview";
 
 export const metadata: Metadata = {
   title: "Log In",
@@ -88,6 +89,8 @@ export default function LoginPage() {
           </div>
         </div>
       </Card>
+
+      <GuestPreview />
 
       <p className="mt-5 text-center text-sm leading-relaxed text-cs-gray-dark/70">
         CareerStack will never ask for your password by email, DM, or
