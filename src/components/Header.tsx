@@ -6,14 +6,11 @@ import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import { buttonClasses } from "./Button";
 import {
-  AwardIcon,
-  BriefcaseIcon,
   CalculatorIcon,
   ChartIcon,
   ChevronRightIcon,
   CloseIcon,
   GearIcon,
-  MailIcon,
   MenuIcon,
   TruckIcon,
   UserIcon,
@@ -104,25 +101,17 @@ function MajorRow({
 }
 
 /**
- * Account menu (founder, Nov 30, 2026): a hamburger dropdown at the top
- * right holding the student's own pages. Real accounts arrive in a later
- * chunk — until then every item leads to the Founding 100 signup, which
- * is where accounts will open, and the panel says so.
+ * Account menu (founder, Nov 30, 2026; trimmed Dec 13, 2026): a
+ * hamburger dropdown at the top right holding the student's own pages.
+ * Founder direction Dec 13: projects and certifications live INSIDE the
+ * portfolio, so the menu carries only two items for now — My Portfolio
+ * and Settings. Real accounts arrive in a later chunk; until then My
+ * Portfolio leads to the Founding 100 signup, where accounts will open.
  */
 const accountItems = [
   {
     label: "My Portfolio",
     icon: <UserIcon className="h-5 w-5" />,
-    href: JOIN_HREF,
-  },
-  {
-    label: "My Projects",
-    icon: <BriefcaseIcon className="h-5 w-5" />,
-    href: JOIN_HREF,
-  },
-  {
-    label: "My Certifications",
-    icon: <AwardIcon className="h-5 w-5" />,
     href: JOIN_HREF,
   },
   {
@@ -250,35 +239,6 @@ export default function Header() {
                       onNavigate={() => setAccountOpen(false)}
                     />
                   ))}
-                  <div className="mt-1 border-t border-cs-gray-light px-3 pt-3 pb-2">
-                    <p className="text-sm leading-relaxed text-cs-gray-dark/60">
-                      Accounts open with the Founding 100 — join the list to
-                      claim yours.
-                    </p>
-                    <div className="mt-2 flex gap-4 text-sm font-semibold">
-                      <Link
-                        href="/about"
-                        onClick={() => setAccountOpen(false)}
-                        className="text-cs-blue hover:text-cs-navy"
-                      >
-                        About
-                      </Link>
-                      <Link
-                        href="/pricing"
-                        onClick={() => setAccountOpen(false)}
-                        className="text-cs-blue hover:text-cs-navy"
-                      >
-                        Pricing
-                      </Link>
-                      <Link
-                        href="/contact"
-                        onClick={() => setAccountOpen(false)}
-                        className="inline-flex items-center gap-1 text-cs-blue hover:text-cs-navy"
-                      >
-                        <MailIcon className="h-4 w-4" /> Contact
-                      </Link>
-                    </div>
-                  </div>
                 </div>
               </>
             )}
