@@ -158,7 +158,7 @@ export default function SettingsPage() {
             <Section
               title="Integrations"
               description="Connect CareerStack to the places your career already lives."
-              badge="With accounts"
+              badge="Not ready yet"
             >
               <div className="flex items-center justify-between gap-4 py-1">
                 <div className="flex items-center gap-3">
