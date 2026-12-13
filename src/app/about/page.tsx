@@ -104,12 +104,12 @@ export default function AboutPage() {
           Sound like something you&rsquo;d use?
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">
-          The first 20 students get in free at launch. See how the Founding
-          100 works.
+          Join during Founding Access — before public launch — and
+          it&rsquo;s free for good. See how it works.
         </p>
         <div className="mt-6">
-          <Button href="/pricing#founding-20" size="lg">
-            Join the Founding 20
+          <Button href="/pricing#founding-access" size="lg">
+            Claim Founding Access
           </Button>
         </div>
       </section>

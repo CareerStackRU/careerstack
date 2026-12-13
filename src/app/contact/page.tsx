@@ -20,7 +20,7 @@ const channels = [
   },
   {
     title: "Instagram",
-    line: "Launch updates, the Founding 20 announcement, and behind-the-scenes build posts.",
+    line: "Launch updates, founding news, and behind-the-scenes build posts.",
     detail: "@career_stack",
     href: "https://www.instagram.com/career_stack/",
     action: "Open Instagram",

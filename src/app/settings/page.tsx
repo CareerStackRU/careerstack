@@ -15,7 +15,7 @@ export const metadata: Metadata = {
  * Settings (founder, Nov 30, 2026). The THEME is live today — saved on
  * this device. Everything else is the agreed layout shown disabled:
  * those settings belong to an account, and accounts open with the
- * Founding 20. Nothing here pretends to save to a server yet.
+ * Founding Access. Nothing here pretends to save to a server yet.
  */
 
 function Section({
@@ -82,9 +82,9 @@ export default function SettingsPage() {
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-cs-gray-dark/75">
         Your theme and accent color work right now and are saved on this
         device. The rest of this page activates with your account when the
-        Founding 20 opens —{" "}
+        Founding Access opens —{" "}
         <Link
-          href="/pricing#founding-20"
+          href="/pricing#founding-access"
           className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy"
         >
           join the list
@@ -255,7 +255,7 @@ export default function SettingsPage() {
               <div className="flex flex-col gap-3 text-[15px]">
                 <p className="text-cs-gray-dark/75">
                   Plan: <strong className="text-cs-navy">Not joined yet</strong>{" "}
-                  — the Founding 20 is free for the first 20 students.
+                  — Founding Access is free until public launch.
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <button

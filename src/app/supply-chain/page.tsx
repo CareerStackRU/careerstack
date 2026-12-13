@@ -32,19 +32,20 @@ export default function SupplyChainPage() {
       {/* Toggle + full catalog (cards link to detail pages) */}
       <SupplyChainHub />
 
-      {/* Founding 20 CTA */}
+      {/* Founding Access CTA */}
       <section className="bg-cs-navy">
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-16 text-center sm:px-6">
           <h2 className="text-3xl font-extrabold tracking-tight text-white">
-            The first 20 students get in free.
+            Free until public launch.
           </h2>
           <p className="mt-3 max-w-xl text-base leading-relaxed text-white/75">
-            Accounts open at launch. Join the Founding 20 list and your
-            access is free — projects, certifications, and portfolio included.
+            Accounts open at launch. Join during Founding Access and your
+            access is free for good — projects, certifications, and
+            portfolio included.
           </p>
           <div className="mt-7">
-            <Button href="/pricing#founding-20" size="lg">
-              Join the Founding 20
+            <Button href="/pricing#founding-access" size="lg">
+              Claim Founding Access
             </Button>
           </div>
         </div>

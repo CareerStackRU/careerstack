@@ -7,8 +7,8 @@ import DifficultyStars from "./DifficultyStars";
 /**
  * Shared detail page for a project or certification: overview, what
  * you'll do/learn, difficulty, the honest dataset note (projects) or the
- * unlock-in-order roadmap (certifications), and the Founding 20 CTA.
- * Accounts do not exist yet, so the CTA joins the Founding 20 — there is
+ * unlock-in-order roadmap (certifications), and the Founding Access CTA.
+ * Accounts do not exist yet, so the CTA joins the Founding Access — there is
  * no fake enroll button.
  */
 export default function CatalogDetail({
@@ -208,16 +208,17 @@ export default function CatalogDetail({
             : "Be one of the first to earn it."}
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-[15px] leading-relaxed text-white/75">
-          CareerStack accounts open at launch. The first 20 students — the
-          Founding 20 — get in free. Claim your place on the list now.
+          CareerStack accounts open at launch. Join during Founding
+          Access — before public launch — and you&rsquo;re in free, for
+          good. Claim your place on the list now.
         </p>
         <div className="mt-6">
           <Button
-            href="/pricing#founding-20"
+            href="/pricing#founding-access"
             variant={isProject ? "primary" : "gold"}
             size="lg"
           >
-            Join the Founding 20
+            Claim Founding Access
           </Button>
         </div>
       </section>
