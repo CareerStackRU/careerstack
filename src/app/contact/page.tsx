@@ -70,11 +70,51 @@ export default function ContactPage() {
         ))}
       </div>
 
-      <p className="mt-8 text-sm leading-relaxed text-cs-gray-dark/60">
+      <p className="mt-8 text-sm leading-relaxed text-cs-gray-dark/70">
         There&rsquo;s no contact form on purpose: until accounts launch, email
         and Instagram are the real channels, and we&rsquo;d rather link you
         to those than show a form that goes nowhere.
       </p>
+
+      <section aria-labelledby="business-heading" className="mt-10">
+        <h2
+          id="business-heading"
+          className="text-xl font-extrabold tracking-tight text-cs-navy"
+        >
+          Business details
+        </h2>
+        <dl className="mt-3 space-y-1.5 text-[15px] leading-relaxed text-cs-gray-dark/80">
+          <div>
+            <dt className="inline font-semibold text-cs-navy">Name: </dt>
+            <dd className="inline">CareerStack (careerstack.us)</dd>
+          </div>
+          <div>
+            <dt className="inline font-semibold text-cs-navy">What it is: </dt>
+            <dd className="inline">
+              A student-built learning platform, currently in development
+              and pre-launch. CareerStack is not yet a registered company
+              and is not affiliated with Rutgers University.
+            </dd>
+          </div>
+          <div>
+            <dt className="inline font-semibold text-cs-navy">Based in: </dt>
+            <dd className="inline">New Brunswick, New Jersey</dd>
+          </div>
+          <div>
+            <dt className="inline font-semibold text-cs-navy">Contact: </dt>
+            <dd className="inline">max@careerstack.us</dd>
+          </div>
+        </dl>
+        <p className="mt-4 text-sm leading-relaxed text-cs-gray-dark/70">
+          Emailing us means we keep the thread so we can reply and keep our
+          records straight — that&rsquo;s the only use. Ask at any time and
+          we&rsquo;ll delete it; see{" "}
+          <a href="/privacy" className="font-semibold text-cs-blue hover:text-cs-navy">
+            Deleting your data
+          </a>{" "}
+          in the Privacy Policy.
+        </p>
+      </section>
     </div>
   );
 }

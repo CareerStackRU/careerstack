@@ -14,7 +14,7 @@ export default function LegalPage({
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-14 sm:px-6">
       <p className="inline-flex rounded-full bg-cs-gold px-3 py-1 text-xs font-bold text-cs-navy">
-        Draft — November 2026
+        Draft — updated December 2026
       </p>
       <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-cs-navy">
         {title}

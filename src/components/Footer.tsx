@@ -12,6 +12,8 @@ const quickLinks = [
 const legal = [
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Terms of Service", href: "/terms" },
+  { label: "Cookie Policy", href: "/cookie-policy" },
+  { label: "Refund Policy", href: "/refund-policy" },
 ];
 
 /**
@@ -33,6 +35,16 @@ export default function Footer() {
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-cs-gray-dark/70">
             Empowering students with the skills, experience, and confidence to
             build successful careers.
+          </p>
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-cs-gray-dark/70">
+            CareerStack is a student-built project based in New Brunswick,
+            NJ. Contact:{" "}
+            <a
+              href="mailto:max@careerstack.us"
+              className="font-semibold text-cs-blue hover:text-cs-navy"
+            >
+              max@careerstack.us
+            </a>
           </p>
         </div>
 
@@ -90,14 +102,14 @@ export default function Footer() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-sm text-cs-gray-dark/60">
+          <p className="mt-3 text-sm text-cs-gray-dark/70">
             @career_stack — launch updates and the Founding 100 announcement.
           </p>
         </div>
       </div>
 
       <div className="border-t border-cs-gray-light py-5">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-2 px-4 text-sm text-cs-gray-dark/60 sm:flex-row sm:px-6">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-2 px-4 text-sm text-cs-gray-dark/70 sm:flex-row sm:px-6">
           <p>© CareerStack. All rights reserved.</p>
           {/* Founder (Nov 30, 2026): an application link at the very bottom. */}
           <Link

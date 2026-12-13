@@ -67,7 +67,7 @@ export default function SelectMajor() {
       type="button"
       onClick={() => rotate(side === "left" ? -1 : 1)}
       aria-label={`Bring ${major.name} to the center`}
-      className="hidden w-44 shrink-0 cursor-pointer sm:block lg:w-52"
+      className="hidden w-44 shrink-0 cursor-pointer rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue sm:block lg:w-52"
     >
       <Card className="flex h-full flex-col items-center justify-center p-5 text-center transition-shadow hover:shadow-md">
         <span className="flex h-11 w-11 items-center justify-center rounded-full bg-cs-light text-cs-blue">
@@ -76,14 +76,14 @@ export default function SelectMajor() {
         <span className="mt-2.5 block text-base font-bold text-cs-navy">
           {major.name}
         </span>
-        <span className="mt-2 block text-sm leading-relaxed text-cs-gray-dark/60">
+        <span className="mt-2 block text-sm leading-relaxed text-cs-gray-dark/70">
           {major.tagline}
         </span>
         <span
           className={`mt-3 rounded-full px-2.5 py-0.5 text-xs font-bold ${
             major.live
               ? "bg-cs-blue text-white"
-              : "bg-cs-gray-light text-cs-gray-dark/60"
+              : "bg-cs-gray-light text-cs-gray-dark/70"
           }`}
         >
           {major.live ? "Live now" : "Coming soon"}
@@ -152,7 +152,7 @@ export default function SelectMajor() {
                 Select
               </Button>
             ) : (
-              <span className="inline-block rounded-full bg-cs-gray-light px-4 py-1.5 text-sm font-bold text-cs-gray-dark/60">
+              <span className="inline-block rounded-full bg-cs-gray-light px-4 py-1.5 text-sm font-bold text-cs-gray-dark/70">
                 Coming soon
               </span>
             )}
@@ -171,7 +171,8 @@ export default function SelectMajor() {
             type="button"
             onClick={() => setCenter(i)}
             aria-label={`Show ${m.name}`}
-            className={`h-2.5 w-2.5 rounded-full transition-colors ${
+            aria-current={i === center || undefined}
+            className={`h-2.5 w-2.5 rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue ${
               i === center ? "bg-cs-blue" : "bg-cs-gray-light hover:bg-cs-blue/40"
             }`}
           />

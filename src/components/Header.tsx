@@ -158,6 +158,20 @@ export default function Header() {
     setAccountOpen(false);
   }, [pathname]);
 
+  // Escape closes any open menu (keyboard navigation).
+  useEffect(() => {
+    if (!mobileOpen && !majorsOpen && !accountOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        setMajorsOpen(false);
+        setAccountOpen(false);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [mobileOpen, majorsOpen, accountOpen]);
+
   return (
     <header className="sticky top-0 z-40 border-b border-cs-gray-light bg-white backdrop-blur">
       <div className="mx-auto flex h-[72px] w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
@@ -229,7 +243,7 @@ export default function Header() {
                   className="fixed inset-0 z-10 cursor-default"
                 />
                 <div className="absolute right-0 z-20 mt-2 w-72 rounded-2xl border border-cs-gray-light bg-white p-2 shadow-lg">
-                  <p className="px-3 pt-2 pb-1 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
+                  <p className="px-3 pt-2 pb-1 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/70 uppercase">
                     Your account
                   </p>
                   {accountItems.map((item) => (
@@ -267,7 +281,7 @@ export default function Header() {
           aria-label="Mobile"
           className="border-t border-cs-gray-light bg-white px-4 py-3 md:hidden"
         >
-          <p className="px-3 pt-1 pb-2 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
+          <p className="px-3 pt-1 pb-2 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/70 uppercase">
             Majors
           </p>
           <div className="flex flex-col">
@@ -279,7 +293,7 @@ export default function Header() {
               />
             ))}
           </div>
-          <p className="px-3 pt-4 pb-2 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/50 uppercase">
+          <p className="px-3 pt-4 pb-2 text-xs font-bold tracking-[0.14em] text-cs-gray-dark/70 uppercase">
             Your account
           </p>
           <div className="flex flex-col">

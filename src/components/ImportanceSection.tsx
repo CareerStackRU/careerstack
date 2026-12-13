@@ -56,7 +56,7 @@ export default function ImportanceSection() {
                 </span>
               </span>
             </div>
-            <p className="mt-5 text-sm text-cs-gray-dark/50">
+            <p className="mt-5 text-sm text-cs-gray-dark/70">
               Quoted in{" "}
               <a
                 href="https://www.salesforce.com/blog/death-of-resume/?bc=OTH"

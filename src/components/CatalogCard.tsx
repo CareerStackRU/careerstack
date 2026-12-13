@@ -99,7 +99,7 @@ export default function CatalogCard({
 
       {item.levelLabel ? (
         <span className="hidden shrink-0 flex-col items-end gap-1 sm:flex">
-          <span className="text-xs font-medium text-cs-gray-dark/50">
+          <span className="text-xs font-medium text-cs-gray-dark/70">
             Level
           </span>
           <span className="rounded-full bg-cs-gold/15 px-3 py-1 text-sm font-bold text-cs-navy">
@@ -108,7 +108,7 @@ export default function CatalogCard({
         </span>
       ) : (
         <span className="hidden shrink-0 flex-col items-end gap-1 sm:flex">
-          <span className="text-xs font-medium text-cs-gray-dark/50">
+          <span className="text-xs font-medium text-cs-gray-dark/70">
             Difficulty
           </span>
           <DifficultyStars value={item.difficulty} />

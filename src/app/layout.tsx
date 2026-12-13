@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AIBubble from "@/components/AIBubble";
+import CookieNotice from "@/components/CookieNotice";
 import { ACCENTS } from "@/lib/accent";
 
 const inter = Inter({
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex flex-1 flex-col">{children}</main>
         <Footer />
         <AIBubble />
+        <CookieNotice />
       </body>
     </html>
   );

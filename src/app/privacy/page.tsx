@@ -41,6 +41,16 @@ export default function PrivacyPage() {
         </p>
       </LegalSection>
 
+      <LegalSection heading="We collect as little as possible">
+        <p>
+          CareerStack is built to not need your data. There are no accounts,
+          no sign-up forms, and no analytics on this site today, so there is
+          almost nothing to collect. When a feature would need information,
+          we will ask only for what that feature requires — and this policy
+          will name it before the feature launches.
+        </p>
+      </LegalSection>
+
       <LegalSection heading="How we use information">
         <p>
           We use information to operate and secure the website, respond to
@@ -53,8 +63,33 @@ export default function PrivacyPage() {
       <LegalSection heading="Cookies">
         <p>
           This site does not set advertising or cross-site tracking cookies.
-          If a future feature needs cookies to work (for example, staying
+          Your theme and accent choices are stored only on your own device
+          (in local storage) so the site looks the way you left it — they
+          never leave your browser. The full details are in our{" "}
+          <a href="/cookie-policy" className="font-semibold text-cs-blue hover:text-cs-navy">
+            Cookie Policy
+          </a>
+          . If a future feature needs cookies to work (for example, staying
           signed in), this policy will say so before that feature launches.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="Children">
+        <p>
+          CareerStack is built for college students and is not directed at
+          children under 13. We do not knowingly collect information from
+          children under 13; if you believe a child has sent us information,
+          email us and we will delete it.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="Email and unsubscribe">
+        <p>
+          CareerStack sends no marketing email today. When launch emails
+          begin, every one will carry a working unsubscribe link, and
+          unsubscribing will stop future launch emails — no questions, no
+          dark patterns. Replying to a message you sent us is not marketing
+          and is not affected.
         </p>
       </LegalSection>
 
@@ -72,6 +107,18 @@ export default function PrivacyPage() {
           You can ask what information we hold about you, ask us to correct
           it, or ask us to delete it, by emailing max@careerstack.us. We will
           respond within a reasonable time.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="Deleting your data">
+        <p>
+          To have your information deleted, email{" "}
+          <strong>max@careerstack.us</strong> with the subject line{" "}
+          <strong>&ldquo;Delete my data.&rdquo;</strong> We will delete what
+          we hold about you — today that means any email thread or message
+          history with us — and confirm by reply when it is done. When
+          accounts launch, deletion will also be available inside Settings,
+          and this section will be updated.
         </p>
       </LegalSection>
 

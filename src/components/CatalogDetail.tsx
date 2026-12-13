@@ -39,7 +39,7 @@ export default function CatalogDetail({
         <div className="min-w-0">
           <p
             className={`text-sm font-bold tracking-[0.18em] uppercase ${
-              isProject ? "text-cs-blue" : "text-cs-gold"
+              isProject ? "text-cs-blue" : "text-cs-gold-dark"
             }`}
           >
             {isProject ? "Project" : "Certification"}

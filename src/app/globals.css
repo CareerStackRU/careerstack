@@ -13,6 +13,7 @@
   --color-cs-gray-dark: #1f2937; /* Dark Gray — body text */
   --color-cs-gray-light: #f3f4f6; /* Light Gray — borders & secondary bg */
   --color-cs-gold: #f5b301; /* Gold — Certifications toggle active, stars */
+  --color-cs-gold-dark: #8a5a00; /* Dark gold — gold TEXT on light bg (contrast) */
 
   --font-sans: var(--font-inter), ui-sans-system, system-ui, -apple-system,
     "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -46,6 +47,11 @@ body {
 
 .dark .text-cs-navy {
   color: #eaf2ff;
+}
+
+.dark .text-cs-gold-dark {
+  /* Bright gold reads correctly on dark surfaces. */
+  color: #f5b301;
 }
 
 .dark .bg-cs-navy {

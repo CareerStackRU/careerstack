@@ -180,7 +180,7 @@ export default function SettingsPage() {
                   Connect
                 </button>
               </div>
-              <p className="mt-3 text-sm text-cs-gray-dark/50">
+              <p className="mt-3 text-sm text-cs-gray-dark/70">
                 Full auto-posting needs LinkedIn&rsquo;s API approval; a
                 one-click share may launch first.
               </p>
