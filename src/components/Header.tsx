@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 import Logo from "./Logo";
 import { buttonClasses } from "./Button";
 import { exitDemo, useDemoMode } from "@/lib/demo";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
+import { createClient } from "@/lib/supabase/client";
 import {
   CalculatorIcon,
   ChartIcon,
@@ -113,14 +115,14 @@ function MajorRow({
  */
 type AccountItem = { label: string; icon: ReactNode; href: string };
 
-function accountItems(demo: boolean): AccountItem[] {
+function accountItems(demo: boolean, signedIn: boolean): AccountItem[] {
   return [
     {
       label: "My Portfolio",
       icon: <UserIcon className="h-5 w-5" />,
-      // In guest preview the portfolio is real (device-local demo);
-      // otherwise it leads to /login, where accounts will open.
-      href: demo ? "/portfolio" : JOIN_HREF,
+      // Guest preview and real accounts both have a real portfolio;
+      // a signed-out visitor goes to /login first.
+      href: demo || signedIn ? "/portfolio" : JOIN_HREF,
     },
     {
       label: "Settings",
@@ -160,7 +162,46 @@ export default function Header() {
   const [accountOpen, setAccountOpen] = useState(false);
   const pathname = usePathname();
   const demo = useDemoMode();
-  const items = accountItems(demo);
+  const live = isSupabaseConfigured();
+  const [userName, setUserName] = useState<string | null>(null);
+
+  // Real session state (live mode only). The header listens for
+  // sign-in and sign-out so it never shows a stale state.
+  useEffect(() => {
+    if (!live) return;
+    const supabase = createClient();
+    const apply = (user: { email?: string; user_metadata?: { full_name?: string } } | null) => {
+      setUserName(
+        user ? user.user_metadata?.full_name || user.email || "Account" : null,
+      );
+    };
+    supabase.auth.getUser().then(({ data: { user } }) => apply(user));
+    const { data: sub } = supabase.auth.onAuthStateChange((_e, session) =>
+      apply(session?.user ?? null),
+    );
+    return () => sub.subscription.unsubscribe();
+  }, [live]);
+
+  const signedIn = live && userName !== null;
+  const items = accountItems(demo, signedIn);
+
+  const signOut = async () => {
+    const supabase = createClient();
+    await supabase.auth.signOut();
+    setAccountOpen(false);
+    setMobileOpen(false);
+    window.location.href = "/";
+  };
+
+  const signOutRow = signedIn ? (
+    <button
+      type="button"
+      onClick={signOut}
+      className="mt-1 w-full rounded-xl border-t border-cs-gray-light px-3 pt-3 pb-2 text-left text-[15px] font-bold text-cs-gray-dark/70 transition-colors hover:text-cs-navy"
+    >
+      Sign out ({userName})
+    </button>
+  ) : null;
 
   const exitRow = demo ? (
     <button
@@ -251,6 +292,18 @@ export default function Header() {
               </span>
               Guest preview
             </button>
+          ) : signedIn ? (
+            <button
+              type="button"
+              onClick={() => setAccountOpen((v) => !v)}
+              aria-expanded={accountOpen}
+              className={`${buttonClasses("secondary", "md")} hidden max-w-56 md:inline-flex`}
+            >
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-cs-blue text-[11px] font-extrabold text-white">
+                {(userName ?? "A").charAt(0).toUpperCase()}
+              </span>
+              <span className="truncate">{userName}</span>
+            </button>
           ) : (
             <Link
               href={JOIN_HREF}
@@ -293,6 +346,7 @@ export default function Header() {
                     />
                   ))}
                   {exitRow}
+                  {signOutRow}
                 </div>
               </>
             )}
@@ -345,8 +399,9 @@ export default function Header() {
               />
             ))}
             {exitRow}
+            {signOutRow}
           </div>
-          {!demo && (
+          {!demo && !signedIn && (
             <div className="mt-3 px-3 pb-2">
               <Link
                 href={JOIN_HREF}

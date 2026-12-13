@@ -17,6 +17,7 @@ import {
   useDemoMode,
   type DemoProfile,
 } from "@/lib/demo";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 /**
  * My Portfolio. Before accounts exist this page has two states:
@@ -49,13 +50,13 @@ export default function PortfolioView() {
           Your proof of work lives here
         </h1>
         <p className="mt-3 text-base leading-relaxed text-cs-gray-dark/75">
-          Portfolios belong to accounts, and accounts open at launch.
-          Join during Founding Access and yours starts the day signup
-          opens, or take the guest preview for a look around now.
+          {isSupabaseConfigured()
+            ? "Portfolios belong to accounts. Log in to see yours, or create a free account during Founding Access."
+            : "Portfolios belong to accounts, and accounts open at launch. Join during Founding Access and yours starts the day signup opens, or take the guest preview for a look around now."}
         </p>
         <div className="mt-6 flex flex-col gap-3">
           <Button href="/login" size="lg" className="w-full">
-            Log in / guest preview
+            {isSupabaseConfigured() ? "Log in" : "Log in / guest preview"}
           </Button>
           <Button href="/pricing#founding-access" variant="secondary" size="lg" className="w-full">
             Claim Founding Access

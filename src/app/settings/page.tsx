@@ -5,6 +5,7 @@ import AccentControl from "@/components/AccentControl";
 import Card from "@/components/Card";
 import SettingsSections from "@/components/SettingsSections";
 import ThemeControl from "@/components/ThemeControl";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
 
 export const metadata: Metadata = {
   title: "Settings",
@@ -60,16 +61,25 @@ export default function SettingsPage() {
         Settings
       </h1>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-cs-gray-dark/75">
-        Your theme and accent color work right now and are saved on this
-        device. The account sections below activate with real accounts,
-        or unlock them right now in the{" "}
-        <Link
-          href="/login"
-          className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy"
-        >
-          guest preview
-        </Link>
-        .
+        {isSupabaseConfigured() ? (
+          <>
+            Your theme and accent color are saved on this device. The
+            account sections below are live when you are signed in.
+          </>
+        ) : (
+          <>
+            Your theme and accent color work right now and are saved on
+            this device. The account sections below activate with real
+            accounts, or unlock them right now in the{" "}
+            <Link
+              href="/login"
+              className="font-semibold text-cs-blue underline decoration-cs-blue/40 underline-offset-2 hover:text-cs-navy"
+            >
+              guest preview
+            </Link>
+            .
+          </>
+        )}
       </p>
 
       <div className="mt-10 flex flex-col gap-6">

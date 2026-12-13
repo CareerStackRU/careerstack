@@ -12,6 +12,9 @@ import {
   type DemoPrefs,
   type DemoProfile,
 } from "@/lib/demo";
+import { isSupabaseConfigured } from "@/lib/supabase/config";
+import { createClient } from "@/lib/supabase/client";
+import SettingsLive from "./SettingsLive";
 
 /**
  * The account-gated Settings sections. Normally they render disabled,
@@ -96,6 +99,21 @@ const inputClasses =
 
 export default function SettingsSections() {
   const demo = useDemoMode();
+  // Live mode: accounts configured and a real session exists. Then
+  // the real sections (SettingsLive) replace the preview/locked ones.
+  const live = isSupabaseConfigured();
+  const [authed, setAuthed] = useState(false);
+  useEffect(() => {
+    if (!live) return;
+    const supabase = createClient();
+    supabase.auth
+      .getUser()
+      .then(({ data: { user } }) => setAuthed(!!user));
+    const { data: sub } = supabase.auth.onAuthStateChange((_e, session) =>
+      setAuthed(!!session?.user),
+    );
+    return () => sub.subscription.unsubscribe();
+  }, [live]);
   const [profile, setProfile] = useState<DemoProfile>({
     name: "",
     school: "",
@@ -147,6 +165,8 @@ export default function SettingsSections() {
   };
 
   const gatedBadge = demo ? "Guest preview" : "With accounts";
+
+  if (live && authed) return <SettingsLive />;
 
   return (
     <>
