@@ -25,10 +25,12 @@ import {
  * and each major lives on its own page. Pricing / About / Contact live in
  * the footer until they earn a top spot (Pricing returns when payments
  * launch). Accounts arrive in a later chunk; until then the Log In /
- * Sign Up button points at the Founding 100 section of /pricing.
+ * Sign Up button and My Portfolio point at /login, which explains that
+ * accounts open with the Founding 100 and offers the join — sending
+ * people halfway down /pricing read as broken (founder, Dec 13, 2026).
  */
 
-export const JOIN_HREF = "/pricing#founding-100";
+export const JOIN_HREF = "/login";
 
 const majorItems = [
   {
