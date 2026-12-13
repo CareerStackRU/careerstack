@@ -25,6 +25,8 @@ export type DemoProfile = {
   school: string;
   major: string;
   gradYear: string;
+  email: string;
+  phone: string;
 };
 
 export const EMPTY_PROFILE: DemoProfile = {
@@ -32,6 +34,8 @@ export const EMPTY_PROFILE: DemoProfile = {
   school: "",
   major: "",
   gradYear: "",
+  email: "",
+  phone: "",
 };
 
 export type DemoPrefs = {

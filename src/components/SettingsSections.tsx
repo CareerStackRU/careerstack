@@ -101,6 +101,8 @@ export default function SettingsSections() {
     school: "",
     major: "",
     gradYear: "",
+    email: "",
+    phone: "",
   });
   const [prefs, setPrefs] = useState<DemoPrefs>({
     newProjects: true,
@@ -203,6 +205,37 @@ export default function SettingsSections() {
                   }
                 />
               </label>
+              <label className="block">
+                <span className="mb-1 block text-sm font-semibold text-cs-navy">
+                  Email
+                </span>
+                <input
+                  type="email"
+                  className={inputClasses}
+                  placeholder="you@school.edu"
+                  value={profile.email}
+                  onChange={(e) => updateProfile({ email: e.target.value })}
+                />
+                <span className="mt-1 block text-sm text-cs-gray-dark/70">
+                  Where notifications and your 2FA sign-in codes go. You
+                  can change it here anytime.
+                </span>
+              </label>
+              <label className="block">
+                <span className="mb-1 block text-sm font-semibold text-cs-navy">
+                  Phone <span className="font-normal text-cs-gray-dark/70">(optional)</span>
+                </span>
+                <input
+                  type="tel"
+                  className={inputClasses}
+                  placeholder="(555) 123-4567"
+                  value={profile.phone}
+                  onChange={(e) => updateProfile({ phone: e.target.value })}
+                />
+                <span className="mt-1 block text-sm text-cs-gray-dark/70">
+                  Only if you want text notifications — never required.
+                </span>
+              </label>
             </div>
             {demo && (
               <p className="mt-3 text-sm text-cs-gray-dark/70">
@@ -256,7 +289,7 @@ export default function SettingsSections() {
             <div className="divide-y divide-cs-gray-light">
               <Toggle
                 label="Two-factor authentication (2FA)"
-                hint="Authenticator app plus backup codes, on top of your password."
+                hint="Signing in takes a one-time code we email you — no authenticator app needed (founder decision, Dec 13, 2026)."
               />
               <div className="flex items-center justify-between gap-4 py-3">
                 <div>

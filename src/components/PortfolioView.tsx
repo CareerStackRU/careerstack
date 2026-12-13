@@ -22,10 +22,14 @@ import {
  * My Portfolio. Before accounts exist this page has two states:
  * locked (the honest default — portfolios belong to accounts) and
  * guest preview, which shows Max exactly what a logged-in student's
- * portfolio will look like: identity, progress, their projects and
+ * portfolio will look like: identity, and their projects and
  * certifications inside the portfolio (founder direction, Dec 13,
- * 2026), and the resume bullets they will earn. All demo state is
- * device-local; see lib/demo.ts for the removal note.
+ * 2026). Founder design rule, same day: the portfolio shows only
+ * what a student has STARTED or earned — no zero counters (no
+ * "0 / 3 completed", no "0 bullets earned"), because a new student
+ * should not be greeted by a wall of zeros. Sections appear and fill
+ * as the student works. All demo state is device-local; see
+ * lib/demo.ts for the removal note.
  */
 export default function PortfolioView() {
   const demo = useDemoMode();
@@ -60,6 +64,11 @@ export default function PortfolioView() {
       </div>
     );
   }
+
+  // A new student has started nothing; real progress data replaces
+  // these empty lists when accounts land (Chunk 4).
+  const startedProjects: typeof projects = [];
+  const startedCertifications: typeof certifications = [];
 
   const name = profile?.name.trim() || "Guest Student";
   const school = profile?.school.trim() || "Rutgers University";
@@ -101,103 +110,112 @@ export default function PortfolioView() {
             Founding Access — preview
           </span>
         </div>
-        <div className="mt-6 grid grid-cols-3 gap-3 border-t border-cs-gray-light pt-5 text-center">
-          <div>
-            <p className="text-2xl font-extrabold text-cs-navy">0 / 3</p>
-            <p className="mt-0.5 text-sm text-cs-gray-dark/70">
-              Projects completed
-            </p>
-          </div>
-          <div>
-            <p className="text-2xl font-extrabold text-cs-navy">0 / 3</p>
-            <p className="mt-0.5 text-sm text-cs-gray-dark/70">
-              Certifications earned
-            </p>
-          </div>
-          <div>
-            <p className="text-2xl font-extrabold text-cs-navy">0</p>
-            <p className="mt-0.5 text-sm text-cs-gray-dark/70">
-              Resume bullets earned
-            </p>
-          </div>
-        </div>
       </Card>
 
+      {/* Only STARTED projects appear here (founder rule, Dec 13,
+          2026). Real progress tracking arrives with accounts
+          (Chunk 4); a brand-new portfolio is empty by design. */}
       <h2 className="mt-10 text-2xl font-extrabold tracking-tight text-cs-navy">
         My projects
       </h2>
-      <div className="mt-4 flex flex-col gap-3">
-        {projects.map((project) => (
-          <Card
-            key={project.slug}
-            className="flex flex-wrap items-center gap-4 p-5"
-          >
-            <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="font-bold text-cs-navy">{project.title}</p>
-                {project.tool && (
-                  <span className="rounded-full bg-cs-navy px-2.5 py-0.5 text-xs font-bold text-white">
-                    {project.tool}
-                  </span>
-                )}
-              </div>
-              <div className="mt-1.5">
-                <DifficultyStars value={project.difficulty} />
-              </div>
-            </div>
-            <span className="rounded-full bg-cs-gray-light px-2.5 py-0.5 text-xs font-bold text-cs-gray-dark/70">
-              Not started
-            </span>
+      {startedProjects.length === 0 ? (
+        <Card className="mt-4 p-6">
+          <p className="text-[15px] leading-relaxed text-cs-gray-dark/75">
+            No projects started yet. When you start one, it lives here
+            with your progress — until then,{" "}
             <Link
-              href={projectHref(project)}
-              className="text-sm font-bold text-cs-blue hover:text-cs-navy"
+              href="/supply-chain"
+              className="font-semibold text-cs-blue hover:text-cs-navy"
             >
-              View project →
-            </Link>
-          </Card>
-        ))}
-      </div>
+              browse the Supply Chain projects
+            </Link>{" "}
+            and pick your first.
+          </p>
+        </Card>
+      ) : (
+        <div className="mt-4 flex flex-col gap-3">
+          {startedProjects.map((project) => (
+            <Card
+              key={project.slug}
+              className="flex flex-wrap items-center gap-4 p-5"
+            >
+              <div className="min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="font-bold text-cs-navy">{project.title}</p>
+                  {project.tool && (
+                    <span className="rounded-full bg-cs-navy px-2.5 py-0.5 text-xs font-bold text-white">
+                      {project.tool}
+                    </span>
+                  )}
+                </div>
+                <div className="mt-1.5">
+                  <DifficultyStars value={project.difficulty} />
+                </div>
+              </div>
+              <span className="rounded-full bg-cs-light px-2.5 py-0.5 text-xs font-bold text-cs-blue">
+                In progress
+              </span>
+              <Link
+                href={projectHref(project)}
+                className="text-sm font-bold text-cs-blue hover:text-cs-navy"
+              >
+                Continue →
+              </Link>
+            </Card>
+          ))}
+        </div>
+      )}
 
       <h2 className="mt-10 text-2xl font-extrabold tracking-tight text-cs-navy">
         My certifications
       </h2>
-      <div className="mt-4 flex flex-col gap-3">
-        {certifications.map((cert) => (
-          <Card
-            key={cert.slug}
-            className="flex flex-wrap items-center gap-4 p-5"
-          >
-            <div className="min-w-0 flex-1">
-              <p className="font-bold text-cs-navy">{cert.title}</p>
-              {cert.levelLabel && (
-                <span className="mt-1.5 inline-block rounded-full bg-cs-gold px-2.5 py-0.5 text-xs font-bold text-cs-navy">
-                  {cert.levelLabel}
-                </span>
-              )}
-            </div>
-            <span className="rounded-full bg-cs-gray-light px-2.5 py-0.5 text-xs font-bold text-cs-gray-dark/70">
-              Not started
-            </span>
+      {startedCertifications.length === 0 ? (
+        <Card className="mt-4 p-6">
+          <p className="text-[15px] leading-relaxed text-cs-gray-dark/75">
+            No certifications started yet. Certifications you begin show
+            up here with your roadmap progress —{" "}
             <Link
-              href={certificationHref(cert)}
-              className="text-sm font-bold text-cs-blue hover:text-cs-navy"
+              href="/supply-chain#certifications"
+              className="font-semibold text-cs-blue hover:text-cs-navy"
             >
-              View certification →
-            </Link>
-          </Card>
-        ))}
-      </div>
+              see the Supply Chain certifications
+            </Link>{" "}
+            when you&rsquo;re ready.
+          </p>
+        </Card>
+      ) : (
+        <div className="mt-4 flex flex-col gap-3">
+          {startedCertifications.map((cert) => (
+            <Card
+              key={cert.slug}
+              className="flex flex-wrap items-center gap-4 p-5"
+            >
+              <div className="min-w-0 flex-1">
+                <p className="font-bold text-cs-navy">{cert.title}</p>
+                {cert.levelLabel && (
+                  <span className="mt-1.5 inline-block rounded-full bg-cs-gold px-2.5 py-0.5 text-xs font-bold text-cs-navy">
+                    {cert.levelLabel}
+                  </span>
+                )}
+              </div>
+              <span className="rounded-full bg-cs-light px-2.5 py-0.5 text-xs font-bold text-cs-blue">
+                In progress
+              </span>
+              <Link
+                href={certificationHref(cert)}
+                className="text-sm font-bold text-cs-blue hover:text-cs-navy"
+              >
+                Continue →
+              </Link>
+            </Card>
+          ))}
+        </div>
+      )}
 
-      <h2 className="mt-10 text-2xl font-extrabold tracking-tight text-cs-navy">
-        Resume bullets
-      </h2>
-      <Card className="mt-4 p-6">
-        <p className="text-[15px] leading-relaxed text-cs-gray-dark/75">
-          Nothing here yet — that&rsquo;s the point of the portfolio.
-          Finish a project and the resume bullet it earns lands on this
-          page, ready to copy to your resume and LinkedIn.
-        </p>
-      </Card>
+      {/* Resume bullets: the section itself only appears once a
+          student has earned one (founder rule, Dec 13, 2026) — no
+          empty "0 earned" placeholder. Earned bullets arrive with
+          real project completion in Chunk 5. */}
 
       <p className="mt-8 text-center text-sm text-cs-gray-dark/70">
         Want to change the name and details above?{" "}
