@@ -116,3 +116,13 @@ alter table public.twofa_challenges enable row level security;
 
 create index if not exists twofa_challenges_user_idx
   on public.twofa_challenges (user_id, created_at desc);
+
+-- ------------------------------------------------------------------
+-- Table privileges (added Dec 23, 2026 after the activation test
+-- battery caught this missing: RLS policies filter rows, but the
+-- authenticated role still needs base table grants or every read
+-- fails with "permission denied for table"). twofa_challenges is
+-- deliberately NOT granted: service role only.
+-- ------------------------------------------------------------------
+grant select, insert, update, delete on public.profiles to authenticated;
+grant select, insert, update, delete on public.progress to authenticated;
