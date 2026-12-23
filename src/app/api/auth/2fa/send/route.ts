@@ -23,11 +23,14 @@ export async function POST(request: Request) {
   const purpose = body?.purpose === "enable" ? "enable" : "login";
 
   const admin = createAdminClient();
-  const { data: profile } = await admin
+  const { data: profile, error: profileError } = await admin
     .from("profiles")
     .select("email, twofa_enabled")
     .eq("id", user.id)
     .single();
+  if (profileError) {
+    console.error("2fa/send profile lookup failed:", profileError);
+  }
 
   if (!profile?.email) {
     return NextResponse.json({ error: "no_profile" }, { status: 400 });
