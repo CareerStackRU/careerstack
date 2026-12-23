@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import PortfolioView from "@/components/PortfolioView";
@@ -19,7 +20,15 @@ export const metadata: Metadata = {
  * verify step first. Signed out (or setup mode): the locked view
  * with the guest preview, exactly as before.
  */
-export default async function PortfolioPage() {
+export default function PortfolioPage() {
+  return (
+    <Suspense fallback={<PortfolioView />}>
+      <PortfolioContent />
+    </Suspense>
+  );
+}
+
+async function PortfolioContent() {
   if (isSupabaseConfigured()) {
     const supabase = await createClient();
     const {
