@@ -18,7 +18,8 @@ export const LESSONS: Lesson[] = [
       "A house of brands gives each offer its own name and position. Each brand must earn its own awareness, which is expensive, but failures stay contained and conflicting positions can coexist.",
       "Endorsed brands lead with their own name and carry the parent as a smaller guarantee. Hybrids mix the models by category or price tier.",
       "The deciding variables are transfer (does the parent's reputation help this offer?), conflict (do the offers need incompatible positions?), and cost (can each name afford the support needed to stay visible?).",
-      "Architecture is a portfolio budget decision as much as a naming one. A name you cannot afford to support is not a brand; it is a label."
+      "Architecture is a portfolio budget decision as much as a naming one. A name you cannot afford to support is not a brand; it is a label.",
+      "Architecture is a decision you revisit, not a decision you frame. Portfolios drift as companies acquire brands, launch lines, and enter categories one reasonable step at a time. Review the architecture after an acquisition, before a major launch, or when two of your own brands start competing for the same buyer and the same claim, asking transfer, conflict, and cost of the portfolio you actually have now, not the one the original strategy imagined."
     ],
     "keyTerms": [
       {
@@ -39,11 +40,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Minimum support threshold",
-        "definition": "the annual spending level below which a brand fails to register in buyers' minds at all."
+        "definition": "extra reading: the video teaches this idea in plain words, as the minimum a name needs each year in marketing support just to stay visible, without naming the term: the annual spending level below which a brand fails to register in buyers' minds at all."
       },
       {
         "term": "Reputation transfer",
-        "definition": "the degree to which trust or distrust in one brand moves to related offers."
+        "definition": "extra reading: the video teaches this as total transfer of trust and total exposure to failure, without naming the term: the degree to which trust or distrust in one brand moves to related offers."
       }
     ],
     "anchorExample": "A company supports 6 sub-brands, each needing a minimum of $400,000 a year to stay visible: 6 x $400,000 = $2,400,000 a year just to stand still. Alternative: one masterbrand supported at $1,600,000 plus 2 endorsed lines at $250,000 each: $1,600,000 + $500,000 = $2,100,000. Saving: $2,400,000 minus $2,100,000 = $300,000 a year, and the masterbrand's single pool of spend crosses the visibility threshold with room to spare. Lesson: consolidation is not automatically right, but every extra name carries a standing charge. Count it before debating logos.",
@@ -60,11 +61,16 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Each brand in a portfolio should hold an assigned job: flagship (the reputation carrier), flanker (fights a specific competitor or tier so the flagship never has to discount), cash cow (steady margin that funds growth), or entry brand (recruits buyers the flagship later upgrades).",
       "A line extension adds variants inside the same category. A brand extension carries the name into a new category. The further the stretch, the more the move depends on whether the brand's associations are about a benefit (which can travel) or a product (which cannot).",
+      "Before any stretch is approved, run the fit test buyers will run: customers accept an extension when the brand's promise makes the new offer feel like a natural next chapter, and reject it when the only connection is the logo. Test the stretch against the core buyers first, not the general public: the people who love the brand most punish a betrayal of it fastest, and their confusion is the earliest dilution alarm you will ever get.",
       "Downward stretch is the dangerous direction: a premium name on a cheap product teaches buyers the premium was theater.",
       "Cannibalization is not a reason to reject an extension by itself. The question is incremental volume and margin after switching, and whether the switchers would have defected to a competitor anyway.",
       "Judge extensions on the core brand's health after launch, not only on the extension's own sales."
     ],
     "keyTerms": [
+      {
+        "term": "Flagship brand",
+        "definition": "the reputation carrier, the brand whose quality and story define what the company means."
+      },
       {
         "term": "Flanker brand",
         "definition": "a brand positioned to fight a specific rival or price tier and shield the flagship."
@@ -72,6 +78,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Cash cow brand",
         "definition": "a mature brand managed for steady margin that funds investment elsewhere."
+      },
+      {
+        "term": "Entry brand",
+        "definition": "a brand that recruits new buyers at an accessible price, buyers the flagship can upgrade later."
       },
       {
         "term": "Line extension",
@@ -103,9 +113,11 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "A position is defended with proof and salience, not volume of complaint. When a challenger claims your benefit, the first question is whether you still win on the attribute customers rank first. If yes, deepen the proof; fleeing a position you still own hands it over free.",
+      "Challengers attack in patterns, and each attack has a matched answer. A price attack argues the leader's premium is a tax on the uninformed, and is answered with the proof behind the premium. An audience attack claims the leader is for someone else (older, slower, yesterday), and is answered by renewing relevance without disowning your base. An attribute attack claims to beat you at the very thing you are known for, and is answered head-on, with checkable evidence. Misdiagnosing the attack wastes the defense: answering a price attack with new features, or an attribute attack with discounts, tells the market the challenger chose the battlefield correctly.",
       "Points of difference decay. Any advantage competitors can copy becomes a point of parity: necessary to be considered, useless for being chosen. Yesterday's difference is today's entry fee.",
       "When a difference decays to parity, the position must move to the next difference customers value. Spending harder on the decayed claim buys nostalgia.",
       "Repositioning is unlearning before learning: existing associations sit in memory and change slowly, so budget and time must cover both erasing and teaching.",
+      "While positions decay, salience quietly compounds. Many purchases are not comparisons at all; the buyer simply reaches for the name that surfaces first and feels safe. Salience is built by consistent presence across the moments when the category gets thought about, and going dark to save money is costly for a leader: a rival's name takes your slot in the buyer's memory, and slots in memory are far easier to lose than to win back. Audit salience yearly alongside the position: in the situations where your category is bought, whose name arrives first?",
       "Track the gap, not just your own numbers. Awareness, consideration, and premium are relative measures; a flat line for you while a challenger climbs is a shrinking position."
     ],
     "keyTerms": [
@@ -149,6 +161,7 @@ export const LESSONS: Lesson[] = [
       "Price is the only element of the mix that produces revenue, and it is also a message: buyers read price as evidence about quality, status, and confidence before they read anything else.",
       "A permanent deep price cut on a premium brand is a repositioning, whether or not anyone calls it one. The price was part of the product's meaning.",
       "Price elasticity of demand measures volume response: percent change in volume divided by percent change in price. Inelastic demand (absolute value under 1) means a rise can grow revenue; elastic demand means it usually cannot.",
+      "Buyers judge every price against a reference price: the number they carry in their heads for the category, built from what they paid last time and what rivals charge now. A price can be objectively fair and still feel like a shock if it jumps far from the reference in one step. Manage the reference: move prices in smaller steps, or add visible value at the same moment as a rise, so the reference price moves with you.",
       "Price architecture structures choice: good-better-best tiers let buyers self-select, the top tier anchors the middle, and clear tiers make trade-up a path instead of a jump.",
       "Defend a premium with proof (warranties, published failure rates, cost-per-use math), not with louder claims and not with quiet quality cuts. Shrinkflation and hidden downgrades are price increases that spend trust as their currency."
     ],
@@ -167,7 +180,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Anchor tier",
-        "definition": "the high option that makes the middle option read as reasonable."
+        "definition": "extra reading: the video teaches the anchoring function, the top tier anchors the middle, without naming this term: the high option that makes the middle option read as reasonable."
       },
       {
         "term": "Reference price",
@@ -178,7 +191,7 @@ export const LESSONS: Lesson[] = [
         "definition": "protecting a price premium with evidence and experience rather than discounting."
       }
     ],
-    "anchorExample": "A brand raises price 8 percent, from $25 to $27. Volume falls 5 percent, from 200,000 units to 190,000. Revenue before: 200,000 x $25 = $5,000,000. Revenue after: 190,000 x $27 = $5,130,000. Revenue rises $130,000 despite selling 10,000 fewer units. Elasticity: minus 5 percent divided by plus 8 percent = minus 0.625, inelastic. Lesson: the volume drop is not automatically a failure. Read revenue and margin through the elasticity before judging a price move.",
+    "anchorExample": "A brand raises price 8 percent, from $25 to $27. Volume falls 5 percent, from 200,000 units to 190,000. Revenue before: 200,000 x $25 = $5,000,000. Revenue after: 190,000 x $27 = $5,130,000. Revenue rises $130,000 despite selling 10,000 fewer units. Elasticity: minus 5 percent divided by plus 8 percent = minus 0.625, inelastic. Lesson: the volume drop is not automatically a failure. Read revenue through the elasticity before judging a price move.",
     "walkAway": [
       "Price is a claim about the product. Change it and you have changed the positioning, whatever the deck says.",
       "Compute elasticity before arguing about a price change. Feelings about volume are not analysis.",
@@ -193,7 +206,10 @@ export const LESSONS: Lesson[] = [
       "Integration means one idea expressed appropriately in every touchpoint, so exposures accumulate into a single memory. It does not mean the same execution pasted everywhere.",
       "The failure mode is the shared slogan over contradictory messages: the film promises adventure, the landing page pushes discounts, the store pushes financing. Same label, three brands.",
       "Brand-building and performance activity are one system. Brand work creates future demand; performance work harvests current demand. Run by separate teams with separate creative and separate metrics, each makes the other look wasteful.",
+      "Integration needs raw material that survives adaptation: distinctive brand assets, the recognizable elements (a color, a sound, a character, a shape, a phrase) that trigger the brand in the customer's mind before the name is even read. Each native execution carries the assets, so a two-second exposure deposits into the same memory as the two-minute film. Audit by muting the logos: if a viewer cannot tell all the pieces belong to the same brand, you do not have integration yet, whatever the slogan says.",
       "Sequence touchpoints deliberately: early exposures establish the idea and the feeling, later ones give the reason and the offer. Story first, transaction second.",
+      "None of it holds together without one owner. One person owns the idea and the customer's whole journey; every channel plan is reviewed against the single-minded proposition before it is reviewed against its channel metric, and the campaign is judged as one system at the end. If integration is somebody's side job, the touchpoints will contradict each other, because contradiction is what separate incentives produce.",
+      "Test the finished plan the way a customer will meet it: out of order, in fragments, days apart. Nobody experiences a campaign as the neat sequence in the planning deck. The idea must be simple enough to recognize from any single piece and strong enough to still make sense when the pieces arrive shuffled. If the idea only works when seen in the intended order, it is not an integrated campaign; it is a presentation.",
       "Plan reach honestly. Unduplicated reach counts each person once across channels; adding channel reach percentages double-counts the overlap and flatters every plan."
     ],
     "keyTerms": [
@@ -206,8 +222,12 @@ export const LESSONS: Lesson[] = [
         "definition": "the one idea every execution of a campaign must express."
       },
       {
+        "term": "Distinctive brand assets",
+        "definition": "the recognizable elements (color, sound, character, shape, phrase) that trigger the brand in the customer's mind before the name is read."
+      },
+      {
         "term": "Touchpoint sequencing",
-        "definition": "ordering exposures so earlier ones set up what later ones ask for."
+        "definition": "extra reading: the video teaches this discipline in plain words, sequencing as the third discipline and story first, transaction second, without naming the term: ordering exposures so earlier ones set up what later ones ask for."
       },
       {
         "term": "Unduplicated reach",
@@ -219,7 +239,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Demand harvesting",
-        "definition": "activity aimed at buyers already ready to purchase, such as search ads on high-intent queries."
+        "definition": "extra reading: the video says performance activity harvests current demand, without naming the term: activity aimed at buyers already ready to purchase, such as search ads on high-intent queries."
       }
     ],
     "anchorExample": "Channel A reaches 60 percent of the target audience. Channel B reaches 50 percent. The overlap (people reached by both) is 30 percent. Unduplicated reach: 60 + 50 minus 30 = 80 percent. The naive plan claims 110 percent reach, a number that cannot exist, and hides the 20 percent of the audience nobody reaches at all. Lesson: every media plan gets the overlap question. If the planner cannot state it, the reach figure is decoration.",
@@ -234,11 +254,13 @@ export const LESSONS: Lesson[] = [
     "title": "Setting the Campaign Budget: Objective-and-Task, Share of Voice, and the Dip",
     "youtubeId": null,
     "coreConcepts": [
-      "Objective-and-task is the leadership method: state the outcome, work backward through the funnel to the audience and actions required, price those tasks, and add production. The budget is a conclusion, not a tradition.",
+      "Objective-and-task is the leadership method: state the outcome, work backward through the funnel to the audience and actions required, price those tasks, and add production and fees. The budget is a conclusion, not a tradition.",
       "Percentage-of-sales reverses cause and effect: it makes the spending that is supposed to create sales a leftover of past sales, and it cuts deepest exactly when sales fall.",
       "Share of voice (your share of category advertising spend) against share of market is the classic growth gauge: brands with voice share above market share tend to grow; brands below tend to shrink. It is a rule of thumb, not a law, but ignoring it entirely is worse.",
+      "Competitive parity, spending whatever rivals spend, feels prudent and is quietly surrendering: it lets competitors set your strategy. If they overspend, you overspend; if they go dark, you follow them into the dark. It has exactly one legitimate use, as a floor check: if everyone in the category spends three times your budget, your objective-and-task chain had better explain how you win anyway. Used as a check it informs; used as the method it guarantees you never out-think anyone.",
       "In a downturn, share gets cheaper: when rivals cut, a maintained budget buys excess share of voice, and brands that hold presence through a dip recover faster than brands that go dark and rebuy awareness later.",
-      "Every budget method rests on estimates. The leadership skill is stating the assumptions so the argument is about the numbers, not about whose method sounds senior."
+      "Every budget method rests on estimates. The leadership skill is stating the assumptions so the argument is about the numbers, not about whose method sounds senior.",
+      "Expect the chain to be attacked at its weakest link, usually the conversion assumption nobody has measured recently. Answer with a pilot: a small test that measures the weak link before the full budget commits. Test first, scale second. A measured assumption converts an opinion fight into a sequence, and makes the final number far harder to cut, because cutting it now means arguing against your own measured data."
     ],
     "keyTerms": [
       {
@@ -262,8 +284,12 @@ export const LESSONS: Lesson[] = [
         "definition": "setting the marketing budget as a fixed share of past or forecast sales."
       },
       {
+        "term": "Competitive parity",
+        "definition": "setting the marketing budget by matching what rivals spend; legitimate only as a floor check, never as the method itself."
+      },
+      {
         "term": "Working media",
-        "definition": "the portion of a budget that buys audience exposure, as distinct from production and fees."
+        "definition": "the portion of a budget that buys audience exposure, as distinct from production, fees, and research."
       }
     ],
     "anchorExample": "Objective: 12,000 new customers in a year. Of people who start a trial, 25 percent become customers, so trials needed: 12,000 divided by 0.25 = 48,000. Cost per trial from media is $15, so working media: 48,000 x $15 = $720,000. Add production and fees of $80,000: total budget $720,000 + $80,000 = $800,000. Lesson: every figure in the chain can be challenged and improved, which is the point. An inherited budget cannot be argued with at all.",
@@ -280,6 +306,8 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "At leadership level you do not buy creative; you buy judgment aimed at a business problem. The brief is the instrument: business problem, audience insight, single proposition, proof, mandatories, and the metric that decides success.",
       "Judge agency work against the brief, not against taste. Most client-agency breakdowns are evaluation breakdowns: work applauded for craft that ignores the agreed audience and objective.",
+      "The same discipline runs the selection process. Choose an agency on the thinking, not on the theater of the pitch: ask finalists to work a real problem from your business, and judge how they interrogate the brief, what they ask about the audience, and what they refuse to promise. After appointment, review the relationship on the same cycle as the work: are they bringing you problems early, are the senior people you bought actually in the room, is the work getting braver or safer? Agencies rarely collapse suddenly; they fade politely while everyone keeps approving the invoices, and catching the fade early is a leadership task, not a procurement one.",
+      "One more protection, and it belongs in the contract, not in a handshake: agree how work is approved, how many revision rounds the fee includes, and who on your side can say yes. Most fee blowouts are not rate problems; they are round problems, endless revisions generated by committees where nobody's approval is final.",
       "Fee models price different risks. Commission on media spend pays the agency more when you spend more. A retainer buys a fixed block of capacity and overpays when usage runs low. Hourly billing is transparent per hour and opaque in total. Compare them on your actual numbers, not on the headline rate.",
       "The fee is small next to the media it directs. A 15 percent fee saving that buys weaker strategy is the most expensive saving in the budget.",
       "Scope creep is a process failure, not a character flaw. Control it with a written change process: every added deliverable is priced and traded against existing scope before work starts."
@@ -299,15 +327,15 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Scope of work",
-        "definition": "the contracted list of deliverables, volumes, and timelines an agency fee covers."
+        "definition": "extra reading: the video teaches this as the contracted scope every scope change is traded against, without naming the term: the contracted list of deliverables, volumes, and timelines an agency fee covers."
       },
       {
         "term": "Change order",
-        "definition": "a written, priced adjustment to scope agreed before the added work begins."
+        "definition": "extra reading: the video teaches this as the written change process, something in, something out, or the price changes, agreed in writing before work starts, without naming the term: a written, priced adjustment to scope agreed before the added work begins."
       },
       {
         "term": "Blended rate",
-        "definition": "a single hourly rate averaging senior and junior staff costs."
+        "definition": "extra reading: not used in this video; the fee models are compared on your actual workload numbers instead: a single hourly rate averaging senior and junior staff costs."
       }
     ],
     "anchorExample": "On $2,000,000 of annual media, a 10 percent commission model costs $200,000. A retainer at $15,000 a month costs 12 x $15,000 = $180,000. Hourly at an estimated 1,400 hours times $150 = $210,000. The retainer is cheapest on these numbers, with a warning attached: it is cheapest only if the work actually uses the capacity bought. Price the models on your real workload, then manage the one you chose.",
@@ -324,14 +352,21 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "An approved plan is a hypothesis with a budget attached. In-flight management is the discipline of updating it on evidence without whipsawing on noise.",
       "Kill criteria are set before launch: the spend level and performance floor at which a channel or test stops, agreed while everyone is calm. Decided mid-flight, the same decision becomes a negotiation with sunk costs.",
+      "Kill criteria only work if the evidence feeding them is allowed to mature. Pair every performance floor with a minimum evidence threshold: the spend level, agreed before launch, below which nobody is allowed to panic. Small budgets produce jumpy numbers, and a channel killed on day three of data has not failed; it has been interrupted. Once the threshold is crossed, the floor applies without debate.",
       "Escalation of commitment is the core failure: continuing to fund what is losing because stopping admits the original call was wrong. The money already spent is gone under every option; only future spend is a decision.",
       "Reallocation follows cost per result, compared across channels on the same metric and window, with enough spend behind each number to mean something. One bad day is weather; a sustained gap after fixes is climate.",
-      "Contingency is a planned reserve, typically a tenth or so of the budget, that funds mid-flight moves: scaling a winner, replacing a failed channel, answering a competitor. It exists so evidence can be acted on without a fresh approval cycle."
+      "Contingency is a planned reserve, typically a tenth or so of the budget, that funds mid-flight moves: scaling a winner, replacing a failed channel, answering a competitor. It exists so evidence can be acted on without a fresh approval cycle.",
+      "Write the decisions down as you make them. A simple in-flight log (the date, the evidence, the move, and the expected effect) turns a campaign into an asset the next campaign can use. Without it, every lesson lives in the memory of whoever happened to be in the room, and the organization pays tuition for the same education every year.",
+      "Protect the learning agenda while you reallocate. A campaign usually carries tests designed to answer questions for next year, and in-flight pressure always wants to raid their budgets first, because tests look like the least productive spend on the page. A manager who kills every test to feed today's winner ends the campaign richer by a few acquisitions and poorer by everything the company needed to learn."
     ],
     "keyTerms": [
       {
         "term": "Kill criteria",
         "definition": "pre-agreed spend and performance thresholds at which an activity is stopped."
+      },
+      {
+        "term": "Minimum evidence threshold",
+        "definition": "the pre-agreed spend level below which a channel's numbers are treated as noise rather than signal, so no channel is killed before its evidence matures."
       },
       {
         "term": "Escalation of commitment",
@@ -350,8 +385,12 @@ export const LESSONS: Lesson[] = [
         "definition": "a planned portion of budget held back for evidence-based mid-flight moves."
       },
       {
+        "term": "In-flight log",
+        "definition": "a running written record of live campaign decisions: the date, the evidence, the move, and the expected effect."
+      },
+      {
         "term": "Cost per acquisition (CPA)",
-        "definition": "spend divided by the number of target actions produced, compared on equal windows."
+        "definition": "spend divided by the number of target actions produced, compared on equal windows. The video also calls the same figure cost per result."
       }
     ],
     "anchorExample": "Halfway through a campaign, $300,000 of a $600,000 budget remains. Channel A runs at a $60 CPA against a $45 plan. Channel B runs at $30. Even split of the remainder: A gets $150,000, producing 150,000 divided by 60 = 2,500 acquisitions. B gets $150,000, producing 150,000 divided by 30 = 5,000. Total: 7,500. Move 70 percent to B: B gets $210,000, producing 210,000 divided by 30 = 7,000. A gets $90,000, producing 90,000 divided by 60 = 1,500. Total: 8,500. Same money, 1,000 more acquisitions, from one decision the original plan would have forbidden.",
@@ -367,7 +406,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Brand effects are slow and cumulative, so they are measured with instruments built for slow movement: a brand tracker that asks the same questions of comparable samples on a regular cycle.",
-      "Read a tracker as a funnel diagnosis. Awareness flat with consideration falling is a relevance problem (people know you, fewer want you), fixed by positioning and product, not by buying reach. Consideration strong with purchase weak points at price, availability, or experience.",
+      "Read a tracker as a funnel diagnosis. Awareness flat with consideration falling is a relevance problem (people know you, fewer want you), fixed by positioning, offer, or product, not by buying reach. Consideration strong with purchase weak points at price, availability, or experience.",
       "Price premium is the financial shadow of brand equity: the percentage above the unbranded or category equivalent buyers keep paying. A premium that erodes year after year is equity leaving, whatever the awareness chart says.",
       "Last-click attribution credits the touchpoint nearest the sale, which systematically makes harvest activity look productive and brand activity look wasteful. Judging brand spend by last click is judging farming by the speed of the checkout line.",
       "Pair tracker movement with financial outcomes over quarters: premium held, baseline (non-promoted) sales, and repeat rate. Brand health is where the survey line and the money line agree."
