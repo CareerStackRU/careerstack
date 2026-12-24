@@ -243,10 +243,12 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Every team's work is a process: inputs, steps, outputs. Managing the process beats exhorting the people in it; most errors are designed into the process, not caused by carelessness.",
-      "The bottleneck (Theory of Constraints): the step with the lowest capacity sets the pace of the whole system. Improving any other step adds cost, not output. Find the constraint, exploit it (never let it wait), subordinate everything else to it, then elevate it (add capacity) only if still needed.",
-      "Throughput, cycle time, and work in progress are linked by Little's Law: average wait equals work in progress divided by throughput. A growing queue with flat throughput means longer waits, always.",
-      "Utilization trap: running every resource at 100 percent utilization creates queues and delays, because any variation has nowhere to go. Slack is not waste at the system level; it is what keeps flow moving.",
-      "Continuous improvement: PDCA (plan, do, check, act) and kaizen (small, frequent, worker-led improvements) beat occasional large overhauls. Standardize the current best way first; you cannot improve a process that everyone performs differently."
+      "Three measures describe any process. Throughput is the rate at which finished work exits. Flow time is how long one unit spends inside, from entry to exit. Work in process is how much unfinished work is sitting inside at any moment. Little's Law ties them together: work in process equals throughput multiplied by flow time. Long waits are never a mystery: either too much work is in the system, or it moves too slowly through it, and the law says those are the only two options. (Extra reading terminology: many textbooks call flow time cycle time, and write the same law rearranged as average wait equals work in progress divided by throughput. The video uses flow time and the multiplied form.)",
+      "The bottleneck: in any chain of steps, one step has the lowest capacity, and that step alone sets the pace of the whole system. Not the average step, the slowest one. Speed up any other step and the system produces exactly nothing extra; the extra work just queues in front of the bottleneck and waits. (Extra reading beyond the video: this focus has a formal name, the Theory of Constraints, whose formal steps are often listed as exploit the constraint, subordinate everything else to it, then elevate it. The video teaches the same focus in plain words and never uses the name or the step vocabulary.)",
+      "Working the bottleneck has rules. Feed it: never let it starve, because an hour lost there is an hour lost by the entire system, forever. Protect it: never let it waste effort on defective work it has to redo. Staff it best: put your most reliable people on it, not your newest. Improve it first: when you invest money, invest there first, because a faster non-bottleneck buys you a longer queue and nothing else. And expect the constraint to move: when you fix a bottleneck, the next slowest step becomes the new limit, so improvement is a loop you run forever.",
+      "Utilization trap (extra reading beyond the video; the video never mentions utilization): running every resource at 100 percent utilization creates queues and delays, because any variation has nowhere to go. Slack is not waste at the system level; it is what keeps flow moving.",
+      "Continuous improvement: PDCA (plan, do, check, act) and kaizen (small, frequent, worker-led improvements) beat occasional large overhauls. Standardize the current best way first; you cannot improve a process that everyone performs differently.",
+      "The seven wastes to hunt: overproduction (making more than the next step needs), waiting (people and work sitting idle), transport (moving things farther than necessary), overprocessing (doing more work than the customer values), inventory (piles of unfinished work hiding problems), motion (people walking and searching), and defects (work that must be redone or discarded). Walk any process with one question: where is something waiting, moving needlessly, or being done twice?"
     ],
     "keyTerms": [
       {
@@ -258,18 +260,22 @@ export const LESSONS: Lesson[] = [
         "definition": "the rate at which a process completes units of work."
       },
       {
-        "term": "Work in progress",
+        "term": "Work in process",
         "definition": "work that has started but not finished."
       },
       {
-        "term": "Cycle time",
-        "definition": "the total time a unit spends in the process, start to finish."
+        "term": "Flow time",
+        "definition": "the total time a unit spends in the process, from entry to exit."
+      },
+      {
+        "term": "Cycle time (extra reading terminology; the video calls this flow time)",
+        "definition": "the textbook name for the same measure."
       }
     ],
-    "anchorExample": "An order process has three steps: intake handles 100 orders per hour, review handles 60 per hour, packing handles 90 per hour. System throughput is 60 orders per hour, set by review, so an 8-hour shift ships 60 x 8 = 480 orders no matter how fast intake runs. Adding two people to intake raises its capacity to 130 per hour and changes output by exactly zero; the queue in front of review just grows. The only moves that matter: help review (overtime, training, removing rework from review) or reduce what reaches review.",
+    "anchorExample": "A sandwich shop has three stations. Ordering takes 40 seconds per sandwich, so that station could handle 90 sandwiches an hour. The grill takes 3 minutes per sandwich: 60 divided by 3 is 20 an hour. Assembly takes 1 minute: 60 an hour. The grill is the bottleneck, so system capacity is 20 sandwiches an hour, set by the grill alone, and the two fast stations just queue in front of it. Little's Law on the same shop: at 20 orders an hour with each order spending half an hour in process, work in process is 20 x 0.5 = 10 orders in process at any time. The fix targets the constraint and only the constraint: add a second grill and grill capacity doubles to 40 an hour, so the system now runs at 40 (assembly at 60 and ordering at 90 both sit above that). Sales capacity doubled, and not one second was spent speeding up the register. If the shop later adds a third grill, assembly becomes the bottleneck at 60, and the loop turns again. Separate practice example (extra reading: the same bottleneck math on an office process, which the video does not use): An order process has three steps: intake handles 100 orders per hour, review handles 60 per hour, packing handles 90 per hour. System throughput is 60 orders per hour, set by review, so an 8-hour shift ships 60 x 8 = 480 orders no matter how fast intake runs. Adding two people to intake raises its capacity to 130 per hour and changes output by exactly zero; the queue in front of review just grows. The only moves that matter: help review (overtime, training, removing rework from review) or reduce what reaches review.",
     "walkAway": [
       "Find the bottleneck first. Improvement anywhere else is decoration.",
-      "Queues are math, not morale: wait time rises with work in progress and falls only with throughput.",
+      "Long waits are never a mystery: either too much work is in the system, or it moves too slowly through it.",
       "Standardize, then improve in small cycles. Improvement without a standard is just variation."
     ]
   },
