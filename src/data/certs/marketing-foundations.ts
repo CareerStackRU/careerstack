@@ -1,0 +1,1140 @@
+/**
+ * GENERATED from the approved cert content files in
+ * goals/career-stack-launch/files/cert-marketing/ (Dec 23, 2026).
+ * Client-safe: questions carry NO correct answers. The answer key
+ * lives in marketing-foundations-key.ts (server-only).
+ */
+
+import type { Assessment, Lesson } from "../foundations-content";
+
+export const LESSONS: Lesson[] = [
+  {
+    "video": 1,
+    "title": "What Marketing Actually Is",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Marketing is creating, communicating, and delivering value so that customers choose you and come back. Selling is one step inside it: converting existing interest into a transaction.",
+      "Value is the customer's comparison of benefits received against total cost paid, where cost includes money, time, effort, and risk.",
+      "The marketing mix (the 4 Ps): Product, Price, Place, Promotion. Promotion is the only P most beginners can name, and it cannot rescue failures in the other three.",
+      "Marketing starts before the product exists (research, positioning) and continues after the sale (retention, repeat purchase, referrals).",
+      "A marketing orientation means decisions start from a defined customer's problem. A sales orientation means decisions start from inventory or quota pressure."
+    ],
+    "keyTerms": [
+      {
+        "term": "Value",
+        "definition": "the benefits a customer believes they get, weighed against everything the purchase costs them."
+      },
+      {
+        "term": "Marketing mix",
+        "definition": "the four controllable levers of an offer: product, price, place, promotion."
+      },
+      {
+        "term": "Exchange",
+        "definition": "a voluntary trade where both sides give and receive something they value."
+      },
+      {
+        "term": "Retention",
+        "definition": "keeping existing customers buying, usually cheaper than acquiring new ones."
+      },
+      {
+        "term": "Market orientation",
+        "definition": "running decisions from customer evidence instead of internal preference."
+      }
+    ],
+    "anchorExample": "A small candle brand sells one candle plain, in a basic jar, for $10. Materials cost $6 per candle. Gross profit per plain candle: $10 minus $6 = $4. On 100 candles, that is $400. The same candle, gift-boxed with a card that explains the scent story, costs $7 per candle (the box and card add $1 of cost) and sells for $18 as a ready-made gift. Gross profit per gift-boxed candle: $18 minus $7 = $11. On the same 100 candles, that is $1,100. Gross margin on the gift-boxed candle: $11 divided by $18 = about 61 percent. Lesson: the $11 margin is what pays for promotion, shipping, and mistakes. Price is a marketing decision, not an accounting afterthought, because it sets both the value signal and the budget for everything else.",
+    "walkAway": [
+      "Marketing is the whole system that makes someone want to buy, buy, and buy again. Sales is the closing step inside it.",
+      "If the product, price, or place is wrong, more promotion mostly buys faster failure.",
+      "Every marketing claim and budget traces back to value: what the customer gets versus what it costs them."
+    ]
+  },
+  {
+    "video": 2,
+    "title": "Knowing the Customer",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Segmentation divides a market into groups with shared needs, behaviors, or characteristics that change how they buy.",
+      "A segment is only useful if it is measurable, substantial, reachable, and reacts differently to an offer. \"Everyone\" fails all four tests.",
+      "Targeting is choosing which segments to serve first. Saying no to the rest is the point.",
+      "Positioning is the place you want to own in the target customer's mind, stated against the alternatives they actually consider.",
+      "A persona is a summary of research about a real customer group. A persona invented from stereotypes is fiction and produces fiction-grade decisions."
+    ],
+    "keyTerms": [
+      {
+        "term": "Segmentation",
+        "definition": "splitting a market into distinct groups with different needs or buying behavior."
+      },
+      {
+        "term": "Targeting",
+        "definition": "selecting which segment or segments to serve first."
+      },
+      {
+        "term": "Positioning",
+        "definition": "the distinct idea about your offer you want the target customer to hold."
+      },
+      {
+        "term": "Persona",
+        "definition": "an evidence-based profile of a typical customer in a target segment."
+      },
+      {
+        "term": "Frame of reference",
+        "definition": "the category or set of alternatives the customer compares you against."
+      }
+    ],
+    "anchorExample": "A meal-prep startup launches in a city with 850,000 adults. Its realistic segment (busy professionals within delivery range who already buy prepared food) is 22 percent: 850,000 x 0.22 = 187,000 people. Its channels can realistically reach 40 percent of them in year one: 187,000 x 0.40 = 74,800 people. A 3 percent first-year capture of the reachable group: 74,800 x 0.03 = 2,244 customers. Lesson: 2,244 named, reachable customers is a plan. \"850,000 potential customers\" is a fantasy.",
+    "walkAway": [
+      "Segmentation without targeting is trivia. The work is choosing who you serve first and who you skip.",
+      "Positioning is written from the customer's seat: for whom, against what, offering what benefit.",
+      "Personas must cite evidence. If a detail about the customer has no source, it is a guess wearing a costume."
+    ]
+  },
+  {
+    "video": 3,
+    "title": "Brand",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A brand is the set of associations a customer holds about a product or company: what they expect before they buy. A logo is a label for the brand, not the brand itself.",
+      "A positioning statement has four parts: target customer, frame of reference, key benefit (point of difference), and reason to believe.",
+      "Brand equity is the extra value the brand itself adds: the price premium, preference, and repeat buying a name earns beyond the physical product.",
+      "Equity shows up in measurable signals: unaided awareness, consideration, repeat rate, and the premium customers pay over an equivalent unbranded option.",
+      "Consistency compounds equity. Changing the promise, look, or voice every campaign resets recognition to near zero each time."
+    ],
+    "keyTerms": [
+      {
+        "term": "Brand",
+        "definition": "the associations and expectations customers attach to a name."
+      },
+      {
+        "term": "Brand equity",
+        "definition": "the added commercial value created by those associations."
+      },
+      {
+        "term": "Unaided awareness",
+        "definition": "naming a brand in a category with no list or prompt provided."
+      },
+      {
+        "term": "Reason to believe",
+        "definition": "the evidence that makes a positioning claim credible."
+      },
+      {
+        "term": "Touchpoint",
+        "definition": "any moment a customer encounters the brand, from an ad to a support reply."
+      }
+    ],
+    "anchorExample": "A branded laundry detergent sells at $9.60. A store brand with near-identical cleaning performance sells at $7.20. Price premium: ($9.60 minus $7.20) divided by $7.20 = $2.40 divided by $7.20 = 0.333, about a 33 percent premium. That premium is brand equity made visible: customers pay a third more for the name, the trust, and the reduced risk they associate with it. Lesson: equity is not a vibe. It appears in prices, repeat rates, and survey recall, and it can be measured.",
+    "walkAway": [
+      "The brand lives in the customer's memory, not in the design file. You manage it through every touchpoint.",
+      "A positioning statement without a reason to believe is a slogan, not a position.",
+      "Consistency is how equity accumulates. Novelty for its own sake spends the recognition you already bought."
+    ]
+  },
+  {
+    "video": 4,
+    "title": "Market Research",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Research exists to reduce the risk of a specific decision. If no decision depends on the answer, the research is entertainment.",
+      "The research objective comes first, stated as the decision to be made and what evidence would change it. Questions are written last, not first.",
+      "Primary research collects new data (surveys, interviews, observation, tests). Secondary research uses data that already exists (public statistics, reviews, competitor materials, internal records).",
+      "Sample quality beats sample size theater: a large sample of the wrong people answers the wrong question with great confidence.",
+      "Common traps: leading questions, asking what people will do instead of what they did, unrepresentative samples, and treating stated preference as behavior."
+    ],
+    "keyTerms": [
+      {
+        "term": "Research objective",
+        "definition": "the decision the study must inform, stated before any questions are written."
+      },
+      {
+        "term": "Primary data",
+        "definition": "data collected firsthand for this specific question."
+      },
+      {
+        "term": "Secondary data",
+        "definition": "existing data collected earlier, often for another purpose."
+      },
+      {
+        "term": "Response rate",
+        "definition": "completed responses divided by people invited, stated as a percent."
+      },
+      {
+        "term": "Leading question",
+        "definition": "a question worded so it pushes respondents toward one answer."
+      },
+      {
+        "term": "Representative sample",
+        "definition": "a sample whose makeup matches the population being studied."
+      }
+    ],
+    "anchorExample": "A gym emails a survey to 4,000 members and gets 520 completed responses. Response rate: 520 divided by 4,000 = 0.13, or 13 percent. Of the 520, 312 say price is the main reason they might cancel: 312 divided by 520 = 0.60, or 60 percent of respondents. The honest sentence is \"60 percent of the 13 percent who answered say price,\" not \"60 percent of members say price.\" The 87 percent who stayed silent may think something entirely different.",
+    "walkAway": [
+      "No decision, no research. Write the decision down before the first question.",
+      "Report who actually answered. A biased sample stated honestly is usable; the same sample stated as \"customers think\" is a lie by omission.",
+      "Ask about past behavior. \"What did you buy last time?\" predicts far better than \"What would you buy?\""
+    ]
+  },
+  {
+    "video": 5,
+    "title": "Digital Channels",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Each channel earns attention a different way. Search captures existing demand (people already looking). Social interrupts and discovers. Email speaks to people who opted in. Content earns visits by being useful or interesting before any pitch.",
+      "Intent is the key sorting variable. A search for \"buy running shoes size 10\" is a person mid-decision; a social impression is a person mid-scroll. Budgets should respect that difference.",
+      "Paid media rents attention and stops the day spending stops. Owned media (site, email list, content library) compounds and survives budget cuts.",
+      "Click-through rate (CTR) measures how well an ad or listing matches the search or feed it appears in: clicks divided by impressions.",
+      "Cost per click (CPC) converts budget into traffic: clicks equal budget divided by CPC. Cheap clicks on the wrong intent are expensive."
+    ],
+    "keyTerms": [
+      {
+        "term": "Impression",
+        "definition": "one display of an ad or listing."
+      },
+      {
+        "term": "Click-through rate (CTR)",
+        "definition": "clicks divided by impressions, stated as a percent."
+      },
+      {
+        "term": "Cost per click (CPC)",
+        "definition": "the average amount paid for one click in paid media."
+      },
+      {
+        "term": "Organic traffic",
+        "definition": "visits earned without paying for the placement, mainly from search results and shares."
+      },
+      {
+        "term": "Owned media",
+        "definition": "channels you control, such as your site, blog, and email list."
+      },
+      {
+        "term": "Intent",
+        "definition": "how close a person is to taking the action you want, inferred from what they are doing."
+      }
+    ],
+    "anchorExample": "A search ad is shown 120,000 times in a month (impressions) and earns a CTR of 1.5 percent. Clicks: 120,000 x 0.015 = 1,800 clicks. At an average CPC of $1.20, the month costs 1,800 x $1.20 = $2,160. Lesson: CTR tells you the ad matches the query. CPC tells you what the market charges for that click. Neither tells you whether the click was worth it. That is Video 7's job.",
+    "walkAway": [
+      "Match the channel to the intent. Search for people already looking, social for people who might care, email for people who already raised a hand.",
+      "Paid attention is rented. Owned attention is an asset. A healthy plan builds the second while renting the first.",
+      "CTR and CPC describe the click, never the outcome. Judge channels on what clicks turn into."
+    ]
+  },
+  {
+    "video": 6,
+    "title": "Social Media Marketing",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Platforms are not interchangeable. Each has a native job: LinkedIn for professional identity and B2B reach, Instagram and TikTok for visual discovery and entertainment, YouTube for search-driven depth, X for fast commentary. Content built for one platform's job underperforms when pasted into another's.",
+      "Organic social is unpaid distribution: you earn reach by being worth attention. Paid social buys placement and targeting on top of the same feeds.",
+      "Engagement (likes, comments, shares, saves) signals that content held attention or felt useful. It does not, by itself, signal intent to buy.",
+      "Not all engagement is equal. A share puts your content in front of someone else's audience and a save signals future use; both are stronger signals than a reflexive like.",
+      "Engagement rate must state its denominator: engagements divided by reach (people who saw it) and engagements divided by followers give very different numbers for the same post."
+    ],
+    "keyTerms": [
+      {
+        "term": "Reach",
+        "definition": "the number of unique people who saw a piece of content."
+      },
+      {
+        "term": "Engagement",
+        "definition": "any tracked interaction with content: like, comment, share, save, or click."
+      },
+      {
+        "term": "Engagement rate",
+        "definition": "engagements divided by a stated base (reach or followers), stated as a percent."
+      },
+      {
+        "term": "Organic reach",
+        "definition": "people reached without paying for distribution."
+      },
+      {
+        "term": "Boosted post",
+        "definition": "an organic post turned into an ad with paid distribution behind it."
+      }
+    ],
+    "anchorExample": "A brand with 50,000 followers posts a short video. The platform shows it to 18,000 people (reach). Interactions: 1,080 likes, 90 comments, 130 shares, 100 saves. Total engagements: 1,080 + 90 + 130 + 100 = 1,400. Engagement rate by reach: 1,400 divided by 18,000 = 0.078, about 7.8 percent. Engagement rate by followers: 1,400 divided by 50,000 = 0.028, or 2.8 percent. Same post, two very different numbers. Any engagement rate quoted without its denominator is meaningless.",
+    "walkAway": [
+      "Choose the platform by the job it does for your buyer, not by where your content is easiest to make.",
+      "Engagement measures attention, not demand. Treat it as a content quality signal, then verify demand with clicks, signups, and sales.",
+      "Always state the denominator. A rate without a base is a number designed to impress, not inform."
+    ]
+  },
+  {
+    "video": 7,
+    "title": "Marketing Analytics",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A funnel counts how many people survive each step from first touch to purchase. The losses between steps are where the diagnosis lives.",
+      "Conversion rate is completions divided by starters for a step (or the whole funnel), always with the step named.",
+      "Customer acquisition cost (CAC) is total acquisition spending divided by new customers gained in the same period. Mixing periods or hiding costs inside \"brand spend\" corrupts it.",
+      "Lifetime value (LTV) is the expected gross margin one customer produces over the whole relationship, not their first order and not their revenue.",
+      "A vanity metric is a number that rises easily and predicts nothing: total followers, raw impressions, cumulative downloads. If a metric cannot change a decision, it is decoration.",
+      "Read dashboards in order: outcome first (revenue, customers, margin), then the drivers that explain it, then the activity metrics. Never the reverse."
+    ],
+    "keyTerms": [
+      {
+        "term": "Funnel",
+        "definition": "the counted sequence of steps from first contact to purchase."
+      },
+      {
+        "term": "Conversion rate",
+        "definition": "the share of people who complete a step out of those who started it."
+      },
+      {
+        "term": "CAC",
+        "definition": "customer acquisition cost, acquisition spend divided by new customers acquired."
+      },
+      {
+        "term": "LTV",
+        "definition": "lifetime value, the gross margin expected from one customer over the relationship."
+      },
+      {
+        "term": "Vanity metric",
+        "definition": "a metric that looks good, moves easily, and does not predict business outcomes."
+      },
+      {
+        "term": "Average order value (AOV)",
+        "definition": "revenue divided by number of orders in a period."
+      }
+    ],
+    "anchorExample": "A store runs ads for one month. Sessions: 40,000. Orders: 1,000. Overall conversion rate: 1,000 divided by 40,000 = 0.025, or 2.5 percent. Of the 1,000 orders, 500 come from new customers. Ad spend was $20,000. CAC: $20,000 divided by 500 = $40 per new customer. Average order value is $55. A typical customer orders 2.5 times a year and stays 2 years, so lifetime revenue per customer: $55 x 2.5 x 2 = $275. At a 40 percent gross margin, lifetime gross margin (LTV): $275 x 0.40 = $110. LTV to CAC: $110 divided by $40 = 2.75. The business earns $2.75 of gross margin for every $1 of acquisition cost. Workable, with little room for sloppy spending.",
+    "walkAway": [
+      "CAC and LTV only mean something together, in the same period, with margin (not revenue) inside LTV.",
+      "The funnel's job is locating the leak. Report the step where people leave, not just the total that arrived.",
+      "If a dashboard number cannot change a decision, it is a vanity metric, no matter how big it is."
+    ]
+  },
+  {
+    "video": 8,
+    "title": "Campaigns",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A campaign is a coordinated push toward one objective for a defined audience over a defined period. \"Raise awareness and also sell more and also grow the list\" is three campaigns sharing one budget and failing together.",
+      "An objective is a number with a deadline: acquire 300 new customers by June 30, not \"get more customers.\"",
+      "A brief states the objective, the audience, the single key message, the proof, the budget, the channels, and the metric that decides success. If the metric is not in the brief, it will be invented afterward to flatter the result.",
+      "Budgets are allocated by evidence: proven channels get the core, plausible channels get a test slice, and experiments are capped so a failed test is tuition, not a disaster.",
+      "A clean test changes one variable at a time and compares against a control. Changing the headline, price, audience, and image together produces a result nobody can explain or repeat.",
+      "The post-campaign review compares outcomes against the brief's objective, names what caused the gap, and records what changes next time. A review that only lists highlights is marketing about marketing."
+    ],
+    "keyTerms": [
+      {
+        "term": "Campaign objective",
+        "definition": "the single measurable outcome the campaign exists to produce, with a deadline."
+      },
+      {
+        "term": "Brief",
+        "definition": "the short document that fixes objective, audience, message, proof, budget, channels, and success metric before work starts."
+      },
+      {
+        "term": "Control",
+        "definition": "the unchanged version in a test, used as the comparison baseline."
+      },
+      {
+        "term": "Variable",
+        "definition": "the single element deliberately changed in a test."
+      },
+      {
+        "term": "Cost per acquisition (CPA)",
+        "definition": "campaign spend divided by the number of target actions it produced."
+      }
+    ],
+    "anchorExample": "A/B test on a landing page, 50,000 visitors per version. Control converts at 2.0 percent: 50,000 x 0.02 = 1,000 conversions. New headline version converts at 2.4 percent: 50,000 x 0.024 = 1,200 conversions. Absolute gain: 0.4 percentage points. Relative lift: (2.4 minus 2.0) divided by 2.0 = 0.20, a 20 percent lift. Both statements are true; confusing them inflates or deflates results at will. Budget split on a $15,000 campaign: 60 percent proven channel = $9,000, 30 percent growth channel = $4,500, 10 percent experiments = $1,500. Total: $9,000 + $4,500 + $1,500 = $15,000.",
+    "walkAway": [
+      "One campaign, one objective, one deciding metric, all written down before launch.",
+      "Change one variable per test or you have learned nothing, whatever the result says.",
+      "Report absolute and relative change separately. Mixing them is how mediocre results get promoted."
+    ]
+  },
+  {
+    "video": 9,
+    "title": "Ethics and Claims",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Substantiation means the advertiser must hold evidence for a claim before making it, not go find evidence after a complaint. Testimonials and cherry-picked results do not substitute for typical results.",
+      "Comparative and discount claims are only honest against a genuine reference: a price the product actually sold at, a competitor's real current price, a test that actually ran.",
+      "Paid endorsements must be disclosed in a way a normal viewer cannot miss. An undisclosed paid review is deception even if every word in it is true.",
+      "Dark patterns are interface choices designed to push people into actions they did not intend: hidden fees revealed at the last step, preselected add-ons, fake countdowns, confirm-shaming, and cancellation flows built to exhaust.",
+      "Enforcement is real (regulators fine and force corrections), but the deeper cost is trust: marketing runs on the audience believing the next claim, and every exposed trick taxes every future message."
+    ],
+    "keyTerms": [
+      {
+        "term": "Substantiation",
+        "definition": "evidence held in advance that supports an advertising claim."
+      },
+      {
+        "term": "Endorsement disclosure",
+        "definition": "a clear statement that a reviewer or creator was paid or given something of value."
+      },
+      {
+        "term": "Dark pattern",
+        "definition": "a design choice that manipulates users into unintended actions."
+      },
+      {
+        "term": "Reference price",
+        "definition": "the genuine earlier or prevailing price a discount is measured against."
+      },
+      {
+        "term": "Deceptive scarcity",
+        "definition": "claiming limited stock or time that does not actually exist."
+      }
+    ],
+    "anchorExample": "Honest version: a jacket genuinely sold at $50 for months and goes on sale at $30. Discount: ($50 minus $30) divided by $50 = 0.40, so \"40 percent off\" is true. Deceptive version: the same jacket is advertised as \"75 percent off, was $100,\" but it never sold at $100 anywhere. Against its genuine prevailing price of $40 at other sellers, the real saving at $25 would be ($40 minus $25) divided by $40 = 0.375, about 37.5 percent, not 75. Lesson: the percent is arithmetic. The honesty lives in the reference price.",
+    "walkAway": [
+      "Evidence first, claim second. If you cannot show the proof today, the claim does not run today.",
+      "A disclosure you have to hunt for is not a disclosure.",
+      "Trust is the asset every campaign borrows against. Dark patterns and fake claims spend it for one-time gains."
+    ]
+  }
+];
+
+export const ASSESSMENTS: Assessment[] = [
+  {
+    "id": "quiz-1",
+    "title": "Quiz 1",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-1-q1",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "A software company has a well-liked product and a skilled sales team, but almost nobody outside its current customers has heard of it, and the sales team spends its time explaining the basics to cold prospects. What is the core problem?",
+        "options": [
+          "The price is too high",
+          "Marketing is missing, so sales is doing the awareness and education work marketing should have done first",
+          "The sales team needs better closing training",
+          "The product needs more features"
+        ]
+      },
+      {
+        "id": "quiz-1-q2",
+        "type": "Data",
+        "video": 1,
+        "prompt": "A product sells for $80 and costs $50 per unit to make and deliver. What are the gross profit per unit and the gross margin?",
+        "options": [
+          "$30 and 60 percent",
+          "$50 and 37.5 percent",
+          "$30 and 37.5 percent",
+          "$30 and 30 percent"
+        ]
+      },
+      {
+        "id": "quiz-1-q3",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Which activity is marketing rather than selling?",
+        "options": [
+          "Calling a prospect to close this month's quota",
+          "Researching an unmet customer need and designing an offer around it",
+          "Negotiating a discount at the point of purchase",
+          "Processing a customer's order and payment"
+        ]
+      },
+      {
+        "id": "quiz-1-q4",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A premium dog food brand runs ads aimed at \"all pet owners\" and gets clicks but almost no buyers. Its food costs three times the supermarket average. What is the most likely failure?",
+        "options": [
+          "The ad budget is too small",
+          "The targeting is wrong: the message reaches everyone instead of the narrower segment willing to pay a premium",
+          "The brand needs a new logo",
+          "The ads should run more often"
+        ]
+      },
+      {
+        "id": "quiz-1-q5",
+        "type": "Data",
+        "video": 2,
+        "prompt": "A city market has 500,000 potential buyers. A startup's target segment is 12 percent of that market, and it expects to win 5 percent of the segment in year one. How large is the segment, and how many customers does the plan assume?",
+        "options": [
+          "6,000 in the segment and 300 customers",
+          "60,000 in the segment and 6,000 customers",
+          "50,000 in the segment and 3,000 customers",
+          "60,000 in the segment and 3,000 customers"
+        ]
+      },
+      {
+        "id": "quiz-1-q6",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "What makes a persona evidence-based rather than invented?",
+        "options": [
+          "It uses a realistic stock photo and a memorable name",
+          "Every important detail in it traces back to research on real customers",
+          "It describes the founder's ideal customer in detail",
+          "It covers every age group so no one is excluded"
+        ]
+      },
+      {
+        "id": "quiz-1-q7",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "Two bottled waters are chemically near-identical. One, sold under a well-known brand, consistently sells for twice the price and gets repeat buyers, while the unbranded one does not. What best explains the difference?",
+        "options": [
+          "Better distribution contracts",
+          "Brand equity: the associations attached to the name add value beyond the product itself",
+          "The branded water has a larger advertising budget this month",
+          "Retailers are required to price it higher"
+        ]
+      },
+      {
+        "id": "quiz-1-q8",
+        "type": "Data",
+        "video": 3,
+        "prompt": "In a survey of 600 category buyers, 180 name one brand first without any prompting. What is that brand's unaided awareness in this sample?",
+        "options": [
+          "18 percent",
+          "3 percent",
+          "30 percent",
+          "60 percent"
+        ]
+      },
+      {
+        "id": "quiz-1-q9",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "A complete positioning statement must include which set of elements?",
+        "options": [
+          "A slogan, a logo, a price, and a launch date",
+          "Target customer, frame of reference, key benefit, and reason to believe",
+          "Target customer, competitor names, advertising budget, and channels",
+          "Mission statement, values, key benefit, and tagline"
+        ]
+      },
+      {
+        "id": "quiz-1-q10",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A brand positions itself as premium and craftsmanship-led, then runs \"70 percent off everything\" promotions every second week. What is the predictable result?",
+        "options": [
+          "Sales rise with no downside",
+          "Customers learn to never pay full price and the premium position loses credibility",
+          "Awareness increases, which always raises equity",
+          "Competitors are forced to raise their prices"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-2",
+    "title": "Quiz 2",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-2-q1",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A survey asks customers: \"You don't dislike our new app design, do you?\" Results show 85 percent agreement, and the team celebrates. What is wrong with this evidence?",
+        "options": [
+          "The sample was collected online",
+          "The question is leading and double-negative, so it pushes respondents toward agreeing and the 85 percent is unreliable",
+          "Surveys cannot measure design opinions",
+          "The percentage should have been reported as a decimal"
+        ]
+      },
+      {
+        "id": "quiz-2-q2",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A researcher sends a survey to 1,500 customers and receives 225 completed responses. What is the response rate?",
+        "options": [
+          "6.7 percent",
+          "22.5 percent",
+          "15 percent",
+          "1.5 percent"
+        ]
+      },
+      {
+        "id": "quiz-2-q3",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A team spends two weeks arguing about which survey questions to ask, writes 30 of them, and never states what decision the study is supposed to inform. The results arrive and answer nothing the business needed. What did they skip?",
+        "options": [
+          "A larger sample",
+          "Defining the research objective: the decision the findings must drive",
+          "A focus group",
+          "Secondary data"
+        ]
+      },
+      {
+        "id": "quiz-2-q4",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A plumbing company wants customers who need a plumber today and are ready to book. Which channel best matches that intent?",
+        "options": [
+          "Organic social posts about plumbing tips",
+          "Search ads on \"emergency plumber near me\"",
+          "A brand awareness video campaign",
+          "A monthly email newsletter"
+        ]
+      },
+      {
+        "id": "quiz-2-q5",
+        "type": "Data",
+        "video": 5,
+        "prompt": "An ad receives 80,000 impressions and 1,600 clicks. What is its click-through rate?",
+        "options": [
+          "0.2 percent",
+          "20 percent",
+          "5 percent",
+          "2 percent"
+        ]
+      },
+      {
+        "id": "quiz-2-q6",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "Click-to-open rate in email measures what?",
+        "options": [
+          "Clicks divided by emails sent",
+          "Opens divided by emails sent",
+          "Clicks divided by opens, showing how compelling the content was to people who actually opened",
+          "Unsubscribes divided by opens"
+        ]
+      },
+      {
+        "id": "quiz-2-q7",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "How does content marketing earn attention differently from paid advertising?",
+        "options": [
+          "It is always cheaper per click",
+          "It attracts people by being useful or interesting in its own right, rather than by buying placement in front of them",
+          "It does not require any distribution work",
+          "It only works for large brands"
+        ]
+      },
+      {
+        "id": "quiz-2-q8",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A brand's video gets 200,000 likes and thousands of laughing comments, but almost no profile visits, link clicks, or sales. The product is a tax preparation service. What is the honest reading?",
+        "options": [
+          "The campaign succeeded because engagement was high",
+          "The content entertained but the engagement signals amusement, not buying intent, and the audience reached is probably not in-market",
+          "The brand should post the same video more often",
+          "Likes are a reliable predictor of next quarter's revenue"
+        ]
+      },
+      {
+        "id": "quiz-2-q9",
+        "type": "Data",
+        "video": 6,
+        "prompt": "A post reaches 25,000 people and collects 1,250 total engagements. What is the engagement rate by reach?",
+        "options": [
+          "0.5 percent",
+          "20 percent",
+          "5 percent",
+          "2.5 percent"
+        ]
+      },
+      {
+        "id": "quiz-2-q10",
+        "type": "Applied Concept",
+        "video": 6,
+        "prompt": "A B2B software company wants to reach operations managers with a professional, credibility-led message. Which platform is the best fit for that job?",
+        "options": [
+          "TikTok",
+          "Pinterest",
+          "LinkedIn",
+          "Snapchat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-3",
+    "title": "Quiz 3",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-3-q1",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A store gets 20,000 visitors in a month. Five percent add an item to a cart (1,000 people), and 20 percent of those complete the purchase (200 people). What is the overall visitor-to-buyer conversion rate?",
+        "options": [
+          "25 percent",
+          "4 percent",
+          "1 percent",
+          "0.1 percent"
+        ]
+      },
+      {
+        "id": "quiz-3-q2",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A company spends $6,000 on acquisition in a month and gains 150 new customers. What is its CAC?",
+        "options": [
+          "$400",
+          "$40",
+          "$25",
+          "$90"
+        ]
+      },
+      {
+        "id": "quiz-3-q3",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "A dashboard shows website traffic up 40 percent this quarter and the team celebrates, but orders and revenue are flat. What is the most honest interpretation?",
+        "options": [
+          "Marketing is working and sales is failing",
+          "The extra traffic is low-intent or poorly matched, or the site is failing to convert it; traffic growth alone says nothing about business health",
+          "The dashboard must be broken",
+          "Revenue will catch up automatically next quarter"
+        ]
+      },
+      {
+        "id": "quiz-3-q4",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "What is the correct business use of LTV?",
+        "options": [
+          "To report the revenue from a customer's first order",
+          "To estimate the total gross margin a customer will produce over the relationship, so the business knows how much it can afford to spend acquiring one",
+          "To replace the need to measure CAC",
+          "To set product prices"
+        ]
+      },
+      {
+        "id": "quiz-3-q5",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A campaign brief says the goal is \"to do a great campaign,\" lists three audiences, and names no success metric. The campaign runs and every team reports a different win. What was the root failure?",
+        "options": [
+          "The budget was probably too small",
+          "The brief never fixed one objective and one deciding metric, so success was undefined and everyone graded their own work",
+          "The campaign needed more channels",
+          "The creative was not distinctive enough"
+        ]
+      },
+      {
+        "id": "quiz-3-q6",
+        "type": "Data",
+        "video": 8,
+        "prompt": "In an A/B test with 20,000 visitors per version, version A converts 400 visitors (2 percent) and version B converts 560 visitors (2.8 percent). What is the relative lift of B over A?",
+        "options": [
+          "0.8 percent",
+          "28 percent",
+          "40 percent",
+          "80 percent"
+        ]
+      },
+      {
+        "id": "quiz-3-q7",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A campaign ends and the team presents only total impressions and a highlight reel. Nobody compares the outcome with the target in the brief. What part of the campaign process is missing?",
+        "options": [
+          "The post-campaign review, which checks results against the brief's objective and records what to change",
+          "A larger launch event",
+          "More frequent posting during the campaign",
+          "A new brand guideline document"
+        ]
+      },
+      {
+        "id": "quiz-3-q8",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A skincare brand pays an influencer to post a glowing review of its serum. The post appears with no mention of the payment anywhere a viewer would see. What is the problem?",
+        "options": [
+          "Influencer marketing is not allowed for skincare",
+          "It is an undisclosed paid endorsement: viewers are entitled to know the praise was bought",
+          "The review is too positive",
+          "The brand should have used a discount code instead"
+        ]
+      },
+      {
+        "id": "quiz-3-q9",
+        "type": "Data",
+        "video": 9,
+        "prompt": "A store advertises a jacket as \"50 percent off: was $120, now $60.\" Records show the jacket never sold above $75 in that store. Measured against the genuine reference price, what is the real discount at $60?",
+        "options": [
+          "50 percent",
+          "15 percent",
+          "80 percent",
+          "20 percent"
+        ]
+      },
+      {
+        "id": "quiz-3-q10",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "What does substantiation require of an advertiser?",
+        "options": [
+          "Holding evidence that supports a claim before the claim is made",
+          "Finding supporting evidence after a regulator asks",
+          "Getting a customer to repeat the claim in a testimonial",
+          "Publishing the claim in enough places that it becomes familiar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "final",
+    "title": "Final Exam",
+    "minutes": 60,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "final-q1",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "A company keeps redesigning its logo and ad style while customers consistently report that the product does not solve their problem. Leadership wants to spend the next budget increase on promotion. What is the real issue?",
+        "options": [
+          "The promotion budget is too small",
+          "The failing P is Product: promotion cannot fix an offer customers say does not work",
+          "The price needs to rise to signal quality",
+          "The company needs a presence on more channels"
+        ]
+      },
+      {
+        "id": "final-q2",
+        "type": "Data",
+        "video": 1,
+        "prompt": "A product sells for $120 and costs $84 per unit to make and deliver. What are the gross profit per unit and the gross margin?",
+        "options": [
+          "$36 and 30 percent",
+          "$36 and 43 percent",
+          "$84 and 30 percent",
+          "$36 and 70 percent"
+        ]
+      },
+      {
+        "id": "final-q3",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Which set is the marketing mix?",
+        "options": [
+          "People, Process, Physical evidence, Performance",
+          "Product, Price, Place, Promotion",
+          "Planning, Production, Publicity, Profit",
+          "Product, Positioning, Packaging, Publicity"
+        ]
+      },
+      {
+        "id": "final-q4",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A meal-kit company defines its target as \"women aged 18 to 65 who like food\" and wonders why its ads feel generic and its acquisition costs keep climbing. What is the targeting problem?",
+        "options": [
+          "The segment is not measurable",
+          "The definition is so broad it describes most of the population, so the message fits nobody in particular",
+          "The segment is too small to be substantial",
+          "The company should target men instead"
+        ]
+      },
+      {
+        "id": "final-q5",
+        "type": "Data",
+        "video": 2,
+        "prompt": "A city has 1,200,000 residents. A brand's target age and lifestyle group is 15 percent of residents, and the brand plans on winning 2 percent of that group. How many customers does the plan assume?",
+        "options": [
+          "180,000",
+          "24,000",
+          "3,600",
+          "18,000"
+        ]
+      },
+      {
+        "id": "final-q6",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "Which statement best defines positioning?",
+        "options": [
+          "The discount level a brand can sustain",
+          "The distinct place a brand wants to occupy in the target customer's mind, relative to the alternatives",
+          "Where the product sits on the store shelf",
+          "The order in which ads appear in a feed"
+        ]
+      },
+      {
+        "id": "final-q7",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A founder writes a persona from imagination: \"Meet Claire, 29, loves luxury, busy, drinks oat lattes.\" No interviews, surveys, or customer data were used. The team then designs its whole offer around Claire. What is the flaw?",
+        "options": [
+          "The persona is too short",
+          "The persona is fiction presented as research, so every decision built on it inherits the founder's guesses",
+          "Personas should never include lifestyle details",
+          "The persona should describe three customers, not one"
+        ]
+      },
+      {
+        "id": "final-q8",
+        "type": "Data",
+        "video": 3,
+        "prompt": "A generic supplement sells for $4.50. A branded equivalent sells for $6.00. What is the branded product's price premium over the generic?",
+        "options": [
+          "25 percent",
+          "33 percent",
+          "150 percent",
+          "15 percent"
+        ]
+      },
+      {
+        "id": "final-q9",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "Which of the following is NOT a component of brand equity?",
+        "options": [
+          "Unaided brand awareness",
+          "The associations customers attach to the brand",
+          "Perceived quality",
+          "A one-week sales spike caused by a deep discount"
+        ]
+      },
+      {
+        "id": "final-q10",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A clothing brand changes its name style, color palette, slogan, and voice completely with every new campaign, four times in two years. Customers say they \"keep seeing new brands\" in its ads. What is happening to its equity?",
+        "options": [
+          "It is growing, because novelty attracts attention",
+          "It is being reset repeatedly: recognition never compounds, so each campaign pays full price to reintroduce the brand",
+          "Nothing, because equity only depends on product quality",
+          "It is protected by trademark law"
+        ]
+      },
+      {
+        "id": "final-q11",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A coffee chain surveys only members of its loyalty club, who get free drinks monthly, and reports that \"92 percent of customers are highly satisfied.\" Why is this claim unsafe?",
+        "options": [
+          "The survey was too short",
+          "The sample is unrepresentative: loyalty members with perks are systematically happier than the average customer",
+          "Percentages cannot be used for satisfaction",
+          "Coffee customers do not answer surveys honestly"
+        ]
+      },
+      {
+        "id": "final-q12",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A researcher needs 200 completed responses for a study and expects she must invite enough people to get them. If the expected response rate is 25 percent, how many invitations must she send?",
+        "options": [
+          "250",
+          "500",
+          "800",
+          "2,000"
+        ]
+      },
+      {
+        "id": "final-q13",
+        "type": "Applied Concept",
+        "video": 4,
+        "prompt": "Which is an example of secondary research?",
+        "options": [
+          "Interviewing ten customers this week about a new feature",
+          "Running a survey of your own email list",
+          "Analyzing published industry statistics and competitor reviews that already exist",
+          "Observing shoppers in your store today"
+        ]
+      },
+      {
+        "id": "final-q14",
+        "type": "Data",
+        "video": 5,
+        "prompt": "A campaign has a budget of $900 and an average cost per click of $0.75. How many clicks will the budget buy?",
+        "options": [
+          "675",
+          "1,200",
+          "900",
+          "12,000"
+        ]
+      },
+      {
+        "id": "final-q15",
+        "type": "Data",
+        "video": 5,
+        "prompt": "A site receives 30,000 sessions in a month, of which 12,000 arrive from organic search. What share of sessions is organic?",
+        "options": [
+          "25 percent",
+          "60 percent",
+          "40 percent",
+          "4 percent"
+        ]
+      },
+      {
+        "id": "final-q16",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "A person searches \"buy trail running shoes size 10 near me.\" What does this query signal?",
+        "options": [
+          "Early research intent with no plan to buy",
+          "Transactional intent: the person is close to a purchase decision",
+          "Interest in becoming a reseller",
+          "Entertainment intent"
+        ]
+      },
+      {
+        "id": "final-q17",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A B2B company sells equipment with a six-month buying cycle involving committees and budgets. It puts its entire budget into short viral-style video ads and gets views but no qualified leads. What went wrong?",
+        "options": [
+          "The videos were too short",
+          "Channel mismatch: a long, considered B2B purchase needs content and email nurturing that supports research over months, not only interruption ads",
+          "B2B companies should never use video",
+          "The company needed a bigger views target"
+        ]
+      },
+      {
+        "id": "final-q18",
+        "type": "Data",
+        "video": 6,
+        "prompt": "A brand video is started 3,000 times and watched to the end 1,050 times. What is its completion rate?",
+        "options": [
+          "35 percent",
+          "3.5 percent",
+          "65 percent",
+          "28.6 percent"
+        ]
+      },
+      {
+        "id": "final-q19",
+        "type": "Applied Concept",
+        "video": 6,
+        "prompt": "Compared with a like, what does a save or a share usually signal?",
+        "options": [
+          "Nothing different; all engagement is equal",
+          "Stronger value: a save means the content is worth returning to, and a share stakes the sharer's own reputation on it",
+          "That the viewer disliked the content",
+          "That the platform will charge the brand more"
+        ]
+      },
+      {
+        "id": "final-q20",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A brand buys 100,000 followers from a click farm. Its follower count soars, but its engagement rate collapses and real customers start leaving \"fake followers\" comments. Why did the metric strategy backfire?",
+        "options": [
+          "Platforms always ban accounts that grow quickly",
+          "Fake followers never engage, so the rate falls, and the visible fraud damages the trust the audience number was supposed to create",
+          "Follower count is not shown publicly, so it cannot help",
+          "Engagement rate is calculated by the brand itself"
+        ]
+      },
+      {
+        "id": "final-q21",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A product page receives 14,000 sessions and produces 350 orders. What is the conversion rate?",
+        "options": [
+          "4 percent",
+          "2.5 percent",
+          "0.25 percent",
+          "40 percent"
+        ]
+      },
+      {
+        "id": "final-q22",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A subscription box has an average order value of $45. A typical customer orders 4 times a year and stays for 3 years. What is the customer's lifetime revenue?",
+        "options": [
+          "$135",
+          "$180",
+          "$540",
+          "$1,620"
+        ]
+      },
+      {
+        "id": "final-q23",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "Over a year, a company's CAC climbs from $30 to $55 while the LTV of a customer stays flat at $110 of gross margin. What is the correct conclusion?",
+        "options": [
+          "Nothing is wrong; CAC always rises",
+          "Acquisition is consuming the margin: at this trend the business will soon pay more to win a customer than the customer is worth, so targeting, offer, or retention must change",
+          "The company should spend more on ads to outrun the trend",
+          "LTV should be recalculated using revenue instead of margin to make the ratio look better"
+        ]
+      },
+      {
+        "id": "final-q24",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "Which metric is the clearest example of a vanity metric when reported on its own?",
+        "options": [
+          "Conversion rate on the checkout step",
+          "CAC for the current quarter",
+          "Total cumulative app downloads since launch",
+          "Repeat purchase rate"
+        ]
+      },
+      {
+        "id": "final-q25",
+        "type": "Data",
+        "video": 8,
+        "prompt": "A campaign spends $2,500 and produces 125 sales attributed to it. What is the cost per acquisition?",
+        "options": [
+          "$20",
+          "$12.50",
+          "$200",
+          "$5"
+        ]
+      },
+      {
+        "id": "final-q26",
+        "type": "Applied Concept",
+        "video": 8,
+        "prompt": "Which is a properly written campaign objective?",
+        "options": [
+          "\"Make the brand more famous this year\"",
+          "\"Acquire 300 new customers by June 30 at a CAC of $45 or less\"",
+          "\"Post more content and engage the audience\"",
+          "\"Beat the competitors\""
+        ]
+      },
+      {
+        "id": "final-q27",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A team tests a new landing page by changing the headline, the price, the audience, and the hero image all at once. Results improve 15 percent and the team celebrates. What has actually been learned?",
+        "options": [
+          "That the headline caused the improvement",
+          "Almost nothing about causes: with four variables changed, no one can say what worked, so the result cannot be reliably repeated or built on",
+          "That testing does not work",
+          "That the price was the problem all along"
+        ]
+      },
+      {
+        "id": "final-q28",
+        "type": "Data",
+        "video": 9,
+        "prompt": "A store advertises \"Save 30 percent\" on a product priced at $70. Its genuine regular price, charged for the past six months, is $90. What is the actual discount at $70?",
+        "options": [
+          "30 percent",
+          "28.6 percent",
+          "20 percent",
+          "22 percent"
+        ]
+      },
+      {
+        "id": "final-q29",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "Which of these is a dark pattern?",
+        "options": [
+          "Showing the total price including fees on the first checkout screen",
+          "Pre-selecting an expensive add-on and hiding the fee until the final payment step",
+          "Offering a clearly labeled free trial with the end date stated",
+          "Sending a reminder email before a subscription renews"
+        ]
+      },
+      {
+        "id": "final-q30",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "An online store shows a permanent banner reading \"Hurry, only 2 left at this price.\" Stock records show hundreds of units and the banner has run unchanged for eight months. What is this?",
+        "options": [
+          "Effective urgency marketing",
+          "Deceptive scarcity: a false limit designed to pressure buyers, which also exposes the store to regulatory action",
+          "A technical error with no ethical dimension",
+          "Acceptable, because competitors do it too"
+        ]
+      }
+    ]
+  }
+];

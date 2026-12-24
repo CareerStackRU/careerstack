@@ -1,0 +1,1173 @@
+/**
+ * GENERATED from the approved cert content files in
+ * goals/career-stack-launch/files/cert-accounting/ (Dec 23, 2026).
+ * Client-safe: questions carry NO correct answers. The answer key
+ * lives in accounting-foundations-key.ts (server-only).
+ */
+
+import type { Assessment, Lesson } from "../foundations-content";
+
+export const LESSONS: Lesson[] = [
+  {
+    "video": 1,
+    "title": "What Accounting Actually Is",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Accounting is the system that records, classifies, and summarizes a business's economic events so decisions can be made from them.",
+      "External users: investors, lenders, regulators, tax authorities. They get the published financial statements.",
+      "Internal users: managers and owners. They get detailed reports outsiders never see.",
+      "The accounting equation governs everything: Assets = Liabilities + Equity.",
+      "Assets are resources the business controls that have future value. Liabilities are obligations owed to outsiders. Equity is the owners' residual claim.",
+      "Every recorded transaction keeps the equation in balance. If it does not balance, an error exists."
+    ],
+    "keyTerms": [
+      {
+        "term": "Asset",
+        "definition": "a resource controlled by the business with expected future benefit."
+      },
+      {
+        "term": "Liability",
+        "definition": "a present obligation to pay or deliver value to an outsider."
+      },
+      {
+        "term": "Equity",
+        "definition": "the owners' claim on assets after liabilities are subtracted."
+      },
+      {
+        "term": "Revenue",
+        "definition": "value earned from delivering goods or services to customers."
+      },
+      {
+        "term": "Expense",
+        "definition": "value used up in the process of earning revenue."
+      },
+      {
+        "term": "Financial statements",
+        "definition": "the formal reports (income statement, balance sheet, cash flow statement) built from the records."
+      }
+    ],
+    "anchorExample": "A new repair business starts the month with assets of $85,000 and liabilities of $30,000. Equity = Assets − Liabilities = $85,000 − $30,000 = $55,000. The business buys a $12,000 truck, paying $4,000 cash and owing the rest. Cash falls $4,000, the truck adds $12,000, so assets rise by $8,000 to $93,000. Liabilities rise by the $8,000 owed, to $38,000. Equity is unchanged: $93,000 − $38,000 = $55,000. Buying on credit grows the business but does not make the owners richer.",
+    "walkAway": [
+      "Assets = Liabilities + Equity, always, after every transaction.",
+      "A transaction can change the mix of assets and liabilities without changing equity at all.",
+      "Profit is what increases equity from operations; owner investments and loans are not profit."
+    ]
+  },
+  {
+    "video": 2,
+    "title": "The Accounting Cycle",
+    "youtubeId": null,
+    "coreConcepts": [
+      "The cycle turns raw transactions into statements in a fixed order: analyze, journalize, post, trial balance, adjust, adjusted trial balance, statements, close.",
+      "The journal is the chronological record. Every entry shows date, accounts, debits, credits, and a short explanation.",
+      "The ledger is the record organized by account. Posting copies each journal line into its account.",
+      "A trial balance lists every account's balance and proves total debits equal total credits.",
+      "A balanced trial balance proves only that debits equal credits. It does not catch a missing transaction, a wrong account, or two offsetting errors.",
+      "The cycle repeats every period, usually monthly, quarterly, and at year end."
+    ],
+    "keyTerms": [
+      {
+        "term": "Journal",
+        "definition": "the book of original entry, where transactions are first recorded in date order."
+      },
+      {
+        "term": "Ledger",
+        "definition": "the collection of all accounts and their balances."
+      },
+      {
+        "term": "Posting",
+        "definition": "transferring journal entries into the ledger accounts."
+      },
+      {
+        "term": "Trial balance",
+        "definition": "a listing of all account balances used to check that debits equal credits."
+      },
+      {
+        "term": "Chart of accounts",
+        "definition": "the numbered list of every account a business uses."
+      },
+      {
+        "term": "Fiscal period",
+        "definition": "the span of time a set of statements covers."
+      }
+    ],
+    "anchorExample": "Build a trial balance for a small studio. Account balances after posting: Debits: Cash $8,000; Accounts Receivable $3,500; Supplies $900; Equipment $12,000; Rent Expense $1,600. Total debits = $8,000 + $3,500 + $900 + $12,000 + $1,600 = $26,000. Credits: Accounts Payable $2,400; Common Stock $15,000; Service Revenue $8,600. Total credits = $2,400 + $15,000 + $8,600 = $26,000. Debits equal credits, so the trial balance balances. Note that Rent Expense sits on the debit side: expenses carry debit balances, which is why they appear in the debit column even though they reduce equity.",
+    "walkAway": [
+      "Journal first (by date), ledger second (by account), trial balance third (proof of equality).",
+      "A balanced trial balance is a math check, not a correctness guarantee.",
+      "Expenses and assets live on the debit side; liabilities, equity, and revenue live on the credit side."
+    ]
+  },
+  {
+    "video": 3,
+    "title": "Debits, Credits, and Double Entry",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Debit means left side of an account, credit means right side. Neither word means increase or decrease on its own.",
+      "Normal balances: assets and expenses increase with debits. Liabilities, equity, and revenue increase with credits.",
+      "Double entry: every transaction touches at least two accounts, and total debits always equal total credits.",
+      "Accumulated depreciation is a contra asset: it carries a credit balance and reduces the asset it pairs with.",
+      "The most common beginner mistakes: reversing an entry, recording cash received as revenue when it is a loan or a customer prepayment, and putting depreciation straight against the asset account instead of the contra account."
+    ],
+    "keyTerms": [
+      {
+        "term": "Debit",
+        "definition": "an entry on the left side of an account."
+      },
+      {
+        "term": "Credit",
+        "definition": "an entry on the right side of an account."
+      },
+      {
+        "term": "Normal balance",
+        "definition": "the side (debit or credit) that increases an account."
+      },
+      {
+        "term": "Contra account",
+        "definition": "an account that offsets a paired account, such as accumulated depreciation against equipment."
+      },
+      {
+        "term": "Journal entry",
+        "definition": "one complete recorded transaction with its debits, credits, and explanation."
+      },
+      {
+        "term": "Compound entry",
+        "definition": "an entry with more than two lines, still requiring debits to equal credits."
+      }
+    ],
+    "anchorExample": "Three entries for one week at a bike shop: Buy parts for $5,000 on account. Debit Inventory $5,000, Credit Accounts Payable $5,000. Monthly depreciation on shop equipment, $400. Debit Depreciation Expense $400, Credit Accumulated Depreciation $400. Accrue wages earned by staff but not yet paid, $1,250. Debit Wages Expense $1,250, Credit Wages Payable $1,250. Check entry 2: after it posts, net income falls by $400 and the book value of equipment falls by $400, but cash does not move. Depreciation spreads a past cash cost across the periods that use the asset.",
+    "walkAway": [
+      "Memorize the normal balances; every entry is built from them.",
+      "Debits must equal credits in every single entry, not just in total.",
+      "Depreciation is a noncash expense recorded through a contra asset, never by crediting the asset itself."
+    ]
+  },
+  {
+    "video": 4,
+    "title": "The Income Statement",
+    "youtubeId": null,
+    "coreConcepts": [
+      "The income statement reports performance over a period: revenue minus expenses equals net income.",
+      "Structure: Revenue − Cost of Goods Sold = Gross Profit; Gross Profit − Operating Expenses = Operating Income; then interest and taxes lead to Net Income.",
+      "Accrual basis: revenue is recorded when earned and expenses when incurred, regardless of when cash moves. This is the required basis for public company reporting.",
+      "Cash basis: revenue and expenses are recorded only when cash moves. Simpler, but it can badly misstate a period.",
+      "Revenue earned but not yet billed is still revenue, with an accounts receivable asset.",
+      "Cash collected before the work is done is not revenue. It is unearned revenue, a liability, until the work happens."
+    ],
+    "keyTerms": [
+      {
+        "term": "Gross profit",
+        "definition": "revenue minus cost of goods sold."
+      },
+      {
+        "term": "Operating income",
+        "definition": "gross profit minus operating expenses, before interest and tax."
+      },
+      {
+        "term": "Accrual basis",
+        "definition": "recording revenue when earned and expenses when incurred."
+      },
+      {
+        "term": "Cash basis",
+        "definition": "recording revenue and expenses only when cash changes hands."
+      },
+      {
+        "term": "Unearned revenue",
+        "definition": "cash received for work not yet performed; a liability."
+      },
+      {
+        "term": "Net income",
+        "definition": "the final profit figure after all expenses, interest, and taxes."
+      }
+    ],
+    "anchorExample": "A design firm reports for the year: Revenue $180,000; Cost of Goods Sold $105,000; Operating Expenses $48,000; Interest Expense $3,000; tax rate 20 percent. Gross Profit = $180,000 − $105,000 = $75,000. Operating Income = $75,000 − $48,000 = $27,000. Income before tax = $27,000 − $3,000 = $24,000. Tax = 20 percent of $24,000 = $4,800. Net Income = $24,000 − $4,800 = $19,200. Accrual check: the firm finished a $6,000 project on December 28 and billed the client on January 5. Under accrual accounting the $6,000 is December revenue with a $6,000 receivable. Under cash basis it would vanish from December entirely, which is why accrual is the standard.",
+    "walkAway": [
+      "Read the income statement in layers: gross profit, operating income, then net income.",
+      "Accrual accounting matches revenue and expenses to the period they belong to, not to the cash.",
+      "Cash received early is a liability, and work done but unbilled is still revenue."
+    ]
+  },
+  {
+    "video": 5,
+    "title": "The Balance Sheet",
+    "youtubeId": null,
+    "coreConcepts": [
+      "The balance sheet reports financial position at one instant: what the business owns, what it owes, and the owners' residual claim.",
+      "It must always satisfy Assets = Liabilities + Equity. That is where the name comes from.",
+      "Current means expected to convert to cash, be used, or come due within one year. The current versus long term split is the most useful cut on the page.",
+      "Assets are listed roughly in order of liquidity. Liabilities are listed roughly in order of due date.",
+      "Book values are historical costs adjusted by rules, not market values. A balance sheet is not a price tag for the business.",
+      "The current ratio (current assets divided by current liabilities) is a first pass liquidity check."
+    ],
+    "keyTerms": [
+      {
+        "term": "Current asset",
+        "definition": "an asset expected to become cash or be used within one year."
+      },
+      {
+        "term": "Current liability",
+        "definition": "an obligation due within one year."
+      },
+      {
+        "term": "Retained earnings",
+        "definition": "accumulated profits kept in the business, not paid out as dividends."
+      },
+      {
+        "term": "Book value",
+        "definition": "the recorded carrying amount of an asset after adjustments such as depreciation."
+      },
+      {
+        "term": "Liquidity",
+        "definition": "how quickly an asset can be converted to cash without a big loss."
+      },
+      {
+        "term": "Working capital",
+        "definition": "current assets minus current liabilities."
+      }
+    ],
+    "anchorExample": "Assemble a balance sheet. Assets: Cash $20,000; Accounts Receivable $35,000; Inventory $45,000; Equipment $120,000 less Accumulated Depreciation $30,000, so equipment net $90,000. Total assets = $20,000 + $35,000 + $45,000 + $90,000 = $190,000. Liabilities: Accounts Payable $25,000; Notes Payable (long term) $60,000. Total liabilities = $85,000. Equity: Common Stock $70,000; Retained Earnings $35,000. Total equity = $105,000. Check: $85,000 + $105,000 = $190,000. The sheet balances. Current ratio: current assets are $20,000 + $35,000 + $45,000 = $100,000. Current liabilities are $25,000 (the note is long term). Ratio = $100,000 ÷ $25,000 = 4.0. Working capital = $100,000 − $25,000 = $75,000.",
+    "walkAway": [
+      "Income statement covers a period; the balance sheet is a snapshot of one day.",
+      "Always run the check: total assets must equal liabilities plus equity.",
+      "The current versus long term split tells you more than the totals do."
+    ]
+  },
+  {
+    "video": 6,
+    "title": "The Cash Flow Statement",
+    "youtubeId": null,
+    "coreConcepts": [
+      "The statement of cash flows explains the change in cash across the same period as the income statement.",
+      "Three sections: operating (day to day business), investing (buying and selling long term assets), financing (borrowing, repaying, owner money, dividends).",
+      "The indirect method starts from net income and adjusts it back to cash.",
+      "Add back noncash expenses such as depreciation.",
+      "Growth in receivables subtracts cash: revenue was counted, cash was not collected. Growth in payables adds cash: expenses were counted, cash was not yet paid.",
+      "A profitable business can still run out of cash. Fast growth is the classic cause."
+    ],
+    "keyTerms": [
+      {
+        "term": "Operating activities",
+        "definition": "cash flows from the core business, such as collections from customers and payments to suppliers and staff."
+      },
+      {
+        "term": "Investing activities",
+        "definition": "cash flows from buying or selling long term assets."
+      },
+      {
+        "term": "Financing activities",
+        "definition": "cash flows from lenders and owners, including loans, stock issuance, repayments, and dividends."
+      },
+      {
+        "term": "Indirect method",
+        "definition": "building operating cash flow by adjusting net income for noncash items and working capital changes."
+      },
+      {
+        "term": "Free cash flow",
+        "definition": "operating cash flow minus spending on long term assets (capital expenditures)."
+      },
+      {
+        "term": "Working capital changes",
+        "definition": "shifts in receivables, inventory, and payables that move cash without moving profit."
+      }
+    ],
+    "anchorExample": "A retailer reports net income of $50,000. During the year: depreciation was $12,000; accounts receivable increased by $8,000; accounts payable decreased by $3,000. Start: $50,000. Add back depreciation (noncash): + $12,000 → $62,000. Subtract the receivable increase (sales counted, cash not collected): − $8,000 → $54,000. Subtract the payable decrease (bills paid down faster than new expenses): − $3,000 → $51,000. Cash flow from operations is $51,000, slightly above profit here, but note how close the two adjustments came to dragging it below. If receivables had grown by $30,000 instead of $8,000, operating cash flow would have been $29,000 on the same $50,000 profit.",
+    "walkAway": [
+      "Profit is an opinion built on accrual rules; cash is a fact. This statement reconciles the two.",
+      "Depreciation is always added back in the indirect method. It never used cash this period.",
+      "Rising receivables and inventory consume cash; rising payables release it."
+    ]
+  },
+  {
+    "video": 7,
+    "title": "Reading a Real 10-K",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Form 10-K is the audited annual report every US public company files with the SEC. It is free on EDGAR, the SEC's filing database.",
+      "Layout that matters: Item 7 is MD&A (Management's Discussion and Analysis), management's own explanation of the results. Item 8 holds the financial statements and notes. Item 1 is the business description, Item 1A is risk factors.",
+      "The three core statements appear in Item 8 as the consolidated statements of operations (income statement), balance sheet, and cash flows, usually with two or three years side by side.",
+      "The notes to the financial statements are part of the statements, not an appendix to skip. The first note, summary of significant accounting policies, states the rules the company chose: revenue recognition, inventory method, depreciation lives.",
+      "The auditor's report sits with the statements and states whether the statements are fairly presented. An unqualified (clean) opinion is the normal, good outcome.",
+      "MD&A explains; the statements prove. When the two disagree, trust the statements and the notes."
+    ],
+    "keyTerms": [
+      {
+        "term": "Form 10-K",
+        "definition": "the annual audited report US public companies file with the SEC."
+      },
+      {
+        "term": "EDGAR",
+        "definition": "the SEC's public database of company filings."
+      },
+      {
+        "term": "MD&A",
+        "definition": "management's narrative discussion of results, liquidity, and outlook, in Item 7."
+      },
+      {
+        "term": "Notes to the financial statements",
+        "definition": "disclosures that explain policies, details, and commitments behind the statement numbers."
+      },
+      {
+        "term": "Unqualified opinion",
+        "definition": "an auditor's conclusion that the statements are fairly presented in all material respects."
+      },
+      {
+        "term": "Consolidated statements",
+        "definition": "statements combining a parent company and its subsidiaries into one set of numbers."
+      }
+    ],
+    "anchorExample": "A company's consolidated statements of operations show revenue of $2,000 million last year and $2,300 million this year. Growth = ($2,300M − $2,000M) ÷ $2,000M = $300M ÷ $2,000M = 15 percent. Now check the cash flow statement before celebrating: if operating cash flow fell while revenue rose 15 percent, the notes and MD&A need to explain where the cash went, usually receivables or inventory. The statements cross check each other; that is the skill this video teaches.",
+    "walkAway": [
+      "Item 8 has the statements and notes, Item 7 has management's story, Item 1A has the risks.",
+      "Read the accounting policies note first. It tells you which rules produced every number after it.",
+      "Compare the statements against each other. Revenue up and operating cash down is a question, not a conclusion."
+    ]
+  },
+  {
+    "video": 8,
+    "title": "Internal Controls and Fraud Basics",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Internal controls are the policies and habits that keep records reliable and assets safe: approvals, reconciliations, physical safeguards, and separated duties.",
+      "Segregation of duties is the highest value control: no one person should authorize a transaction, hold the asset, and record it. Splitting those three jobs makes most simple fraud require collusion.",
+      "Reconciliations compare two independent records, such as the bank statement against the cash account, and force differences into the open.",
+      "Red flags: a bookkeeper who never takes vacation, lifestyle well beyond salary, missing documents, frequent \"adjustments,\" reluctance to share records, and pressure to hit numbers at period end.",
+      "Famous failures at a high level: Enron hid debt in off balance sheet entities while its auditor, Arthur Andersen, failed to stop it; both collapsed in 2001. WorldCom capitalized ordinary operating expenses, inflating assets and profit by billions, exposed in 2002. Both cases drove the Sarbanes Oxley Act, which made executives personally certify the statements and required public companies to report on their internal controls."
+    ],
+    "keyTerms": [
+      {
+        "term": "Internal control",
+        "definition": "any policy or procedure designed to protect assets, ensure reliable records, and enforce policy."
+      },
+      {
+        "term": "Segregation of duties",
+        "definition": "dividing authorization, custody, and record keeping among different people."
+      },
+      {
+        "term": "Reconciliation",
+        "definition": "comparing two records of the same thing and explaining every difference."
+      },
+      {
+        "term": "Bank reconciliation",
+        "definition": "matching the bank statement to the cash account using deposits in transit, outstanding checks, and bank charges."
+      },
+      {
+        "term": "Red flag",
+        "definition": "a circumstance that does not prove fraud but demands a closer look."
+      },
+      {
+        "term": "Sarbanes Oxley Act (SOX)",
+        "definition": "the 2002 US law, passed after Enron and WorldCom, requiring executive certification of financial statements and reporting on internal control effectiveness."
+      }
+    ],
+    "anchorExample": "Prepare a bank reconciliation. The bank statement shows $11,900. The company's cash account shows $12,400. Investigation finds: a deposit of $2,300 recorded by the company has not reached the bank (deposit in transit); checks totaling $1,850 written by the company have not cleared (outstanding checks); the bank charged a $50 service fee the company has not recorded. Bank side: $11,900 + $2,300 − $1,850 = $12,350. Book side: $12,400 − $50 = $12,350. Both sides agree at $12,350, the true cash balance. The company records one entry for the $50 fee. Nothing else needs an entry: the deposit and the checks are already in the books and are simply timing differences on the bank's side.",
+    "walkAway": [
+      "Segregation of duties is the control that prevents the most fraud for the least cost.",
+      "A reconciliation is only finished when both sides meet at one number and every difference has a name.",
+      "Red flags are prompts to verify, not proof. Enron and WorldCom both showed flags for years before they fell."
+    ]
+  },
+  {
+    "video": 9,
+    "title": "Audit and Tax Foundations",
+    "youtubeId": null,
+    "coreConcepts": [
+      "An audit is an independent examination that ends in an opinion on whether the statements are fairly presented in all material respects.",
+      "Audits provide reasonable assurance, not absolute assurance. Auditors test samples, rely on evidence, and can be deceived by determined, colluding fraud.",
+      "Three assurance levels: an audit gives the highest (reasonable assurance, an opinion). A review gives limited assurance, mostly from inquiry and analysis, and states that the accountant is not aware of material problems. A compilation gives no assurance: the accountant assembles statements from management's numbers without verifying them.",
+      "Independence is the foundation: an auditor cannot audit work they did themselves or hold a financial stake in the client.",
+      "Business tax shape depends on legal form. A C corporation pays tax on its profit, and shareholders pay tax again on dividends: the double taxation issue. Sole proprietorships, partnerships, LLCs, and S corporations are generally pass through: profit flows to the owners' personal returns and is taxed once, whether or not cash was distributed.",
+      "Book income and taxable income are different numbers. Tax law has its own rules for timing and deductions, so the tax return never simply copies the income statement."
+    ],
+    "keyTerms": [
+      {
+        "term": "Audit",
+        "definition": "an independent examination of financial statements resulting in an opinion on their fairness."
+      },
+      {
+        "term": "Reasonable assurance",
+        "definition": "a high, but not absolute, level of confidence that statements are free of material misstatement."
+      },
+      {
+        "term": "Review",
+        "definition": "an engagement giving limited assurance, based mainly on inquiry and analytical procedures."
+      },
+      {
+        "term": "Compilation",
+        "definition": "assembling financial statements from management data with no assurance given."
+      },
+      {
+        "term": "Material",
+        "definition": "large enough that an error could change a reader's decision."
+      },
+      {
+        "term": "Pass through entity",
+        "definition": "a business whose profit is taxed on the owners' personal returns instead of at the business level."
+      },
+      {
+        "term": "Double taxation",
+        "definition": "corporate profit taxed at the company level and again when paid to shareholders as dividends."
+      }
+    ],
+    "anchorExample": "Two businesses each earn $100,000 of profit before any owner level tax. C corporation: at a flat 21 percent federal corporate rate, the company pays $21,000, leaving $79,000. If all of it is paid out as qualified dividends taxed at 15 percent, shareholders pay 15 percent of $79,000 = $11,850. Total tax = $21,000 + $11,850 = $32,850, and the owners keep $67,150. Pass through (for example an S corporation or LLC taxed as a partnership): no business level federal income tax. The $100,000 lands on the owners' returns. At an assumed personal rate of 24 percent, tax = $24,000, once. The rates here are simplified teaching numbers, and real outcomes depend on the owners' full tax picture, state taxes, and payroll rules. The structural point survives every version: C corporation profit can be taxed twice, pass through profit is taxed once.",
+    "walkAway": [
+      "Audit, review, compilation: reasonable assurance, limited assurance, no assurance. Know which one you are holding.",
+      "An audit opinion is not a guarantee and not a fraud verdict. It is a professional conclusion from tested evidence.",
+      "Legal form drives tax shape: C corporations risk double taxation; pass through profit is taxed once, to the owners, even if the cash stayed in the business."
+    ]
+  }
+];
+
+export const ASSESSMENTS: Assessment[] = [
+  {
+    "id": "quiz-1",
+    "title": "Quiz 1",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-1-q1",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Which statement of the accounting equation is correct?",
+        "options": [
+          "Assets = Equity − Liabilities",
+          "Assets = Liabilities + Equity",
+          "Liabilities = Assets + Equity",
+          "Equity = Assets + Liabilities"
+        ]
+      },
+      {
+        "id": "quiz-1-q2",
+        "type": "Data",
+        "video": 1,
+        "prompt": "A business has total assets of $120,000 and total equity of $45,000. What are its total liabilities?",
+        "options": [
+          "$165,000",
+          "$45,000",
+          "$75,000",
+          "$120,000"
+        ]
+      },
+      {
+        "id": "quiz-1-q3",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "An owner takes $10,000 from a personal savings account and deposits it into the new business's bank account as an investment. What happens to the business's accounting equation?",
+        "options": [
+          "Assets increase $10,000 and liabilities increase $10,000",
+          "Assets increase $10,000 and revenue increases $10,000",
+          "Assets increase $10,000 and equity increases $10,000",
+          "Nothing, because the money came from the owner personally"
+        ]
+      },
+      {
+        "id": "quiz-1-q4",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "Which sequence shows the accounting cycle in the right order?",
+        "options": [
+          "Post to the ledger, journalize, then prepare a trial balance",
+          "Prepare financial statements, journalize, then post",
+          "Journalize, post to the ledger, then prepare a trial balance",
+          "Prepare a trial balance, journalize, then post"
+        ]
+      },
+      {
+        "id": "quiz-1-q5",
+        "type": "Data",
+        "video": 2,
+        "prompt": "A trial balance shows these debit balances: Cash $8,000, Accounts Receivable $3,500, Supplies $900, Equipment $12,000, Rent Expense $1,600. Credits are Accounts Payable $2,400, Common Stock $15,000, and Service Revenue. For the trial balance to balance, what must Service Revenue be?",
+        "options": [
+          "$8,600",
+          "$11,000",
+          "$26,000",
+          "$7,400"
+        ]
+      },
+      {
+        "id": "quiz-1-q6",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A clerk records a sale correctly in the journal but forgets to post the credit to Service Revenue in the ledger. Which statement is true?",
+        "options": [
+          "The trial balance will still balance, so no harm is done",
+          "The trial balance will be out of balance by the amount of the sale",
+          "The ledger balance for Service Revenue is wrong, and the trial balance will be out of balance",
+          "Only the cash account is affected"
+        ]
+      },
+      {
+        "id": "quiz-1-q7",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "Which account increases with a credit entry?",
+        "options": [
+          "Cash",
+          "Rent Expense",
+          "Equipment",
+          "Accounts Payable"
+        ]
+      },
+      {
+        "id": "quiz-1-q8",
+        "type": "Data",
+        "video": 3,
+        "prompt": "A shop buys equipment for $5,000 on account. What is the correct journal entry?",
+        "options": [
+          "Debit Accounts Payable $5,000, Credit Equipment $5,000",
+          "Debit Equipment $5,000, Credit Accounts Payable $5,000",
+          "Debit Equipment Expense $5,000, Credit Cash $5,000",
+          "Debit Cash $5,000, Credit Equipment $5,000"
+        ]
+      },
+      {
+        "id": "quiz-1-q9",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "On December 1 a company pays $3,600 cash for the next six months of rent. What is the correct entry on December 1?",
+        "options": [
+          "Debit Rent Expense $3,600, Credit Cash $3,600",
+          "Debit Cash $3,600, Credit Rent Revenue $3,600",
+          "Debit Prepaid Rent $3,600, Credit Cash $3,600",
+          "Debit Rent Payable $3,600, Credit Cash $3,600"
+        ]
+      },
+      {
+        "id": "quiz-1-q10",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A company records one month of depreciation of $400 on its delivery van. Which statement about this entry is correct?",
+        "options": [
+          "Net income falls by $400 and cash falls by $400",
+          "Net income falls by $400 and cash does not change",
+          "Net income is unchanged because no cash moved",
+          "The Van account is credited directly for $400"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-2",
+    "title": "Quiz 2",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-2-q1",
+        "type": "Applied Concept",
+        "video": 4,
+        "prompt": "Under accrual basis accounting, revenue is recorded when:",
+        "options": [
+          "The customer's cash is received",
+          "The invoice is printed",
+          "It is earned, by delivering the goods or performing the service",
+          "The bank deposit clears"
+        ]
+      },
+      {
+        "id": "quiz-2-q2",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A firm reports Revenue of $180,000, Cost of Goods Sold of $105,000, Operating Expenses of $48,000, and Interest Expense of $3,000. The tax rate is 20 percent. What is net income?",
+        "options": [
+          "$27,000",
+          "$19,200",
+          "$24,000",
+          "$75,000"
+        ]
+      },
+      {
+        "id": "quiz-2-q3",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A consulting firm completes a project on December 20 and sends the invoice on January 4. The client pays on January 20. Under accrual accounting, in which month is the revenue recorded?",
+        "options": [
+          "January, when the invoice is sent",
+          "January, when the cash arrives",
+          "December, when the work was performed",
+          "Split evenly between December and January"
+        ]
+      },
+      {
+        "id": "quiz-2-q4",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A gym collects $1,200 in November for annual memberships that run from December through the following November. How should the $1,200 be recorded in November?",
+        "options": [
+          "As revenue, because the cash is in hand",
+          "As unearned revenue, a liability",
+          "As an expense, because the gym now owes services",
+          "It is not recorded until December"
+        ]
+      },
+      {
+        "id": "quiz-2-q5",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "The balance sheet differs from the income statement because the balance sheet:",
+        "options": [
+          "Covers a full year while the income statement covers one day",
+          "Reports financial position at one point in time, while the income statement reports performance over a period",
+          "Contains only assets, while the income statement contains everything else",
+          "Is prepared only for tax purposes"
+        ]
+      },
+      {
+        "id": "quiz-2-q6",
+        "type": "Data",
+        "video": 5,
+        "prompt": "A company has current assets of $64,000 and current liabilities of $16,000. What is its current ratio?",
+        "options": [
+          "0.25",
+          "4.0",
+          "$48,000",
+          "2.5"
+        ]
+      },
+      {
+        "id": "quiz-2-q7",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A company borrows $50,000 from a bank on a five year note. Immediately after the loan, what has happened to the accounting equation?",
+        "options": [
+          "Assets rise $50,000 and equity rises $50,000",
+          "Assets rise $50,000 and liabilities rise $50,000; equity is unchanged",
+          "Liabilities rise $50,000 and equity falls $50,000",
+          "Only liabilities change; assets are unaffected"
+        ]
+      },
+      {
+        "id": "quiz-2-q8",
+        "type": "Applied Concept",
+        "video": 6,
+        "prompt": "On the statement of cash flows, paying cash to buy a delivery truck is classified as:",
+        "options": [
+          "An operating activity",
+          "A financing activity",
+          "An investing activity",
+          "It does not appear on the statement"
+        ]
+      },
+      {
+        "id": "quiz-2-q9",
+        "type": "Data",
+        "video": 6,
+        "prompt": "Using the indirect method: net income is $50,000, depreciation is $12,000, accounts receivable increased by $8,000, and accounts payable decreased by $3,000. What is cash flow from operations?",
+        "options": [
+          "$67,000",
+          "$51,000",
+          "$57,000",
+          "$45,000"
+        ]
+      },
+      {
+        "id": "quiz-2-q10",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A fast growing company reports record profits, yet its bank balance keeps shrinking. Which explanation fits best with how cash flow works?",
+        "options": [
+          "Profits are fake whenever cash falls",
+          "Customers are paying slowly and inventory is building, so profit is tied up in receivables and stock instead of cash",
+          "Depreciation must have been recorded incorrectly",
+          "The company should switch to the cash basis to fix the problem"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-3",
+    "title": "Quiz 3",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-3-q1",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "In a Form 10-K, the audited financial statements and the notes to the financial statements are found in:",
+        "options": [
+          "Item 1, Business",
+          "Item 7, MD&A",
+          "Item 8, Financial Statements and Supplementary Data",
+          "Item 1A, Risk Factors"
+        ]
+      },
+      {
+        "id": "quiz-3-q2",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "You want to know whether a company counts revenue when it ships products or when customers accept delivery, because it changes how you read its growth. Where do you look first?",
+        "options": [
+          "The risk factors section",
+          "The summary of significant accounting policies in the notes to the financial statements",
+          "The auditor's biography in the proxy statement",
+          "The press release attached to the earnings call"
+        ]
+      },
+      {
+        "id": "quiz-3-q3",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A company's consolidated statements show revenue of $2,000 million in the prior year and $2,300 million in the current year. What is the revenue growth rate?",
+        "options": [
+          "13 percent",
+          "30 percent",
+          "15 percent",
+          "115 percent"
+        ]
+      },
+      {
+        "id": "quiz-3-q4",
+        "type": "Applied Concept",
+        "video": 8,
+        "prompt": "Segregation of duties means that:",
+        "options": [
+          "Every employee has a written job description",
+          "No single person authorizes a transaction, holds the related asset, and records it",
+          "Managers approve their own expense reports to save time",
+          "Two people must sign every check regardless of size"
+        ]
+      },
+      {
+        "id": "quiz-3-q5",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "At a small retailer, one trusted employee opens the mail, records customer payments, prepares the bank deposit, and takes it to the bank. Sales look fine, but cash deposits seem low. What is the core problem?",
+        "options": [
+          "The employee is probably underpaid",
+          "Custody of cash and recording of cash sit with the same person, so theft could be hidden in the records",
+          "The store needs a second bank account",
+          "Nothing is wrong; small businesses cannot afford controls"
+        ]
+      },
+      {
+        "id": "quiz-3-q6",
+        "type": "Data",
+        "video": 8,
+        "prompt": "A bank statement shows a balance of $9,600. There is a deposit in transit of $1,200 and outstanding checks of $2,050. What is the adjusted bank balance?",
+        "options": [
+          "$12,850",
+          "$8,750",
+          "$6,350",
+          "$10,800"
+        ]
+      },
+      {
+        "id": "quiz-3-q7",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "An audit provides:",
+        "options": [
+          "Absolute assurance that no fraud exists",
+          "A guarantee that the company will remain profitable",
+          "Reasonable assurance that the statements are free of material misstatement",
+          "Assurance only about the tax return"
+        ]
+      },
+      {
+        "id": "quiz-3-q8",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A lender asks a small company for financial statements with more credibility than management's own word, but the company cannot justify a full audit. The engagement that provides limited assurance through inquiry and analytical procedures is:",
+        "options": [
+          "A compilation",
+          "A review",
+          "A forensic audit",
+          "A tax audit"
+        ]
+      },
+      {
+        "id": "quiz-3-q9",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "Which business form generally exposes its profit to double taxation at the federal level?",
+        "options": [
+          "Sole proprietorship",
+          "Partnership",
+          "S corporation",
+          "C corporation"
+        ]
+      },
+      {
+        "id": "quiz-3-q10",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "An accounting firm prepares a client's monthly bookkeeping and write up work, then is asked to audit that same client's annual statements. The main concern is:",
+        "options": [
+          "The firm will charge too much",
+          "Independence: the firm would be auditing its own work",
+          "The client is too small for an audit",
+          "Bookkeeping firms are never allowed to grow"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "final",
+    "title": "Final Exam",
+    "minutes": 60,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "final-q1",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Equity is best defined as:",
+        "options": [
+          "The cash in the company's bank accounts",
+          "The owners' residual claim: assets minus liabilities",
+          "The total of all revenue earned since the business began",
+          "Money the business owes its owners as a loan"
+        ]
+      },
+      {
+        "id": "final-q2",
+        "type": "Data",
+        "video": 1,
+        "prompt": "A business reports assets of $240,000 and liabilities of $150,000. What is equity?",
+        "options": [
+          "$390,000",
+          "$150,000",
+          "$90,000",
+          "$240,000"
+        ]
+      },
+      {
+        "id": "final-q3",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "A bakery sells a wedding cake for $600 on credit. Before the customer pays, what has happened to the equation?",
+        "options": [
+          "Assets rise $600 (receivable) and equity rises $600 (revenue earned)",
+          "Nothing happens until the cash arrives",
+          "Liabilities rise $600 because the bakery now owes a cake",
+          "Cash rises $600"
+        ]
+      },
+      {
+        "id": "final-q4",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "Two companies each show $500,000 of assets. Company A has $100,000 of liabilities; Company B has $420,000. Which statement is correct?",
+        "options": [
+          "Company B has more equity because it uses more credit",
+          "Company A has equity of $400,000 and Company B has equity of $80,000",
+          "Both have the same equity because assets are equal",
+          "Equity cannot be computed from these figures"
+        ]
+      },
+      {
+        "id": "final-q5",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "The journal is best described as:",
+        "options": [
+          "The listing of account balances used to prove debits equal credits",
+          "The chronological record where transactions are first recorded",
+          "The collection of all accounts organized by account name",
+          "The report management reads at year end"
+        ]
+      },
+      {
+        "id": "final-q6",
+        "type": "Data",
+        "video": 2,
+        "prompt": "An adjusted trial balance shows total debits of $84,300. Total credits must be:",
+        "options": [
+          "$0, because adjustments zero out the credits",
+          "Half of $84,300",
+          "$84,300",
+          "It cannot be determined"
+        ]
+      },
+      {
+        "id": "final-q7",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A trial balance balances perfectly, yet the bookkeeper later discovers that a $700 utility bill was never recorded at all. How is this possible?",
+        "options": [
+          "It is not possible; a balanced trial balance catches every error",
+          "The trial balance only proves debits equal credits; a completely omitted transaction leaves both sides equally short",
+          "The trial balance was prepared by the bank, not the bookkeeper",
+          "Utility bills are not accounting transactions"
+        ]
+      },
+      {
+        "id": "final-q8",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A payment of $950 to a supplier was posted as a debit to Accounts Payable of $950 and a credit to Cash of $590. What will the trial balance show?",
+        "options": [
+          "It balances, because both sides were touched",
+          "Debits exceed credits by $360, so it will not balance",
+          "Credits exceed debits by $360",
+          "It balances because the error is in the same entry"
+        ]
+      },
+      {
+        "id": "final-q9",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "Which group of accounts all carry debit normal balances?",
+        "options": [
+          "Cash, Accounts Payable, Wages Expense",
+          "Equipment, Prepaid Insurance, Rent Expense",
+          "Service Revenue, Inventory, Supplies",
+          "Notes Payable, Common Stock, Cash"
+        ]
+      },
+      {
+        "id": "final-q10",
+        "type": "Data",
+        "video": 3,
+        "prompt": "A company performs $2,800 of services on account. What is the correct journal entry?",
+        "options": [
+          "Debit Cash $2,800, Credit Service Revenue $2,800",
+          "Debit Service Revenue $2,800, Credit Accounts Receivable $2,800",
+          "Debit Accounts Receivable $2,800, Credit Service Revenue $2,800",
+          "Debit Accounts Payable $2,800, Credit Cash $2,800"
+        ]
+      },
+      {
+        "id": "final-q11",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "Equipment cost $24,000 and is depreciated at $500 per month. After 10 months, what does the balance sheet show for this equipment?",
+        "options": [
+          "Equipment $24,000, Accumulated Depreciation $5,000, net book value $19,000",
+          "Equipment $19,000, with no accumulated depreciation shown",
+          "Equipment $24,000, Accumulated Depreciation $500, net book value $23,500",
+          "Equipment $5,000, representing the used portion"
+        ]
+      },
+      {
+        "id": "final-q12",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A bookkeeper records the purchase of inventory for cash by debiting Inventory and crediting Accounts Payable. What is wrong?",
+        "options": [
+          "Nothing; the entry is correct",
+          "Inventory should never be debited",
+          "The purchase was for cash, so the credit should be to Cash, not Accounts Payable; the books now show a debt that does not exist",
+          "The amount should have been recorded as an expense"
+        ]
+      },
+      {
+        "id": "final-q13",
+        "type": "Applied Concept",
+        "video": 4,
+        "prompt": "Gross profit is calculated as:",
+        "options": [
+          "Revenue minus all expenses",
+          "Revenue minus cost of goods sold",
+          "Operating income plus taxes",
+          "Total assets minus total liabilities"
+        ]
+      },
+      {
+        "id": "final-q14",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A store reports Revenue of $320,000, Cost of Goods Sold of $190,000, and Operating Expenses of $85,000. What is operating income?",
+        "options": [
+          "$45,000",
+          "$130,000",
+          "$235,000",
+          "$320,000"
+        ]
+      },
+      {
+        "id": "final-q15",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A landlord receives $9,000 in December covering rent for December, January, and February. Under accrual accounting, how much is December rent revenue?",
+        "options": [
+          "$9,000",
+          "$0, because rental periods are recorded when they end",
+          "$3,000",
+          "$6,000"
+        ]
+      },
+      {
+        "id": "final-q16",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "Which item appears on the balance sheet?",
+        "options": [
+          "Service Revenue for the year",
+          "Rent Expense for the month",
+          "Retained Earnings at the reporting date",
+          "Cost of Goods Sold for the quarter"
+        ]
+      },
+      {
+        "id": "final-q17",
+        "type": "Data",
+        "video": 5,
+        "prompt": "Current assets are $150,000, total assets are $410,000, current liabilities are $60,000, and total liabilities are $210,000. What is working capital?",
+        "options": [
+          "$200,000",
+          "$90,000",
+          "$350,000",
+          "$60,000"
+        ]
+      },
+      {
+        "id": "final-q18",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A company's land is carried on the balance sheet at its $80,000 purchase price from ten years ago, though similar land now sells for $210,000. This mainly illustrates that:",
+        "options": [
+          "The balance sheet is fraudulent",
+          "Balance sheet amounts are generally based on historical cost, not current market value",
+          "Land must be depreciated each year",
+          "The company should record the $130,000 gain immediately as revenue"
+        ]
+      },
+      {
+        "id": "final-q19",
+        "type": "Applied Concept",
+        "video": 6,
+        "prompt": "Which of the following is a financing activity?",
+        "options": [
+          "Collecting cash from customers",
+          "Buying inventory for resale",
+          "Paying dividends to shareholders",
+          "Selling an old machine"
+        ]
+      },
+      {
+        "id": "final-q20",
+        "type": "Data",
+        "video": 6,
+        "prompt": "Net income is $80,000. Depreciation is $15,000. Inventory increased by $9,000 and wages payable increased by $4,000. What is cash flow from operations under the indirect method?",
+        "options": [
+          "$90,000",
+          "$108,000",
+          "$82,000",
+          "$72,000"
+        ]
+      },
+      {
+        "id": "final-q21",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A company reports net income of $60,000 and operating cash flow of $95,000, largely because it recorded $30,000 of depreciation. An investor asks how profit can be lower than operating cash. The best answer:",
+        "options": [
+          "It cannot; one of the figures must be wrong",
+          "Depreciation reduced net income but used no cash this period, so it is added back when moving from profit to operating cash flow",
+          "Depreciation is a cash expense paid to the government",
+          "Operating cash flow includes loans from the bank"
+        ]
+      },
+      {
+        "id": "final-q22",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "MD&A in a Form 10-K is:",
+        "options": [
+          "The auditor's report on internal control",
+          "Management's own discussion of results, liquidity, and outlook, in Item 7",
+          "A marketing brochure filed with the SEC",
+          "The notes to the financial statements"
+        ]
+      },
+      {
+        "id": "final-q23",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "A company's revenue rose 20 percent, but its operating cash flow fell by half. Using the 10-K, what is the most productive next step?",
+        "options": [
+          "Assume the revenue is fabricated",
+          "Compare receivables and inventory growth in the statements and read the notes and MD&A for the explanation",
+          "Ignore cash flow; revenue is the only number that matters",
+          "Sell the stock immediately"
+        ]
+      },
+      {
+        "id": "final-q24",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "An auditor's report on a 10-K states the financial statements \"present fairly, in all material respects\" the company's financial position and results. This is:",
+        "options": [
+          "A qualified opinion, signaling serious problems",
+          "An unqualified (clean) opinion, the normal good outcome",
+          "A disclaimer of opinion",
+          "A guarantee of future performance"
+        ]
+      },
+      {
+        "id": "final-q25",
+        "type": "Applied Concept",
+        "video": 8,
+        "prompt": "Which of these is an internal control?",
+        "options": [
+          "A company picnic policy",
+          "Requiring a manager's approval for purchases above a set amount",
+          "Choosing a logo for the new office",
+          "Setting next year's sales targets"
+        ]
+      },
+      {
+        "id": "final-q26",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A payroll clerk who also reconciles the bank account creates a fake employee and pays \"wages\" into an account they control. Which missing control most directly enabled this?",
+        "options": [
+          "The company lacked a mission statement",
+          "Segregation of duties: the same person could add payees and perform the reconciliation meant to catch it",
+          "The company did not use direct deposit",
+          "Payroll should be monthly instead of weekly"
+        ]
+      },
+      {
+        "id": "final-q27",
+        "type": "Data",
+        "video": 8,
+        "prompt": "In a bank reconciliation, the book balance is $15,200. The bank charged a $75 service fee and collected a $600 note receivable on the company's behalf, neither yet recorded by the company. What is the adjusted book balance?",
+        "options": [
+          "$15,725",
+          "$15,125",
+          "$14,525",
+          "$15,200"
+        ]
+      },
+      {
+        "id": "final-q28",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "The main difference between a review and an audit is that a review:",
+        "options": [
+          "Is performed only by the IRS",
+          "Provides limited assurance, based mainly on inquiry and analytical procedures, rather than the reasonable assurance of an audit",
+          "Examines more evidence than an audit",
+          "Results in an opinion on the statements"
+        ]
+      },
+      {
+        "id": "final-q29",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "An LLC earns $90,000 of profit but distributes only $20,000 of cash to its two owners during the year. Assuming it is taxed as a partnership, what are the owners taxed on?",
+        "options": [
+          "Only the $20,000 distributed",
+          "Nothing, because LLCs never pay tax",
+          "Their shares of the full $90,000 of profit, even though most of the cash stayed in the business",
+          "The $90,000 plus the $20,000"
+        ]
+      },
+      {
+        "id": "final-q30",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A growing company finds its taxable income is much lower than its book income this year, mainly because tax rules allow faster depreciation than the method it uses in its financial statements. This difference is:",
+        "options": [
+          "Proof of tax fraud",
+          "Normal: book income and taxable income follow different rule sets, especially on timing",
+          "An error the auditor must eliminate",
+          "Only possible for C corporations"
+        ]
+      }
+    ]
+  }
+];
