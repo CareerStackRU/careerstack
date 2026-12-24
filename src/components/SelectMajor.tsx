@@ -7,6 +7,8 @@ import {
   CalculatorIcon,
   ChartIcon,
   ChevronRightIcon,
+  MegaphoneIcon,
+  PeopleIcon,
   TruckIcon,
 } from "./icons";
 
@@ -48,6 +50,26 @@ const majors = [
     tagline: "Audit, tax, and financial reporting",
     bullets: [
       "Projects and certifications for accounting students are in the works.",
+    ],
+  },
+  {
+    name: "Marketing",
+    icon: <MegaphoneIcon className="h-8 w-8" />,
+    live: false,
+    href: null as string | null,
+    tagline: "Brands, campaigns, and customer insight",
+    bullets: [
+      "Projects and certifications for marketing students are in the works.",
+    ],
+  },
+  {
+    name: "Management",
+    icon: <PeopleIcon className="h-8 w-8" />,
+    live: false,
+    href: null as string | null,
+    tagline: "Leadership, teams, and operations",
+    bullets: [
+      "Projects and certifications for management students are in the works.",
     ],
   },
 ];

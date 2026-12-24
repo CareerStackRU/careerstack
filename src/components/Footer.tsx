@@ -4,6 +4,8 @@ import Logo from "./Logo";
 const quickLinks = [
   { label: "Home", href: "/" },
   { label: "Supply Chain", href: "/supply-chain" },
+  { label: "Marketing", href: "/marketing" },
+  { label: "Management", href: "/management" },
   { label: "Pricing", href: "/pricing" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },

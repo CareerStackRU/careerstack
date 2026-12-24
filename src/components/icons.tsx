@@ -193,6 +193,26 @@ export function GearIcon(props: IconProps) {
   );
 }
 
+export function MegaphoneIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="m3 11 18-5v12L3 14v-3Z" />
+      <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
+    </svg>
+  );
+}
+
+export function PeopleIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <circle cx="9" cy="8" r="3.2" />
+      <path d="M3.5 19.5c.8-3 2.8-4.5 5.5-4.5s4.7 1.5 5.5 4.5" />
+      <path d="M15.5 5.4a3.2 3.2 0 0 1 0 5.9" />
+      <path d="M17.8 15.3c1.4.7 2.3 2 2.7 4.2" />
+    </svg>
+  );
+}
+
 export function RobotIcon(props: IconProps) {
   return (
     <svg {...base(props)}>

@@ -14,7 +14,9 @@ import {
   ChevronRightIcon,
   CloseIcon,
   GearIcon,
+  MegaphoneIcon,
   MenuIcon,
+  PeopleIcon,
   TruckIcon,
   UserIcon,
 } from "./icons";
@@ -57,6 +59,24 @@ const majorItems = [
     live: false,
     href: null as string | null,
   },
+  {
+    // Marketing and Management have in-development pages, so they link
+    // like Supply Chain does; the chip still says "Coming soon" because
+    // neither track has projects or certifications yet. Finance and
+    // Accounting have no pages yet, so they stay unlinked rows.
+    name: "Marketing",
+    line: "Projects & certifications",
+    icon: <MegaphoneIcon className="h-6 w-6" />,
+    live: false,
+    href: "/marketing" as string | null,
+  },
+  {
+    name: "Management",
+    line: "Projects & certifications",
+    icon: <PeopleIcon className="h-6 w-6" />,
+    live: false,
+    href: "/management" as string | null,
+  },
 ];
 
 function MajorRow({
@@ -90,7 +110,7 @@ function MajorRow({
   );
   const classes =
     "flex items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors";
-  return item.live && item.href ? (
+  return item.href ? (
     <Link
       href={item.href}
       onClick={onNavigate}

@@ -1,0 +1,56 @@
+import type { Metadata } from "next";
+import Button from "@/components/Button";
+import MajorComingSoon from "@/components/MajorComingSoon";
+
+export const metadata: Metadata = {
+  title: "Management Hub",
+  description:
+    "The CareerStack Management track is in development: projects built on real company data and certifications for management students, following the same format as the live Supply Chain track.",
+};
+
+export default function ManagementPage() {
+  return (
+    <>
+      {/* Intro */}
+      <section className="bg-gradient-to-b from-cs-light to-white">
+        <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-16 text-center sm:px-6">
+          <p className="text-sm font-bold tracking-[0.18em] text-cs-blue uppercase">
+            In development
+          </p>
+          <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-cs-navy sm:text-5xl">
+            Management, learned by doing.
+          </h1>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
+            The Management track is being built. It will work the way
+            Supply Chain does today: projects come first, hands-on work
+            built on real company data drawn from public filings and
+            published reports, with certifications that support them.
+            Nothing in this track is available yet.
+          </p>
+        </div>
+      </section>
+
+      {/* Toggle + in-development catalog */}
+      <MajorComingSoon major="Management" />
+
+      {/* Founding Access CTA */}
+      <section className="bg-cs-navy">
+        <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-16 text-center sm:px-6">
+          <h2 className="text-3xl font-extrabold tracking-tight text-white">
+            Free until public launch.
+          </h2>
+          <p className="mt-3 max-w-xl text-base leading-relaxed text-white/75">
+            Accounts open at launch. Join during Founding Access and your
+            access is free for good, projects, certifications, and
+            portfolio included.
+          </p>
+          <div className="mt-7">
+            <Button href="/pricing#founding-access" size="lg">
+              Claim Founding Access
+            </Button>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
