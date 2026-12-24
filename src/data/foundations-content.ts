@@ -294,44 +294,53 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Warehousing and Distribution",
     "youtubeId": null,
     "coreConcepts": [
-      "A warehouse does four jobs: receive and inspect, store, pick and pack, and ship. Facilities lean toward different jobs: a distribution center emphasizes flow and fast picking, a fulfillment center picks individual customer orders, a storage warehouse holds slow stock cheaply.",
-      "Storage is not the point; throughput and accuracy are. Goods that sit still are cost, so warehouse design is judged on how fast and accurately product moves through, not how much fits.",
-      "Cross-docking skips storage: inbound goods are sorted and loaded onto outbound trucks the same day. It fits fast moving, predictable product and removes putaway, storage, and picking touches. It fails when inbound timing is unreliable, because there is no buffer.",
-      "Location and network decisions trade transport cost against inventory and service: more locations put stock closer to customers (faster delivery, lower outbound transport) but split inventory across sites, raising total safety stock, and each site adds fixed cost.",
-      "The square root law: splitting the same demand across more stocking locations raises total safety stock roughly with the square root of the location count, all else equal.",
-      "Slotting and layout basics: fast movers near the dock and at easy reach heights, heavy items low, pick paths short. Most warehouse labor is walking; layout is a labor decision."
+      "A warehouse does seven jobs, in order: receive, inspect, put away, store, pick, pack, and ship, and storage is only one of them. Receiving takes goods off the truck and counts them, because every error accepted there poisons everything downstream. Inspection checks quality and condition before the goods join the stock. Put away moves each item to a chosen location. Picking pulls items for an order. Packing protects the order and gets the label right. Shipping loads the right truck at the right time. One more flow runs the other way: returns, which arrive messy, need inspection, and must get back to stock, to repair, or to disposal fast, because a returned item sitting in a corner is value leaking away.",
+      "Put away is a chosen location, not a shelf that happens to be free: fast moving items go near the shipping end, in the golden zone between knee and shoulder height, so pickers move fast and get hurt less. Picking is usually the most labor heavy step in the building, which is why layout and location choices matter so much.",
+      "Storage versus flow is the big fork in warehouse design. A warehouse is not a storage closet with a forklift; it is the machine that turns a factory's big, early, far away output into the small, on time delivery a customer actually wants. Traditional storage holds inventory until orders call for it, which suits steady, unpredictable demand, because the stock is there when the order lands. Cross docking is the opposite instinct: goods arrive on one truck, get sorted on the dock, and leave on another truck the same day, sometimes within hours, never entering the racks at all. Cross docking fits when demand is predictable and the outbound orders are known in advance, like groceries flowing to stores that have already been promised specific quantities. If demand is a surprise, stock has to sit ready, and storage earns its rent.",
+      "Location and network decisions trade transport cost against inventory and service. One central warehouse means one set of facility costs and one pool of inventory, which is efficient, but customers far away wait days and every delivery is a long, expensive drive. More locations put stock closer to customers (faster delivery, cheaper trips), but each site adds facility and staffing cost and must hold its own stock and its own safety buffer, so splitting one pool of stock across more sites raises total safety stock, because each site must protect itself against its own bad week. The design question is never what is cheapest; it is what the customer values enough to pay for, the lowest cost or the fastest promise.",
+      "Facilities lean toward different jobs: a distribution center emphasizes flow and fast picking, a fulfillment center picks individual customer orders, a storage warehouse holds slow stock cheaply. (Extra reading beyond the video: the video uses warehouse throughout and makes none of these distinctions.)",
+      "The square root law puts a formula on the split inventory effect: splitting the same demand across more stocking locations raises total safety stock roughly with the square root of the location count, all else equal. (Extra reading beyond the video: the video teaches the effect in plain words and never names or formulas it.)"
     ],
     "keyTerms": [
       {
-        "term": "Distribution center",
-        "definition": "a facility built for fast flow of goods to stores or customers."
+        "term": "Put away",
+        "definition": "moving received goods into their chosen storage location."
+      },
+      {
+        "term": "Golden zone",
+        "definition": "the shelf band between knee and shoulder height, where fast moving items belong so pickers move fast and get hurt less."
       },
       {
         "term": "Cross-docking",
-        "definition": "moving goods from inbound to outbound transport without storage."
+        "definition": "moving goods from inbound to outbound transport the same day, without entering storage."
       },
       {
-        "term": "Putaway",
-        "definition": "moving received goods into their storage location."
+        "term": "Returns",
+        "definition": "goods coming back from customers, which need inspection and a fast route back to stock, to repair, or to disposal."
       },
       {
         "term": "Picking",
-        "definition": "retrieving items from storage to fill an order."
+        "definition": "retrieving items from storage to fill an order, usually the most labor heavy step in the building."
       },
       {
         "term": "Network design",
         "definition": "deciding how many facilities to run and where to put them."
       },
       {
+        "term": "Distribution center",
+        "definition": "a facility built for fast flow of goods to stores or customers. (Extra reading beyond the video.)"
+      },
+      {
         "term": "Square root law",
-        "definition": "total safety stock grows with the square root of the number of stocking locations."
+        "definition": "total safety stock grows with the square root of the number of stocking locations. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "One distribution center holds 1,000 units of safety stock for a product. Split the same total demand across four centers and total safety stock rises to about 1,000 x the square root of 4, roughly 2,000 units, because each site must protect itself against its own demand swings. The four site network may still win on delivery speed; the point is that the extra 1,000 units are part of its true price.",
+    "anchorExample": "One warehouse versus two, one year of invented costs. Option one, a single central warehouse: facility and staffing cost 80,000 dollars a year, inventory holding cost is 100,000 dollars because all the stock and safety stock sit in one pool, and delivery transport costs 180,000 dollars because the average trip is long. Total: 80,000 plus 100,000 plus 180,000 equals 360,000 dollars a year, and the average customer waits 3 days. Option two, two warehouses near the two biggest customer clusters: facility and staffing rise to 130,000 dollars, inventory holding rises to 140,000 dollars because the split pools each carry their own safety buffer, and delivery transport falls to 110,000 dollars because the average trip is now short. Total: 130,000 plus 140,000 plus 110,000 equals 380,000 dollars a year, and the average customer waits about a day and a half. The honest conclusion is not that two warehouses are better; it is that two warehouses cost 20,000 dollars more per year and buy delivery that is twice as fast. If customers will switch suppliers over that wait, the 20,000 is cheap; if they will not, it is waste with a nice map. Extra reading (beyond the video): the square root law, worked. One distribution center holds 1,000 units of safety stock for a product. Split the same total demand across four centers and total safety stock rises to about 1,000 x the square root of 4, roughly 2,000 units, because each site must protect itself against its own demand swings. The four site network may still win on delivery speed; the point is that the extra 1,000 units are part of its true price.",
     "walkAway": [
       "Warehouses are flow machines; judge them on speed and accuracy, not fullness.",
-      "Cross-docking trades storage cost for timing discipline, and only works with reliable inbound flow.",
-      "Every added location buys service with inventory and fixed cost. Name both sides of the trade."
+      "Cross docking flows predictable goods straight through in hours, while storage holds stock for demand you cannot predict.",
+      "Every added location buys service with inventory and fixed cost. Name both sides of the trade.",
+      "Measure the network the way the customer feels it: delivery time and reliability, not just cost per box, because the cheapest network that customers leave is the most expensive one of all."
     ]
   },
   {
