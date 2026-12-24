@@ -438,11 +438,17 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "An audit is an independent examination that ends in an opinion on whether the statements are fairly presented in all material respects.",
-      "Audits provide reasonable assurance, not absolute assurance. Auditors test samples, rely on evidence, and can be deceived by determined, colluding fraud.",
+      "Material is the threshold the whole audit runs on: an error matters if it is big enough to change a reader's decision. A misstatement of $200 in a billion dollar company is immaterial. The same $200 in a corner store's books could be the whole story. Audits are built on sampling, testing, and evidence, not on checking every transaction.",
+      "The opinion comes in four grades. An unqualified opinion, often called a clean opinion, means the statements passed. A qualified opinion means they mostly passed with a specific, named exception. An adverse opinion means the auditor believes the statements are misleading as a whole. A disclaimer means the auditor could not gather enough evidence to judge at all. One more line matters: a going concern warning, where the auditor doubts the company can survive the next year. When that line appears, it is the headline.",
+      "Audits provide reasonable assurance, not absolute assurance. Auditors test samples and rely on evidence.",
       "Three assurance levels: an audit gives the highest (reasonable assurance, an opinion). A review gives limited assurance, mostly from inquiry and analysis, and states that the accountant is not aware of material problems. A compilation gives no assurance: the accountant assembles statements from management's numbers without verifying them.",
-      "Independence is the foundation: an auditor cannot audit work they did themselves or hold a financial stake in the client.",
-      "Business tax shape depends on legal form. A C corporation pays tax on its profit, and shareholders pay tax again on dividends: the double taxation issue. Sole proprietorships, partnerships, LLCs, and S corporations are generally pass through: profit flows to the owners' personal returns and is taxed once, whether or not cash was distributed.",
-      "Book income and taxable income are different numbers. Tax law has its own rules for timing and deductions, so the tax return never simply copies the income statement."
+      "Internal auditors and external auditors are different jobs. Internal auditors are employees who test the company's own controls all year, from the inside, and report to its board. External auditors are the independent outsiders who sign the opinion. The externals often read the internal team's work, but the opinion, and the legal responsibility for it, is theirs alone. When a statement says audited, it means the external kind.",
+      "Extra reading (not covered in this video): independence stated as rules. An auditor cannot audit work they did themselves, and cannot hold a financial stake in the client. The video calls its auditors independent throughout but never states either prohibition. Quiz 3 Q10 tests this rule in its self review form, so it stays findable here.",
+      "Extra reading (not covered in this video): the limit behind reasonable assurance. Auditors can be deceived by determined, colluding fraud; sampling and evidence cannot guarantee catching a coordinated deception. The video makes the sampling point without naming this limit.",
+      "Business tax shape depends on legal form. A sole proprietor or a typical partnership passes income straight through to the owners' personal returns; the business itself pays no income tax. A corporation pays its own tax on its profit, and then shareholders can be taxed again when that profit reaches them as dividends: the double taxation issue.",
+      "Extra reading (not covered in this video): two more pass through forms and the distribution rule. LLCs and S corporations are also generally pass through: profit flows to the owners' personal returns and is taxed once, whether or not the cash was distributed. The video names only sole proprietors and partnerships and never states the taxed whether distributed point. Final F29 tests both specifics, so they stay findable here.",
+      "Book income and taxable income are different numbers. Tax law has its own rules for timing and deductions, so the tax return never simply copies the income statement.",
+      "Beyond income tax, businesses also handle sales tax, which they collect from customers as an agent of the state, and payroll taxes on wages, where the employer both contributes and withholds."
     ],
     "keyTerms": [
       {
@@ -466,18 +472,51 @@ export const LESSONS: Lesson[] = [
         "definition": "large enough that an error could change a reader's decision."
       },
       {
+        "term": "Unqualified opinion",
+        "definition": "the clean opinion: the statements passed."
+      },
+      {
+        "term": "Qualified opinion",
+        "definition": "the statements mostly passed, with a specific, named exception."
+      },
+      {
+        "term": "Adverse opinion",
+        "definition": "the auditor believes the statements are misleading as a whole."
+      },
+      {
+        "term": "Disclaimer of opinion",
+        "definition": "the auditor could not gather enough evidence to judge at all."
+      },
+      {
+        "term": "Going concern warning",
+        "definition": "an auditor's stated doubt that the company can survive the next year. When it appears, it is the headline."
+      },
+      {
+        "term": "Internal auditor",
+        "definition": "an employee who tests the company's own controls all year and reports to its board."
+      },
+      {
+        "term": "External auditor",
+        "definition": "the independent outside firm that examines the statements and signs the opinion."
+      },
+      {
         "term": "Pass through entity",
         "definition": "a business whose profit is taxed on the owners' personal returns instead of at the business level."
       },
       {
         "term": "Double taxation",
         "definition": "corporate profit taxed at the company level and again when paid to shareholders as dividends."
+      },
+      {
+        "term": "LLC and S corporation (extra reading, not covered in this video)",
+        "definition": "two more pass through forms, alongside the sole proprietorships and partnerships the video names."
       }
     ],
-    "anchorExample": "Two businesses each earn $100,000 of profit before any owner level tax. C corporation: at a flat 21 percent federal corporate rate, the company pays $21,000, leaving $79,000. If all of it is paid out as qualified dividends taxed at 15 percent, shareholders pay 15 percent of $79,000 = $11,850. Total tax = $21,000 + $11,850 = $32,850, and the owners keep $67,150. Pass through (for example an S corporation or LLC taxed as a partnership): no business level federal income tax. The $100,000 lands on the owners' returns. At an assumed personal rate of 24 percent, tax = $24,000, once. The rates here are simplified teaching numbers, and real outcomes depend on the owners' full tax picture, state taxes, and payroll rules. The structural point survives every version: C corporation profit can be taxed twice, pass through profit is taxed once.",
+    "anchorExample": "Teaching example, made-up numbers and an invented rate, matching the video. A small company has $500,000 of revenue and $420,000 of deductible expenses. Taxable income: $500,000 − $420,000 = $80,000. Tax at the invented flat rate of 20 percent: $80,000 x 20 percent = $16,000. Left after tax: $80,000 − $16,000 = $64,000. Notice what the tax was charged on: not the $500,000 that came in the door, only the $80,000 that remained. Real systems use brackets, credits, and state rules on top, but every real calculation is this skeleton with more clothing: find the taxable base, apply the rules, get the liability. Second practice example (separate from the tax skeleton used in the video; it runs the same $100,000 of profit through two business structures and compares the totals): Two businesses each earn $100,000 of profit before any owner level tax. C corporation: at a flat 21 percent federal corporate rate, the company pays $21,000, leaving $79,000. If all of it is paid out as qualified dividends taxed at 15 percent, shareholders pay 15 percent of $79,000 = $11,850. Total tax = $21,000 + $11,850 = $32,850, and the owners keep $67,150. Pass through (for example an S corporation or LLC taxed as a partnership): no business level federal income tax. The $100,000 lands on the owners' returns. At an assumed personal rate of 24 percent, tax = $24,000, once. Caveat on the rates: the 21 percent corporate rate and the 15 percent qualified dividend rate in this example are the current United States federal rates as of 2026. They are real figures, not invented ones, and they will age if the law changes, so check them before relying on them. The video's 20 percent rate is invented on purpose, so it cannot age. Real outcomes also depend on the owners' full tax picture, state taxes, and payroll rules. The structural point survives every version: C corporation profit can be taxed twice, pass through profit is taxed once.",
     "walkAway": [
       "Audit, review, compilation: reasonable assurance, limited assurance, no assurance. Know which one you are holding.",
       "An audit opinion is not a guarantee and not a fraud verdict. It is a professional conclusion from tested evidence.",
+      "The opinion comes in four grades: unqualified, qualified, adverse, disclaimer. A going concern warning is the headline when it appears.",
       "Legal form drives tax shape: C corporations risk double taxation; pass through profit is taxed once, to the owners, even if the cash stayed in the business."
     ]
   }
