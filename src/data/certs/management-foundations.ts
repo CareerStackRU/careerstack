@@ -53,7 +53,7 @@ export const LESSONS: Lesson[] = [
       "Span of control: how many direct reports one manager has. Wide spans mean fewer layers, lower cost, faster communication up and down, and less coaching per person. Narrow spans mean closer supervision and more layers, which slows decisions and distorts messages.",
       "Layers and communication channels both grow fast. Every added layer is another place a message can be delayed or edited.",
       "Centralization: decisions made at the top. Buys consistency and risk control, costs local speed and local knowledge. Decentralization is the reverse trade. Mature companies centralize the few decisions where consistency matters most (safety, brand, pricing floors) and push the rest down.",
-      "Common forms: functional (grouped by specialty), divisional (grouped by product, region, or customer), and matrix (dual reporting to a functional and a product boss). Matrix buys shared expertise and product focus at the price of conflicting priorities unless decision rights are explicit."
+      "Common forms: functional (grouped by specialty), divisional (grouped by product, region, or customer), and matrix (dual reporting to a functional and a product boss). Matrix buys shared expertise and product focus at the price of conflicting priorities unless decision rights are explicit. The video works through the functional and divisional forms; the matrix form is extra reading beyond the video."
     ],
     "keyTerms": [
       {
@@ -73,7 +73,7 @@ export const LESSONS: Lesson[] = [
         "definition": "a design where employees report to two managers, usually one functional and one product or regional."
       }
     ],
-    "anchorExample": "A warehouse operation has 96 frontline workers. At a span of 6, it needs 96 / 6 = 16 supervisors. Widen the span to 8 and it needs 96 / 8 = 12 supervisors, four fewer salaries and one less communication layer in practice. The cost: each supervisor now splits attention across 8 people instead of 6, so coaching, safety checks, and schedule fixes get thinner. Span is a trade, not a free saving.",
+    "anchorExample": "A company has 1,000 frontline employees and no managers yet. At a span of 5, it needs 1,000 / 5 = 200 supervisors; those need 200 / 5 = 40 managers; those need 40 / 5 = 8 directors; and the 8 need about 2 executives. Total: 200 + 40 + 8 + 2 = 250 managers in four layers, which is one in five of the company's 1,250 people managing somebody. Run the same company at a span of 10: 100 supervisors, 10 managers, 1 executive, 111 managers in three layers, 139 fewer managers and one less layer for every message to cross. The cost: each supervisor now splits attention across 10 people instead of 5, so coaching, safety checks, and schedule fixes get thinner. Span is a trade, not a free saving.",
     "walkAway": [
       "Every structure is a trade. There is no design that is fast, cheap, controlled, and expert all at once.",
       "Widening spans cuts cost and layers but dilutes supervision. Narrowing spans does the opposite.",
