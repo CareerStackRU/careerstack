@@ -173,17 +173,19 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Production and Operations",
     "youtubeId": null,
     "coreConcepts": [
-      "Capacity is the maximum output a process can sustain in a period, set by its slowest step. Producing to demand above capacity creates backlog, not output.",
+      "Capacity is a rate: the maximum number of good units a process can produce in a given time, set by its slowest step. A machine that makes 100 units an hour and scraps 20 of them has a capacity of 80, not 100; the scrapped units are waste, not output. Producing to demand above capacity creates backlog, not output.",
       "The bottleneck is the step with the lowest capacity. Only improving the bottleneck raises the line's output; improving any other step adds cost and inventory, not throughput.",
-      "Make to stock builds to forecast and ships from inventory: fast delivery, stock risk. Make to order builds after the order arrives: no finished stock, long customer wait. Most real operations mix the two somewhere in the middle.",
-      "Lean basics: value is what the customer pays for; everything else is waste. The classic wastes are overproduction, waiting, excess transport, overprocessing, excess inventory, unnecessary motion, and defects.",
-      "Quality at the source means catching and fixing a defect at the step that made it, not at final inspection. A defect caught late has already consumed capacity, materials, and transport, and may already have shipped.",
-      "Small batches and short changeovers are what make lean possible: they cut the cost of switching products, which cuts the pressure to run large batches, which cuts inventory."
+      "Utilization is the share of each station's capacity the line actually uses. The bottleneck runs at 100 percent while every other station waits part of the time, which is how utilization proves where the constraint sits.",
+      "Lean basics: value is what the customer pays for; everything else is waste. There are eight classic wastes: overproduction, waiting, transport, overprocessing, inventory, motion, defects, and unused talent. Overproduction tops the list because it creates most of the others: it needs transport, it becomes inventory, and it hides defects until they are expensive.",
+      "Pull versus push: a push system produces from a forecast, so each station makes its batch and pushes it forward whether the next step is ready or not. A pull system works the other way: nothing is made until the next step signals it needs it, often with a simple card called a kanban. Pull exposes problems instead of burying them under inventory.",
+      "Quality at the source means catching and fixing a defect at the step that made it, not at final inspection. A defect caught where it is made might cost 1 dollar to fix, about 10 at final inspection, and 100 or more once the customer catches it. Error proofing, called poka yoke, builds the process so the defect cannot happen, and jidoka gives the operator the authority to stop the line when a defect does appear.",
+      "Make to stock builds to forecast and ships from inventory: fast delivery, stock risk. Make to order builds after the order arrives: no finished stock, long customer wait. Most real operations mix the two somewhere in the middle. (Extra reading beyond the video.)",
+      "Small batches and short changeovers are what make lean possible: they cut the cost of switching products, which cuts the pressure to run large batches, which cuts inventory. (Extra reading beyond the video.)"
     ],
     "keyTerms": [
       {
         "term": "Capacity",
-        "definition": "the maximum sustainable output of a process per period."
+        "definition": "the maximum number of good units a process can produce in a given time."
       },
       {
         "term": "Bottleneck",
@@ -191,26 +193,46 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       },
       {
         "term": "Throughput",
-        "definition": "the actual rate at which a process completes sellable units."
+        "definition": "the rate at which finished, good units actually come out the end of a process."
       },
       {
-        "term": "Make to stock / make to order",
-        "definition": "building to forecast / building only after an order."
+        "term": "Utilization",
+        "definition": "the share of a station's capacity the line actually uses."
       },
       {
         "term": "Lean",
         "definition": "a method focused on removing activity the customer does not value."
       },
       {
+        "term": "Pull",
+        "definition": "producing only when the next step signals it needs work; the opposite of push, which produces from a forecast."
+      },
+      {
+        "term": "Kanban",
+        "definition": "a simple card used as the signal in a pull system that the next step needs work."
+      },
+      {
         "term": "Quality at the source",
         "definition": "detecting and correcting defects where they occur."
+      },
+      {
+        "term": "Poka yoke",
+        "definition": "error proofing; building the process so a defect cannot happen, like a fixture that only accepts a part the right way round."
+      },
+      {
+        "term": "Jidoka",
+        "definition": "the principle that an operator has the authority to stop the line when a defect appears."
+      },
+      {
+        "term": "Make to stock / make to order",
+        "definition": "building to forecast / building only after an order. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "A line has three stations with capacities of 12, 7, and 10 units per hour. Line capacity is 7 units per hour, the bottleneck's rate, so an 8 hour shift tops out at 56 units no matter how fast stations one and three run. Speeding station one to 15 per hour changes output by zero units and only piles up work in front of station two.",
+    "anchorExample": "Three stations run at 120, 80, and 100 units per hour. Throughput is 80 units per hour, set by Station B, the bottleneck, so one 8 hour shift turns out 80 times 8, which is 640 good units. Now utilization, the share of each station's capacity the line actually uses. Station A runs at 80 divided by 120, which is 67 percent. Station C runs at 80 divided by 100, which is 80 percent. Station B runs at 80 divided by 80, which is 100 percent; it never rests, which is exactly why it is the constraint. Demand is 700 units per shift. Overtime at Station A cannot fix the shortfall, because A is not the problem. One extra hour at Station B adds 80 units and takes the shift to 720, and that is the only hour that helps. Practice example (separate from the video): a line has three stations with capacities of 12, 7, and 10 units per hour. Line capacity is 7 units per hour, the bottleneck's rate, so an 8 hour shift tops out at 56 units no matter how fast stations one and three run. Speeding station one to 15 per hour changes output by zero units and only piles up work in front of station two.",
     "walkAway": [
       "Find the bottleneck first; it is the only improvement that raises output.",
-      "Make to stock and make to order are a tradeoff between delivery speed and inventory risk.",
-      "A defect is cheapest at the step that made it and more expensive at every step after."
+      "Pull produces only what the next step signals for; push buries problems under inventory.",
+      "A defect costs about 1 dollar at the step that made it, about 10 at final inspection, and 100 or more at the customer."
     ]
   },
   {
