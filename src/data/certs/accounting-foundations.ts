@@ -164,9 +164,11 @@ export const LESSONS: Lesson[] = [
       "The income statement reports performance over a period: revenue minus expenses equals net income.",
       "Structure: Revenue − Cost of Goods Sold = Gross Profit; Gross Profit − Operating Expenses = Operating Income; then interest and taxes lead to Net Income.",
       "Accrual basis: revenue is recorded when earned and expenses when incurred, regardless of when cash moves. This is the required basis for public company reporting.",
-      "Cash basis: revenue and expenses are recorded only when cash moves. Simpler, but it can badly misstate a period.",
+      "Matching: expenses are recorded in the same period as the revenue they helped produce, so each period's earnings are measured against that period's true costs.",
       "Revenue earned but not yet billed is still revenue, with an accounts receivable asset.",
-      "Cash collected before the work is done is not revenue. It is unearned revenue, a liability, until the work happens."
+      "Net profit margin: net income divided by revenue. It shows how many cents of each sales dollar survive to the bottom line, and it is the tool for comparing statements across periods.",
+      "Extra reading (not covered in this video): cash basis accounting records revenue and expenses only when cash moves. Simpler, but it can badly misstate a period.",
+      "Extra reading (not covered in this video): cash collected before the work is done is not revenue. It is unearned revenue, a liability, until the work happens."
     ],
     "keyTerms": [
       {
@@ -182,23 +184,31 @@ export const LESSONS: Lesson[] = [
         "definition": "recording revenue when earned and expenses when incurred."
       },
       {
-        "term": "Cash basis",
-        "definition": "recording revenue and expenses only when cash changes hands."
+        "term": "Matching",
+        "definition": "recording expenses in the same period as the revenue they helped produce."
       },
       {
-        "term": "Unearned revenue",
-        "definition": "cash received for work not yet performed; a liability."
+        "term": "Net profit margin",
+        "definition": "net income divided by revenue, expressed as a percentage."
       },
       {
         "term": "Net income",
         "definition": "the final profit figure after all expenses, interest, and taxes."
+      },
+      {
+        "term": "Cash basis (extra reading, not covered in this video)",
+        "definition": "recording revenue and expenses only when cash changes hands."
+      },
+      {
+        "term": "Unearned revenue (extra reading, not covered in this video)",
+        "definition": "cash received for work not yet performed; a liability."
       }
     ],
-    "anchorExample": "A design firm reports for the year: Revenue $180,000; Cost of Goods Sold $105,000; Operating Expenses $48,000; Interest Expense $3,000; tax rate 20 percent. Gross Profit = $180,000 − $105,000 = $75,000. Operating Income = $75,000 − $48,000 = $27,000. Income before tax = $27,000 − $3,000 = $24,000. Tax = 20 percent of $24,000 = $4,800. Net Income = $24,000 − $4,800 = $19,200. Accrual check: the firm finished a $6,000 project on December 28 and billed the client on January 5. Under accrual accounting the $6,000 is December revenue with a $6,000 receivable. Under cash basis it would vanish from December entirely, which is why accrual is the standard.",
+    "anchorExample": "A small studio has a busy December. It completes $12,000 of client work. Clients pay $7,000 in December and owe the remaining $5,000, due in January. December revenue under accrual = $12,000, because the work was delivered in December. The $5,000 owed sits on the balance sheet as accounts receivable. December expenses: rent $2,000, wages $5,000, software $1,000, totaling $8,000 of resources consumed. The studio paid out $6,500 in cash and still owes $1,500 of the wages, and $6,500 + $1,500 = $8,000, so the cash view and the accrual view describe the same consumption. Net Income = $12,000 − $8,000 = $4,000. Cash view of the same month: $7,000 came in and $6,500 went out, a cash gain of $500. The bridge between the two results: accounts receivable $5,000 minus wages still owed $1,500 = $3,500, and $500 + $3,500 = $4,000. The whole gap between the two honest numbers is the two timing items. Net profit margin for December (the notes' own computation from the example above): $4,000 ÷ $12,000 = 33.3 percent. Second practice example (separate from the studio example used in the video; it works the full staircase, including the cost of goods sold, interest, and tax lines the video's month does not have): A design firm reports for the year: Revenue $180,000; Cost of Goods Sold $105,000; Operating Expenses $48,000; Interest Expense $3,000; tax rate 20 percent. Gross Profit = $180,000 − $105,000 = $75,000. Operating Income = $75,000 − $48,000 = $27,000. Income before tax = $27,000 − $3,000 = $24,000. Tax = 20 percent of $24,000 = $4,800. Net Income = $24,000 − $4,800 = $19,200. Accrual check: the firm finished a $6,000 project on December 28 and billed the client on January 5. Under accrual accounting the $6,000 is December revenue with a $6,000 receivable. Under cash basis it would vanish from December entirely, which is why accrual is the standard.",
     "walkAway": [
       "Read the income statement in layers: gross profit, operating income, then net income.",
       "Accrual accounting matches revenue and expenses to the period they belong to, not to the cash.",
-      "Cash received early is a liability, and work done but unbilled is still revenue."
+      "Work done but unbilled is still revenue; the receivable is where the earned but unpaid part lives."
     ]
   },
   {
