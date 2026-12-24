@@ -118,6 +118,17 @@ export default function LessonView({
             <li key={w}>{w}</li>
           ))}
         </ol>
+
+        {lesson.closing && (
+          <>
+            <h3 className="mt-8 text-lg font-bold text-cs-navy">
+              {lesson.closing.heading}
+            </h3>
+            <p className="mt-3 text-[15px] leading-relaxed text-cs-gray-dark/85">
+              {lesson.closing.body}
+            </p>
+          </>
+        )}
       </section>
 
       <nav

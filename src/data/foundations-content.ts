@@ -14,6 +14,9 @@ export type Lesson = {
   keyTerms: { term: string; definition: string }[];
   anchorExample: string;
   walkAway: string[];
+  /** Optional closing section after the walk away points (for
+   * example, a final lesson pointing students at the projects). */
+  closing?: { heading: string; body: string };
 };
 
 export type AssessmentQuestion = {
@@ -528,7 +531,11 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       "Efficiency is what a chain earns on a calm day, and resilience is what it keeps on a bad one. Single sourcing is a bet, so price the failure before you accept the discount.",
       "Ask the two questions about every critical input: how long could we keep shipping, and how long would a replacement take to approve and deliver? If the second answer is longer, the gap is open.",
       "Ethics and sustainability are operational: the failure that starts in a factory or a river ends at your loading dock."
-    ]
+    ],
+    "closing": {
+      "heading": "Where this course goes next: the projects",
+      "body": "You now have the map of this certificate: how chains are designed, how inventory and demand work, how freight is chosen, how performance is measured, and how chains break and recover. Knowledge becomes proof when you use it on real data, and that is what the CareerStack projects are for. Map the Nike supplier network and you will practice the sourcing and risk questions from this video on a real global footprint. Compare inventory efficiency at J&J and Pfizer and you will calculate the turns and cash measures from Video 8 with real reported figures. Work the Walmart demand data and you will test forecasting judgment against hundreds of thousands of real sales records. Pick one, and build the portfolio piece that proves you can do this work, not just describe it."
+    }
   }
 ];
 
