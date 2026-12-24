@@ -401,12 +401,15 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Supply Chain Data and KPIs",
     "youtubeId": null,
     "coreConcepts": [
-      "A KPI is a metric tied to a decision. A metric nobody acts on is decoration; every core metric in this video exists because a specific decision changes when it moves.",
-      "The core scoreboard: inventory turns (cost of goods sold divided by average inventory), days of inventory on hand (365 divided by turns), on-time in-full (orders delivered complete and on the promised date, as a percentage), fill rate (share of demand met from stock), and forecast error from Video 2.",
-      "Metrics trade against each other: raising fill rate usually means more stock and lower turns; cutting inventory usually costs service. Reading one metric alone invites gaming it; the scoreboard is read as a set.",
-      "Dashboards earn their place when they are current, visible to the people who can act, and built on definitions everyone shares. One agreed definition of on time beats five dashboards that disagree.",
-      "Data habits that matter: record at the source, timestamp everything, keep one system of record, fix bad records instead of working around them, and review the same metrics on a fixed rhythm so trends, not single days, drive decisions.",
-      "Bad data compounds quietly: a wrong stock record produces a wrong reorder, a stockout, and an expedite, in that order. Data quality is an operations issue, not an IT side task."
+      "A KPI is a metric tied to a decision. A metric nobody acts on is decoration; every core metric in this video exists because a specific decision changes when it moves. A customer does not experience your average; they experience the one delivery that was late, short, damaged, or billed wrong.",
+      "The perfect order rate is the headline metric. A perfect order arrives on time, complete, in good condition (undamaged), and with correct paperwork (documentation and invoicing). Miss any one of the four and the order is not perfect. The rate multiplies the success rate of each part: 0.96 on time x 0.98 complete x 0.99 undamaged x 0.99 correct paperwork = about 92.2 percent, so nearly 8 orders in every 100 failed the customer in at least one way, even though every single part reported a score that sounded strong.",
+      "The cash conversion cycle is the clock that measures how long your money is trapped. Days inventory outstanding (DIO) is how long stock sits before it sells; days sales outstanding (DSO) is how long you wait to be paid after the sale; days payables outstanding (DPO) is how long you take to pay your suppliers, and this one gives time back. The formula is DIO + DSO - DPO. Stretching supplier payments improves the number on paper, but push too far and suppliers raise prices, cut priority, or fail: a better cycle built by squeezing a weak supplier is borrowed strength, not health.",
+      "Forecast accuracy compares the forecast with what actually sold. One common method takes the absolute error, divides it by actual demand, and subtracts from one. Teams define this metric in different ways, so the definition must be written down and kept constant, or every review meeting argues about arithmetic instead of demand.",
+      "Inventory turns measure how often stock sells through in a year: cost of goods sold divided by average inventory. Higher turns mean less cash parked in inventory, but chase turns too hard and one demand spike empties the shelf.",
+      "Metrics trade against each other: every metric has a failure mode when you push it alone. These numbers are read together, never as trophies.",
+      "A vanity metric looks impressive and changes no decision: total orders shipped says nothing without the rate that arrived perfect, and total inventory value says nothing without turns and stockout data beside it. A useful dashboard shows a small set of rates, each against a target, each with a trend, each owned by a named person. It splits results by customer, channel, or region, because a healthy average can hide one failing segment. It mixes outcome metrics, like the perfect order rate, with early warnings, like forecast error rising or a supplier slipping this week. And every number on it can be traced to a source and a definition. If a metric cannot trigger a decision, it does not belong on the main screen.",
+      "Data habits that make the numbers trustworthy: define every metric once, in writing, with the formula and the owner; use one source of truth for each data set, because two systems that disagree create meetings, not answers; keep product, supplier, and location codes consistent, since one item under two codes is invisible inventory; record the reason for exceptions while they are fresh, because a spike without a story gets explained by guesswork later; check outliers before you present them, because one data entry error can send a team chasing a problem that never happened; and review on a fixed rhythm, weekly for operations and monthly for the bigger picture.",
+      "More data habits: record at the source, timestamp everything, and fix bad records instead of working around them. Bad data compounds quietly: a wrong stock record produces a wrong reorder, a stockout, and an expedite, in that order. (Extra reading beyond the video.)"
     ],
     "keyTerms": [
       {
@@ -414,31 +417,60 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
         "definition": "a key performance indicator, a metric tied to a decision and a target."
       },
       {
+        "term": "Perfect order rate",
+        "definition": "the percentage of orders that arrive on time, complete, undamaged, and with correct paperwork, calculated by multiplying the success rate of each of the four parts."
+      },
+      {
+        "term": "Cash conversion cycle",
+        "definition": "DIO + DSO - DPO; the number of days the company's own cash funds the chain."
+      },
+      {
+        "term": "Days inventory outstanding (DIO)",
+        "definition": "how long stock sits before it sells."
+      },
+      {
+        "term": "Days sales outstanding (DSO)",
+        "definition": "how long the company waits to be paid after the sale."
+      },
+      {
+        "term": "Days payables outstanding (DPO)",
+        "definition": "how long the company takes to pay its suppliers."
+      },
+      {
+        "term": "Forecast accuracy",
+        "definition": "one minus the absolute forecast error divided by actual demand (one common method; the definition must be written down and kept constant)."
+      },
+      {
         "term": "Inventory turns",
         "definition": "cost of goods sold divided by average inventory, per year."
       },
       {
-        "term": "Days of inventory on hand",
-        "definition": "average days current stock would cover demand."
-      },
-      {
-        "term": "On-time in-full (OTIF)",
-        "definition": "percentage of orders delivered complete on the promised date."
-      },
-      {
-        "term": "Fill rate",
-        "definition": "percentage of demand satisfied immediately from stock."
+        "term": "Vanity metric",
+        "definition": "a metric that looks impressive and changes no decision."
       },
       {
         "term": "System of record",
-        "definition": "the single agreed source for a given piece of data."
+        "definition": "the single agreed source for a given piece of data; the video calls it one source of truth."
+      },
+      {
+        "term": "Days of inventory on hand",
+        "definition": "365 divided by turns. (Extra reading beyond the video: this is the notes' name for a quantity the script uses without naming it, as DIO inside the cash conversion cycle and as the days figure derived from the turns example.)"
+      },
+      {
+        "term": "On-time in-full (OTIF)",
+        "definition": "percentage of orders delivered complete on the promised date. (Extra reading beyond the video: OTIF covers only two of the four perfect order components, on time and complete; the video teaches the perfect order rate and never uses the term OTIF.)"
+      },
+      {
+        "term": "Fill rate",
+        "definition": "percentage of demand satisfied immediately from stock. (Extra reading beyond the video: the script never names fill rate; its nearest relative in the video is the completeness component of the perfect order, which is an order level measure, not a demand fill measure.)"
       }
     ],
-    "anchorExample": "Cost of goods sold of 1,200,000 dollars against average inventory of 300,000 dollars gives 4 inventory turns, and 365 / 4, about 91 days of inventory on hand. The same company at 6 turns holds about 61 days. Neither number is good or bad alone; read against its fill rate, it tells you whether the stock is earning its keep or just sitting.",
+    "anchorExample": "The perfect order multiplication: 96 percent of orders arrive on time, 98 percent are complete, 99 percent arrive undamaged, and 99 percent are documented correctly. Work it through: 0.96 x 0.98 = 0.9408; x 0.99 = 0.9314, rounded; x 0.99 = 0.9221, rounded. The perfect order rate is 92.2 percent. The cash conversion cycle: inventory sits for 55 days (DIO), customers pay in 38 days (DSO), and the company pays suppliers in 44 days (DPO): 55 + 38 - 44 = 49 days of the company's own cash funding the chain. Inventory turns: cost of goods sold of 12 million dollars against average inventory of 2 million dollars gives 6 turns, and 365 / 6 means stock sits about 61 days on average. Forecast accuracy: forecast 1,200 units, sell 1,000, and the error is 200; 200 / 1,000 is 20 percent error, so accuracy is 80 percent. Extra reading (beyond the video): a practice example on turns at a smaller scale. Cost of goods sold of 1,200,000 dollars against average inventory of 300,000 dollars gives 4 inventory turns, and 365 / 4, about 91 days of stock on hand. (The video's anchor example works 6 turns on inputs ten times larger; this case is kept for comparison practice.)",
     "walkAway": [
       "Every KPI must be wired to a decision, or it gets cut from the dashboard.",
-      "Read the scoreboard as a set; single metrics get gamed and lie.",
-      "Bad records become bad orders. Data quality is operations work."
+      "The perfect order rate multiplies, so strong parts can still produce a weak whole.",
+      "The cash conversion cycle counts the days your money is trapped, and inventory turns count how hard your stock is working.",
+      "Read the scoreboard as a set; single metrics pushed alone fail, and a dashboard earns its place only when every number on it can change a decision."
     ]
   },
   {
