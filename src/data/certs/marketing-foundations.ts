@@ -313,11 +313,14 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "A campaign is a coordinated push toward one objective for a defined audience over a defined period. \"Raise awareness and also sell more and also grow the list\" is three campaigns sharing one budget and failing together.",
-      "An objective is a number with a deadline: acquire 300 new customers by June 30, not \"get more customers.\"",
-      "A brief states the objective, the audience, the single key message, the proof, the budget, the channels, and the metric that decides success. If the metric is not in the brief, it will be invented afterward to flatter the result.",
-      "Budgets are allocated by evidence: proven channels get the core, plausible channels get a test slice, and experiments are capped so a failed test is tuition, not a disaster.",
-      "A clean test changes one variable at a time and compares against a control. Changing the headline, price, audience, and image together produces a result nobody can explain or repeat.",
-      "The post-campaign review compares outcomes against the brief's objective, names what caused the gap, and records what changes next time. A review that only lists highlights is marketing about marketing."
+      "An objective is a number with a deadline: get 500 new email subscribers in 30 days, not \"build buzz.\"",
+      "A brief fits on one page and answers five questions: the objective in numbers, the audience, the single message, the proof behind the message, and the deadline, with budget and deliverables riding inside that fifth question. When a campaign drifts, the brief is what you return to; if a piece of work does not serve the brief, it does not ship.",
+      "Inside the campaign, each channel does the job it is good at, from Video 5: social creates the first spark of attention, content gives the interested somewhere deeper to go, search catches the people who go looking afterward, and email brings the warm audience back at the decisive moment. When every channel does its own job in the same window, the customer meets the same message at every step of their journey; when channels freelance, the customer meets noise.",
+      "The budget follows the objective, in spirit rather than fixed shares: most of the money behind the channels and messages already proven to work, a deliberate testing slice, often around a fifth, for new ideas, and a small reserve for the surprises every campaign meets. The testing slice is not waste; it is how next quarter's proven channels get discovered. Spreading the whole budget evenly across everything funds nothing enough to learn anything.",
+      "A clean test changes one thing at a time. If version B changes the headline and the color and the offer, and B wins, you learned nothing you can reuse. Test big differences first, and decide in advance how much evidence is enough.",
+      "The post-campaign review compares outcomes against the brief's objective, names what caused the gap, and records what changes next time. A review that only lists highlights is marketing about marketing.",
+      "Extra reading beyond the video: an expanded brief. Some practitioners break budget, channels, and a separately named success metric out as their own fixed fields, for seven items in all. The video's brief answers five questions and carries budget and deliverables inside the deadline question.",
+      "Extra reading beyond the video: a fixed budget allocation. One common worked split puts a $15,000 campaign at 60 percent proven channel ($9,000), 30 percent growth channel ($4,500), and 10 percent experiments ($1,500). The video refuses fixed shares: its testing slice is often around a fifth, roughly double that experiments cap, and it holds a small reserve for surprises, a bucket the fixed split never names."
     ],
     "keyTerms": [
       {
@@ -326,26 +329,26 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Brief",
-        "definition": "the short document that fixes objective, audience, message, proof, budget, channels, and success metric before work starts."
+        "definition": "the one-page document that fixes the objective, audience, message, proof, and deadline before work starts."
       },
       {
         "term": "Control",
-        "definition": "the unchanged version in a test, used as the comparison baseline."
+        "definition": "(extra reading: not named in this video; the video shows two versions of one element without naming either) the unchanged version in a test, used as the comparison baseline."
       },
       {
         "term": "Variable",
-        "definition": "the single element deliberately changed in a test."
+        "definition": "(extra reading: not named in this video; the video speaks of changing one thing at a time) the single element deliberately changed in a test."
       },
       {
         "term": "Cost per acquisition (CPA)",
-        "definition": "campaign spend divided by the number of target actions it produced."
+        "definition": "(extra reading: not named in this video; the video says \"what it cost per result\" in plain words) campaign spend divided by the number of target actions it produced."
       }
     ],
-    "anchorExample": "A/B test on a landing page, 50,000 visitors per version. Control converts at 2.0 percent: 50,000 x 0.02 = 1,000 conversions. New headline version converts at 2.4 percent: 50,000 x 0.024 = 1,200 conversions. Absolute gain: 0.4 percentage points. Relative lift: (2.4 minus 2.0) divided by 2.0 = 0.20, a 20 percent lift. Both statements are true; confusing them inflates or deflates results at will. Budget split on a $15,000 campaign: 60 percent proven channel = $9,000, 30 percent growth channel = $4,500, 10 percent experiments = $1,500. Total: $9,000 + $4,500 + $1,500 = $15,000.",
+    "anchorExample": "Two versions of a product page run to 5,000 visitors each. Version A converts at 2 percent: 5,000 x 0.02 = 100 buyers. Version B converts at 3 percent: 5,000 x 0.03 = 150 buyers. At $40 per order, A produced 100 x $40 = $4,000. B produced 150 x $40 = $6,000. Same traffic, same product: B earned $2,000 more, a 50 percent lift, from changing one element. Separate practice example (extra reading: it runs the same kind of test at ten times the scale and makes an absolute-versus-relative distinction the video never makes; note that its control also converts at exactly 2 percent, the same rate as the video's version A, but at 50,000 visitors per version instead of 5,000, so the two tests are easy to merge by mistake): A/B test on a landing page, 50,000 visitors per version. Control converts at 2.0 percent: 50,000 x 0.02 = 1,000 conversions. New headline version converts at 2.4 percent: 50,000 x 0.024 = 1,200 conversions. Absolute gain: 0.4 percentage points. Relative lift: (2.4 minus 2.0) divided by 2.0 = 0.20, a 20 percent lift. Both statements are true; confusing them inflates or deflates results at will. The video states only the relative lift and never an absolute gain.",
     "walkAway": [
       "One campaign, one objective, one deciding metric, all written down before launch.",
       "Change one variable per test or you have learned nothing, whatever the result says.",
-      "Report absolute and relative change separately. Mixing them is how mediocre results get promoted."
+      "Write the review down. One campaign's recorded results become the next campaign's advantage; teams that skip the review repeat the same campaign forever."
     ]
   },
   {
