@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import AssessmentGate from "@/components/AssessmentGate";
 import { getCertification } from "@/data/catalog";
 import { getCertContent } from "@/data/cert-content";
-import { FOUNDATIONS_SLUG } from "@/lib/cert";
 
 /**
  * Session-gated route: it reads the student's auth and progress at
@@ -18,7 +17,7 @@ export async function generateMetadata({
 }: PageProps<"/supply-chain/certifications/[slug]/quiz/[q]">): Promise<Metadata> {
   const { slug, q } = await params;
   const cert = getCertification(slug);
-  if (slug !== FOUNDATIONS_SLUG || !cert || !["1", "2", "3"].includes(q))
+  if (!cert || !getCertContent(slug) || !["1", "2", "3"].includes(q))
     return {};
   return {
     title: `Quiz ${q}, ${cert.title}`,
@@ -49,8 +48,7 @@ async function QuizContent({
 }) {
   const { slug, q } = await params;
   const content = getCertContent(slug);
-  if (slug !== FOUNDATIONS_SLUG || !content || !["1", "2", "3"].includes(q))
-    notFound();
+  if (!content || !["1", "2", "3"].includes(q)) notFound();
   return (
     <AssessmentGate slug={slug} assessmentId={`quiz-${q}`} content={content} />
   );
