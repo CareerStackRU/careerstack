@@ -30,7 +30,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Actual CPC",
-        "definition": "what the winner really pays per click, usually just above the amount needed to beat the next rank."
+        "definition": "extra reading: the video teaches this in plain words, as what the winner pays, without naming the term. What the winner really pays per click, usually just above the amount needed to beat the next rank."
       },
       {
         "term": "Auction",
@@ -54,11 +54,12 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Search advertising is bought intent. The query is the targeting; everything else is refinement.",
-      "Match types control how far a keyword can stretch: exact match stays close to the words, phrase match keeps the meaning in order, broad match lets the platform roam. Wider match buys reach and imports junk in the same motion.",
+      "Match types control how far a keyword can stretch: exact match stays close to the words, phrase match allows the same meaning with words added around it, broad match lets the platform roam. Wider match buys reach and imports junk in the same motion.",
       "The search terms report shows the actual queries that triggered your ads. It is the single most honest document in a search account: it shows what you really bought.",
       "Negative keywords are the steering wheel: terms you refuse to appear for. A mature account's negative list is long because it was built from evidence in the search terms report.",
       "Structure follows intent tiers. Branded queries, category queries, and problem queries have different values and should not share one budget and one message.",
-      "Clicks are an intermediate good. The chain that matters is spend to clicks to conversions to cost per acquisition, and it breaks at its weakest link."
+      "Clicks are an intermediate good. The chain that matters is spend to clicks to conversions to cost per acquisition, and it breaks at its weakest link.",
+      "When the chain's verdict is bad, diagnose before spending. If the search terms report shows the clicks came from the wrong intent, the break is upstream, in match types and negatives, and no landing page can rescue traffic that never wanted you. If the queries were right and the clicks still did not convert, the break is the page: it broke the promise the ad made, or asked for commitment before giving a reason. Same symptom, opposite repairs."
     ],
     "keyTerms": [
       {
@@ -99,7 +100,8 @@ export const LESSONS: Lesson[] = [
       "Frequency is a dial with failure at both ends: too low and nobody remembers you; too high and the same people see the same ad until they resent it.",
       "Creative fatigue is the predictable decay: as frequency climbs against a fixed audience, click-through rate falls and cost per result rises. The fix is new creative or a wider audience, not a bigger budget poured into the same pool.",
       "Programmatic buying extends the same auction logic beyond social feeds to ad inventory across the open web, bought by software against audience and placement rules.",
-      "Targeting on social is rented inference: the platform's model of who someone is. Broad targeting plus strong creative often beats intricate interest stacks, because the platform's delivery system optimizes toward whoever responds."
+      "Targeting on social is rented inference: the platform's model of who someone is. Pool size is a price force of its own: every filter you stack shrinks the audience while the number of advertisers who want those exact people stays the same, so more bidders chase fewer impressions and the auction charges more for each one. Broad targeting plus strong creative often beats intricate interest stacks, because the platform's delivery system optimizes toward whoever responds.",
+      "Measure the stop honestly. In a feed, the first victory is not a click; it is a pause, the thumb halting mid-scroll. Platforms report early signals like three-second video views because attention at that scale is the raw material everything else is refined from. Read the funnel in the order the human experiences it: stopped, watched, clicked, acted. Each step indicts a different suspect: an ad nobody pauses on cannot be saved by targeting, and an ad everybody pauses on and nobody clicks has a promise problem between the creative and the page."
     ],
     "keyTerms": [
       {
@@ -137,6 +139,7 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Search engines work in three stages: crawling (finding pages), indexing (storing and understanding them), and ranking (ordering results for each query). A page that is not indexed cannot rank, full stop.",
       "Ranking weighs relevance to the query's intent, content quality and depth, authority signals such as links from other sites, and page experience factors like speed and mobile usability.",
+      "Authority is evidence, not votes. An independent site linking to your page is making a small public wager of its own credibility, which is why links count and why bought link schemes and link farms collapse so reliably. The engine reads links as evidence that strangers found the page worth citing, and evidence manufactured by the page's owner is not evidence.",
       "Search intent sorts queries into informational (learn), navigational (find a specific site), and transactional (buy or act). A page wins when its type matches the intent behind the query.",
       "The most common SEO failure is not a missing trick; it is the wrong page for the intent: a sales page trying to rank for a research question, or a blog post capturing a buying query and converting nobody.",
       "Position value is brutally unequal: the first result typically earns several times the click-through rate of the fourth, so small rank changes near the top are worth more than large ones on page two.",
@@ -157,11 +160,15 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Organic result",
-        "definition": "an unpaid listing in search results."
+        "definition": "extra reading, not used in this video: an unpaid listing in search results."
       },
       {
         "term": "Keyword cannibalization",
         "definition": "when several of your own pages compete for the same query and split the result."
+      },
+      {
+        "term": "Internal linking",
+        "definition": "extra reading: not named in this video; the video teaches the mechanics, crawlers following links between pages and links passing authority. Links between pages of the same site, which help crawlers discover pages and pass authority toward them."
       }
     ],
     "anchorExample": "A keyword is searched 12,000 times a month. At position 4, a typical click-through rate is about 6 percent: 12,000 x 0.06 = 720 visits a month. At position 1, a typical rate is about 28 percent: 12,000 x 0.28 = 3,360 visits a month. Moving from position 4 to position 1 is worth about 2,640 extra visits a month on this one keyword, with no media spend. Lesson: near the top of the results, small ranking gains are large traffic gains. That is why intent matching and page quality, the things that move rank, outrank every growth hack.",
@@ -177,10 +184,11 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "A content system turns one strong idea into many assets on a schedule, instead of inventing every post from a blank page. The unit of the system is the pillar: a substantial piece on a core theme the business wants to be known for.",
-      "Repurposing is designed in, not improvised: one research interview or pillar article becomes social posts, an email, a short video script, and a search page section, each adapted to its channel rather than copied.",
+      "Repurposing is designed in, not improvised: one research interview or pillar article becomes social posts, an email, a short video script, and a FAQ section, each adapted to its channel rather than copied.",
       "Themes come from the positioning and the customer's questions, not from the team's mood. A content theme that cannot connect to the offer is entertainment, and entertainment is a different budget.",
       "An editorial calendar sequences work around launches, seasons, and search demand, and protects production time. Its job is compounding, not filling squares.",
       "Distribution is part of the system, not an afterthought: every asset ships with its channel, its repurposing children, and the action it exists to produce (visit, subscribe, share, buy).",
+      "The system has to learn, or it becomes a machine for producing the same pillar forever. Build the return path on purpose: the search queries that brought people to your pages, the questions subscribers reply with, and the objections sales conversations keep hitting are next quarter's themes arriving early. Once a cycle, read the system's own evidence. The pillar that pulled subscribers, shares, and sales out of proportion to its effort earns a sequel; the pillar that produced polite silence across every channel gets retired without sentimentality. With the loop, every cycle starts smarter than the last, and the archive compounds in relevance as well as volume.",
       "The system's health metric is output per hour and what the output produces, not the count of posts. Ten connected assets that build one theme beat thirty disconnected ones."
     ],
     "keyTerms": [
@@ -218,10 +226,10 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Lifecycle marketing sends messages matched to where a person is in the relationship: new subscriber, first buyer, repeat buyer, going quiet. The same message is helpful at one stage and noise at another.",
-      "Flows are automated sequences triggered by an event: welcome, abandoned cart, post-purchase, win-back. Campaigns are one-time sends to a chosen segment. A healthy program needs both, and flows usually earn more per send because the timing is the targeting.",
-      "The welcome flow is the highest-leverage sequence in email: interest is never higher than the moment someone subscribes, and it decays by the day.",
+      "Flows are automated sequences triggered by an event: welcome, abandoned cart, post-purchase, and win-back, which fires when a customer has been silent 60 days. Campaigns are one-time sends to a chosen segment. A healthy program needs both, and flows usually earn more per send because the timing is the targeting.",
+      "The welcome flow is the highest-leverage sequence in email: interest is never higher than the moment someone subscribes, and it decays by the day. Its job is four-part: say who you are, what you stand for, what to do next, and give proof that others are glad they did.",
       "Suppression is a feature: someone who just bought should leave the first-purchase discount flow. Automation that ignores events trains subscribers to ignore the brand.",
-      "Segmentation for campaigns starts from behavior (bought, clicked, visited, went quiet), not from demographics alone.",
+      "Segmentation for campaigns starts from behavior (bought, clicked, visited, went quiet), not from demographics alone. The behavior piles name the durations: bought twice, clicked but never bought, quiet for 90 days, bought once last week.",
       "Deliverability is the quiet constraint: spam complaints, bounces from stale addresses, and chronically unopened mail teach mailbox providers to filter you. Purchased lists are the fastest way to destroy a sender reputation that took years to build."
     ],
     "keyTerms": [
@@ -264,10 +272,11 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Aggregate monthly totals hide the story. Cohort analysis groups people by when they arrived (this month's new followers, last month's) and follows each group over time, which exposes whether quality is rising or falling behind a flat total.",
       "A rising engagement rate can be bad news: if reach shrinks to a loyal core, the rate rises while the audience quietly contracts. Rate and base must always be read together.",
-      "Share of voice measures your slice of the total category conversation: your mentions divided by all tracked competitors' mentions. It is a relative metric; it can rise because you grew or because a rival went quiet.",
-      "Sentiment tools classify comments as positive, neutral, or negative, and they are rough instruments: sarcasm, slang, and mixed comments fool them regularly. Use sentiment for direction and volume shifts, and read samples by hand before acting on it.",
-      "Saves and shares remain the strongest public signals of value; follower growth is the weakest, because it counts people who may never see another post.",
-      "Benchmarks only mean anything inside a platform and a category. A rate that is excellent on LinkedIn can be poor on TikTok; compare against your own history first."
+      "Share of voice measures your slice of the total category conversation: your mentions divided by all tracked mentions of you and your competitors combined. It is a relative metric; it can rise because you grew or because a rival went quiet.",
+      "Sentiment tools classify comments as positive, neutral, or negative, and they are rough instruments: sarcasm, slang, and mixed comments fool them regularly. Use sentiment for direction and volume shifts, and read a sample of the actual comments by hand before acting on it; the ten minutes that takes has saved more strategies than any dashboard ever built.",
+      "Rank signals by what they cost the person giving them. Saves and shares remain the strongest public signals of value, because they spend the person's own storage or reputation; comments cost a little effort and sit in the middle; follower growth is the weakest, because it counts people who may never see another post.",
+      "Benchmarks only mean anything inside a platform and a category. A rate that is excellent on LinkedIn can be poor on TikTok; compare against your own history first.",
+      "Give content its full life before judging it. A post measured at one hour old is being graded on its opening lap; some formats spike and die within a day, while others, especially search-fed video and saved reference posts, keep collecting engagements for weeks. Compare like with like: same age, same format, same platform. Analysts call this reading on a level field."
     ],
     "keyTerms": [
       {
@@ -329,11 +338,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Minimum detectable effect",
-        "definition": "the smallest improvement a test is designed to be able to find."
+        "definition": "extra reading: the video teaches this in plain words, as the smallest improvement worth acting on, without naming the term. The smallest improvement a test is designed to be able to find."
       },
       {
         "term": "False positive",
-        "definition": "a declared win that was actually noise."
+        "definition": "extra reading: the video teaches these as false winners manufactured by peeking, without naming the term. A declared win that was actually noise."
       }
     ],
     "anchorExample": "A landing page test runs to its pre-set sample: 10,000 visitors per version. Control converts 300 visitors: 300 divided by 10,000 = 3.0 percent. Variant converts 360 visitors: 360 divided by 10,000 = 3.6 percent. Relative lift: (3.6 minus 3.0) divided by 3.0 = 0.20, a 20 percent lift. The pooled rate is 660 divided by 20,000 = 3.3 percent, and the difference of 0.6 percentage points is about 2.4 standard errors, past the 95 percent significance threshold (about 2 standard errors). Lesson: with the sample fixed in advance, this result can be acted on. The same numbers spotted on day two of peeking could not, because the run rule, not the arithmetic, is what makes the conclusion honest.",
@@ -349,7 +358,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Attribution is the set of rules for dividing credit for a sale among the touches that preceded it. Every model is a choice, and each choice flatters a different channel.",
-      "Last-click gives everything to the final touch, which systematically over-credits closers (brand search, discount email) and starves the channels that created the demand in the first place. First-click makes the opposite error. Position-based and linear models spread credit by rule, not by truth.",
+      "Last-click gives everything to the final touch, which systematically over-credits closers (brand search, discount email) and starves the channels that created the demand in the first place. First-click makes the opposite error. Position-based and linear models spread credit by rule, not by truth. (Extra reading: the linear model splits credit equally among all touches. The video names last-click, first-click, and position-based only.)",
       "Platform reports are graded homework: each platform counts conversions its own way, includes view-through credit (a person was shown an ad, never clicked, and bought later), and double-counts the same sale against other platforms. Platform totals for one store routinely add up to more sales than the store actually made.",
       "Incrementality asks the only question that matters: which sales would not have happened without this spend? The honest way to answer it is a holdout: show the ads to one group or region, withhold them from a matched group, and compare outcomes.",
       "Marketing mix modeling is the statistical complement: using historical patterns across channels and time to estimate each channel's contribution, useful for budget-level decisions and too slow for daily ones.",
