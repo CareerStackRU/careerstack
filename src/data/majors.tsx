@@ -1475,7 +1475,7 @@ const managementProjects: CatalogItem[] = [
       },
     ],
     resumeLine:
-      "Built a Power BI people analytics dashboard on a 1,470 record HR dataset, finding attrition concentrated in sales roles and overtime staff, and wrote retention recommendations for HR leadership",
+      "Built a Power BI people analytics dashboard on a 1,470 record practice HR dataset (fictional sample data published for learning), finding attrition concentrated in sales roles and overtime staff, and wrote retention recommendations for HR leadership",
     datasetNote:
       "Flag, stated plainly: the IBM HR Analytics Employee Attrition dataset on Kaggle is fictional sample data created by IBM data scientists. It is not IBM's real workforce data and contains no real employees. It is used here only as clearly labeled practice data for learning Power BI and the people analytics workflow, and any portfolio piece from it must carry that label. Its license terms are loosely specified (the Open Database License family), so CareerStack links students to the Kaggle page instead of redistributing the file. " +
       DATASET_NOTE,
