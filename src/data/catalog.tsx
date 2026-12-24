@@ -31,7 +31,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <TruckIcon className={iconClass} />,
     overview:
-      "The starting point for the Supply Chain track. The CareerStack Certificate in Supply Chain Foundations walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Supply Chain track. The CareerStack Certificate in Supply Chain Foundations walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "How supply chains are structured, from suppliers to end customers",
       "The core ideas behind planning and demand forecasting",
@@ -110,8 +110,8 @@ export const certifications: CatalogItem[] = [
           "10 questions on transportation, data, and risk. 15 minutes, timed.",
       },
       {
-        title: "Final Test",
-        kind: "Final test",
+        title: "Final Exam",
+        kind: "Final exam",
         detail:
           "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Supply Chain Foundations.",
       },
@@ -210,8 +210,8 @@ export const certifications: CatalogItem[] = [
           "10 questions on cycle counting, slow and excess stock, and inventory KPIs. 15 minutes, timed.",
       },
       {
-        title: "Final Test",
-        kind: "Final test",
+        title: "Final Exam",
+        kind: "Final exam",
         detail:
           "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Inventory Planning and Control.",
       },
@@ -310,8 +310,8 @@ export const certifications: CatalogItem[] = [
           "10 questions on cold chain, reverse logistics, and logistics KPIs. 15 minutes, timed.",
       },
       {
-        title: "Final Test",
-        kind: "Final test",
+        title: "Final Exam",
+        kind: "Final exam",
         detail:
           "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Logistics and Distribution Management.",
       },

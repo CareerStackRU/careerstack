@@ -6,7 +6,7 @@ import { ChevronRightIcon } from "./icons";
 
 export type RoadmapStep = {
   title: string;
-  kind: "Lesson" | "Video" | "Quiz" | "Final test" | "Check-in";
+  kind: "Lesson" | "Video" | "Quiz" | "Final exam" | "Check-in";
   detail: string;
 };
 

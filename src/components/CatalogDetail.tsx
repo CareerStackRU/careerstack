@@ -265,7 +265,7 @@ export default function CatalogDetail({
                       </span>
                       <span
                         className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
-                          step.kind === "Final test"
+                          step.kind === "Final exam"
                             ? "bg-cs-gold text-cs-navy"
                             : step.kind === "Quiz"
                               ? "bg-cs-light text-cs-blue"
