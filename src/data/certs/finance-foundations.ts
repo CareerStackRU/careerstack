@@ -462,12 +462,19 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Personal finance uses the same machinery as corporate finance, pointed at one household: cash flows, time value, risk, and cost of capital (for a person, the interest rate on their debts).",
-      "A budget is a cash flow plan: income in, fixed costs, variable spending, saving treated as a bill paid first, not whatever survives the month.",
-      "An emergency fund of 3 to 6 months of essential expenses is the household version of a liquidity ratio. It exists so one bad event does not force high interest borrowing.",
-      "Credit cards charge interest at an APR often above 20 percent, computed monthly on the unpaid balance. Paying only the minimum keeps the balance alive for years and can double the cost of what was bought.",
-      "Employer retirement plans such as a 401(k) often match contributions. The match is an immediate 100 percent return on the matched dollars, which beats every other move available to a beginner. Capturing the full match comes before extra investing and before extra debt payments beyond minimums in almost every plan.",
-      "Tax advantaged accounts matter: a traditional 401(k) or IRA defers tax until withdrawal; a Roth IRA is taxed going in and tax free coming out. Early career, low tax bracket savers often benefit most from Roth treatment.",
-      "Finance careers cluster into paths: corporate finance and FP&A, banking, investment analysis, and personal financial planning. The professional credentials from the benchmarking note (CFA, CFP, FMVA and others) sit on these paths years after this certificate, which is a first step, not a qualification."
+      "Compounding rewards time more than it rewards amounts. Two workers saving the same $200 a month at the same return end about $596,000 apart purely because one started ten years earlier. Time in the market is the ingredient you can never buy back later.",
+      "Employer retirement plans such as a 401(k) often match contributions. The match is an instant 100 percent return on the matched dollars, and no market strategy reliably beats free money, so capturing the full match comes before almost every other financial move.",
+      "A Roth IRA works the other way from a traditional account: you pay tax on contributions now, while your tax rate is likely low, and withdrawals in retirement come out tax free, sheltering decades of compounding from tax entirely.",
+      "Debt is compounding running against you. A credit card balance at 24 percent annual interest doubles in about three years if left alone. The order of operations for most people: build a small emergency fund so surprises stop going on the card, capture the full employer match, kill high interest debt, then invest steadily.",
+      "An emergency fund is a small cash buffer held so one bad event does not force high interest borrowing. (Extra reading beyond the video: how large the fund should be is covered in the extra reading below; the video says only a small emergency fund and never sizes it.)",
+      "A budget is a cash flow plan, and the fuel for compounding is the gap between what you earn and what you spend. A common starter framework is 50/30/20: roughly 50 percent of take home pay to needs, 30 percent to wants, and 20 percent to savings and extra debt payments. The percentages are training wheels, not law; the principle underneath is law: pay your future self first, automatically, on payday, before spending gets a vote.",
+      "Paying only the minimum on a credit card can trap a balance forever: when the payment equals the month's interest, none of it touches the principal.",
+      "Finance careers cluster into families: banking and corporate finance advise companies and fund deals; investments and asset management run portfolios; accounting-adjacent paths guard the numbers; financial planning guides households through exactly the decisions in this video. Each family rewards the same core skills practiced in this certificate: reading statements, valuing cash flows, and explaining numbers so clearly that people act on them.",
+      "The master question: before any money decision, ask what the cash flows are, when they arrive, and what they are worth today. That one question prices bonds, judges projects, exposes bad deals, and builds retirement accounts.",
+      "Insurance protects all the other foundations. Investing builds wealth slowly; a single uninsured disaster can erase a decade of discipline in a week. Insurance is not an investment and should never be sold to you as one. It is the moat around the plan: priced risk transfer that keeps rare catastrophes from becoming permanent ones. Cover the disasters first, with health, disability, and liability protection matched to your life.",
+      "Extra reading beyond the video: emergency fund sizing. A common convention is 3 to 6 months of essential expenses, held in cash. The video calls for a small emergency fund and never sizes it.",
+      "Extra reading beyond the video: traditional account tax treatment. A traditional 401(k) or IRA defers tax until withdrawal, so contributions lower taxable income now and withdrawals are taxed later. The video teaches the Roth treatment in depth and names traditional accounts only in passing.",
+      "Extra reading beyond the video: credential benchmarking. The professional credentials on these career paths (CFA, CFP, FMVA and others) sit years after this certificate, which is a first step, not a qualification. The video names no credential anywhere."
     ],
     "keyTerms": [
       {
@@ -475,8 +482,12 @@ export const LESSONS: Lesson[] = [
         "definition": "a plan that assigns income to spending, saving, and debt payments."
       },
       {
+        "term": "50/30/20 rule",
+        "definition": "a starter budget framework dividing take home pay into roughly 50 percent needs, 30 percent wants, and 20 percent savings and extra debt payments."
+      },
+      {
         "term": "Emergency fund",
-        "definition": "cash reserved for essential expenses during an income disruption, typically 3 to 6 months of costs."
+        "definition": "cash reserved so a surprise expense does not go on a credit card during an income disruption."
       },
       {
         "term": "APR",
@@ -495,15 +506,19 @@ export const LESSONS: Lesson[] = [
         "definition": "an individual retirement account, traditional (tax deferred) or Roth (taxed now, tax free in retirement)."
       },
       {
+        "term": "Insurance",
+        "definition": "priced risk transfer that protects a financial plan against rare catastrophes; it is not an investment."
+      },
+      {
         "term": "Credit score",
-        "definition": "a numerical summary of a borrower's repayment history used by lenders to price loans."
+        "definition": "a numerical summary of a borrower's repayment history used by lenders to price loans. (Extra reading beyond the video.)"
       },
       {
         "term": "Fiduciary",
-        "definition": "a person legally and ethically required to act in a client's best interest, as CFP professionals must."
+        "definition": "a person legally and ethically required to act in a client's best interest, as CFP professionals must. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "Retirement saving: you save $300 a month earning 7 percent a year for 40 years. Monthly rate: 0.07 / 12 = 0.5833 percent. Months: 480. Future value = $300 x [((1.0058333)^480 minus 1) / 0.0058333] = $300 x 2,624.3 = about $787,000. You contributed $300 x 480 = $144,000. Compounding supplied the other roughly $643,000. Time in the market did the heavy lifting. Credit card cost: a $1,000 balance at 24 percent APR accrues about 2 percent a month, or $20 of interest in the first month alone, and keeps charging every month the balance survives. That is why the emergency fund and the match come first, and the card gets paid before any extra investing.",
+    "anchorExample": "The two workers: both save $200 a month at an 8 percent average annual return. One starts at twenty-two, the other at thirty-two. Monthly rate: 0.08 / 12 = 0.6667 percent. Early starter: 45 years is 540 monthly deposits, contributed $200 x 540 = $108,000, future value = $200 x [((1.006667)^540 minus 1) / 0.006667] = about $1,054,908. Late starter: 35 years is 420 monthly deposits, contributed $200 x 420 = $84,000, future value = about $458,777. Waiting ten years cost about $596,131 of ending wealth ($1,054,908 minus $458,777), on only $24,000 less contributed. The starter budget: take home pay of $3,200 a month under the 50/30/20 framework. Needs, 50 percent: $1,600. Wants, 30 percent: $960. Savings and extra debt payments, 20 percent: $640. The savings slice moves first, automatically, on payday. The minimum payment trap: a $3,000 credit card balance at 24 percent APR is 2 percent a month, so the first month's interest is $3,000 x 0.02 = $60. Pay only $60 a month and the payment exactly equals the interest, so the balance never falls. Raise the payment to $150 and the balance clears in about 26 months (25 full payments of $150, then a final payment of $119.62), at a total interest cost of about $870. Extra reading beyond the video: a second compounding example. You save $300 a month earning 7 percent a year for 40 years. Monthly rate: 0.07 / 12 = 0.5833 percent. Months: 480. Future value = $300 x [((1.0058333)^480 minus 1) / 0.0058333] = $300 x 2,624.8 = about $787,000. You contributed $300 x 480 = $144,000; compounding supplied the other roughly $643,000.",
     "walkAway": [
       "Never leave an employer match unclaimed. It is a 100 percent instant return; nothing else you can buy does that.",
       "High interest debt is a negative investment compounding against you. Kill it before chasing returns.",
