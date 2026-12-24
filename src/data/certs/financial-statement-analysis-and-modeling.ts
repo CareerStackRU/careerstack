@@ -14,9 +14,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Foundations taught you to read the statements as reported. Analysts rarely analyze the reported number directly, because reported earnings mix the ongoing business with one time events.",
-      "Normalizing (also called adjusting or cleaning) earnings means removing nonrecurring items so the number reflects the business that will still be there next year: gains on asset sales, restructuring charges, lawsuit settlements, natural disaster losses, and one off tax items.",
+      "Normalizing (also called adjusting or cleaning) earnings means removing nonrecurring items so the number reflects the business that will still be there next year: gains on asset sales, restructuring charges, lawsuit settlements, natural disaster losses, and one off tax items (extra reading beyond the video: the video's own list names the other four).",
       "Adjustments are made after tax. A pretax gain of $900,000 at a 25 percent tax rate added $675,000 to net income, not $900,000, so removing it means subtracting $675,000.",
-      "Recurring \"one time\" items are a red flag. A company that books a restructuring charge every year has a recurring cost wearing a costume; analysts add those back into normal expenses.",
+      "Recurring \"one time\" items are a red flag. A company that books a restructuring charge every year has a recurring cost wearing a costume; analysts stop removing it and treat it as a normal expense.",
       "The same cleaning applies to the balance sheet and cash flow statement: separate the operating core from investing one offs before computing ratios or trends.",
       "Normalized numbers are an analyst's estimate, not a fact. Two honest analysts can normalize differently, which is why the adjustments must always be listed, never buried."
     ],
@@ -35,7 +35,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Core revenue",
-        "definition": "revenue from the company's continuing operations, excluding one off sales of assets or divisions."
+        "definition": "revenue from the company's continuing operations, excluding one off sales of assets or divisions. (Extra reading beyond the video.)"
       },
       {
         "term": "Adjustment bridge",
@@ -43,14 +43,15 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Earnings quality",
-        "definition": "how well reported earnings reflect cash generating, repeatable business performance."
+        "definition": "how well reported earnings reflect cash generating, repeatable business performance. (Extra reading beyond the video.)"
       }
     ],
     "anchorExample": "A company reports net income of $4,200,000. Inside it sit a one time pretax gain of $900,000 from selling land, and a pretax restructuring charge of $300,000. The tax rate is 25 percent. Remove the gain, after tax: $900,000 x (1 minus 0.25) = $675,000. Subtract: 4,200,000 minus 675,000 = 3,525,000. Add back the charge, after tax: $300,000 x (1 minus 0.25) = $225,000. Add: 3,525,000 plus 225,000 = $3,750,000 normalized net income. The ongoing business earns about $3.75 million, not $4.2 million. Any margin, growth rate, or multiple built on the reported figure overstates the business by 12 percent.",
     "walkAway": [
       "Analyze the business that repeats, not the year that happened. Normalize first, ratio second.",
       "Every adjustment is after tax. A pretax item never moves net income by its full pretax amount.",
-      "If a \"one time\" item shows up every year, it is a cost of doing business. Treat it that way."
+      "If a \"one time\" item shows up every year, it is a cost of doing business. Treat it that way.",
+      "Every adjustment gets listed in the open. A normalized number no one can audit is just another reported number."
     ]
   },
   {
@@ -61,7 +62,7 @@ export const LESSONS: Lesson[] = [
       "Foundations ratios describe a company. Advanced analysis explains why the numbers moved, by breaking ratios into their drivers.",
       "The DuPont decomposition splits ROE into three multiplicative parts: net profit margin (profitability) x asset turnover (efficiency) x equity multiplier (leverage). ROE can rise because the business improved, or because it borrowed more. DuPont tells you which.",
       "Common-size statements restate every line as a percent of one base: revenue on the income statement, total assets on the balance sheet. Size disappears, structure appears, and companies of different sizes become directly comparable.",
-      "Trend analysis tracks a company's own ratios across years. A margin sliding 2 points over three years is a story no single year snapshot can tell.",
+      "Trend analysis tracks a company's own ratios across years. A margin sliding 2 points over three years is a story no single year snapshot can tell. Direction is information: a current ratio of 1.4 means one thing if it was 1.9 three years ago, and something entirely different if it was 1.1. A single year is a photograph; three years is the beginning of a plot.",
       "The cash conversion cycle measures how long cash is trapped in operations: days inventory outstanding plus days sales outstanding minus days payables outstanding. A longer cycle means growth consumes more cash.",
       "Ratios still need benchmarks: the company's own history, its closest peers, and industry norms, in that order of trust."
     ],
@@ -84,15 +85,15 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Days inventory outstanding (DIO)",
-        "definition": "inventory divided by COGS, times 365."
+        "definition": "inventory divided by COGS, times 365. (Extra reading beyond the video: the video teaches the cycle as three named clocks in plain words and uses neither the abbreviations nor the formulas.)"
       },
       {
         "term": "Days sales outstanding (DSO)",
-        "definition": "receivables divided by revenue, times 365."
+        "definition": "receivables divided by revenue, times 365. (Extra reading beyond the video.)"
       },
       {
         "term": "Days payables outstanding (DPO)",
-        "definition": "payables divided by COGS, times 365."
+        "definition": "payables divided by COGS, times 365. (Extra reading beyond the video.)"
       },
       {
         "term": "Cash conversion cycle",
@@ -115,8 +116,10 @@ export const LESSONS: Lesson[] = [
       "Separate inputs from calculations. Every assumption lives once, in a clearly marked input cell. Formulas point at inputs; numbers are never typed inside formulas. Change the assumption once and the whole model updates.",
       "Consistent formulas across time. One formula per row, copied across every year. A row whose formula changes mid row hides a break that no one will find by reading.",
       "Formatting is communication. A common convention: blue font for hard coded inputs, black for formulas, shaded cells for links from other statements. The convention matters less than consistency, but a reader must be able to see at a glance what can be typed over and what must not be.",
-      "Build checks in, do not bolt them on. A balance check cell that subtracts liabilities plus equity from assets and shows zero, a cash check that ties the cash flow statement to the balance sheet, and subtotal checks that re-add components. A check that fails must be loud: conditional formatting, an ERROR flag, anything a tired analyst cannot scroll past.",
-      "Keep units, signs, and dates labeled on every block. Half of all model errors are unit errors (thousands mixed with millions) and sign errors (an outflow typed positive)."
+      "Build checks in, do not bolt them on. A balance check cell that subtracts liabilities plus equity from assets and shows zero, a cash check that ties the cash flow statement to the balance sheet, and subtotal checks that re-add components. A check that fails must be loud: conditional formatting, an ERROR flag, anything a tired analyst cannot scroll past. A quiet check that a tired analyst can scroll past at midnight is not a check at all.",
+      "Keep units, signs, and dates labeled on every block. Half of all model errors are unit errors (thousands mixed with millions) and sign errors (an outflow typed positive).",
+      "Keep an audit trail. Any output should be traceable back through its formulas to the inputs that produced it. If you cannot walk that path, neither can the person reviewing your work, and unreviewable work is untrusted work.",
+      "A model has a geography. Inputs sit at the front, calculations in the middle, outputs and checks at the end, so a reader's eye and a formula's references travel the same way. Nothing reaches backward, and nothing hides on a mystery tab. If you cannot tell within thirty seconds where the assumptions live, you are not looking at a model; you are looking at a junk drawer with formulas in it. Date and version your work, so the file you fixed is never confused with the file you presented."
     ],
     "keyTerms": [
       {
@@ -137,7 +140,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Roll-forward",
-        "definition": "a schedule built as beginning balance plus additions minus subtractions equals ending balance."
+        "definition": "a schedule built as beginning balance plus additions minus subtractions equals ending balance. (Extra reading beyond the video: this term is taught in Video 5, where the PP&E schedule is built as one; it appears here as a forward reference.)"
       },
       {
         "term": "Audit trail",
@@ -158,9 +161,10 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "The income statement forecast starts with revenue built from drivers, not from a growth percentage typed over last year's total. The two workhorse drivers are volume (units sold) and price. Revenue = units x price, and each driver gets its own assumption that a reviewer can argue with.",
       "Driver based forecasts expose the story: volume growth of 6 percent with price growth of 3 percent compounds to 9.18 percent revenue growth, and each piece can be challenged separately. A flat 9 percent growth assumption hides both.",
-      "Below revenue, forecast each line by its own logic. COGS usually follows a gross margin assumption or unit costs, not revenue's growth rate. Operating expenses split into fixed lines (rent, salaries) that step up on their own schedule and variable lines that scale with revenue.",
+      "Below revenue, forecast each line by its own logic. COGS usually follows a gross margin assumption or unit costs (extra reading beyond the video: this lesson builds COGS from the margin route only), not revenue's growth rate. Operating expenses split into fixed lines (rent, salaries) that step up on their own schedule and variable lines that scale with revenue.",
       "Margins are assumptions, not outcomes. When a forecast shows margin expanding, the model must say why: price, mix, or cost. Unexplained margin expansion is the most common way forecasts lie.",
-      "Forecast in the open: every projected line traces to a named driver or a named margin, so the whole statement can be rebuilt by a second analyst from the assumptions alone."
+      "Forecast in the open: every projected line traces to a named driver or a named margin, so the whole statement can be rebuilt by a second analyst from the assumptions alone. A line that cannot be tied to a driver, a margin, or a schedule is not a forecast yet; it is a placeholder, and placeholders get labeled as such until they earn a real assumption.",
+      "Source the drivers like you mean it. A volume assumption can be checked against the company's capacity, its order book, and the size of its market; a price assumption against competitors and against what customers actually paid last year. Run the cruelest sanity check of all: does the factory exist? A forecast that sells more units than the company's plants can physically produce is not optimistic, it is impossible. And compare last year's forecast to last year's actual before building this year's: a team that overshot volume by twenty percent last year has told you something important about this year's six percent."
     ],
     "keyTerms": [
       {
@@ -185,7 +189,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Mix",
-        "definition": "the blend of products sold; a richer mix can lift margin with no price change."
+        "definition": "the blend of products sold; a richer mix can lift margin with no price change. (Extra reading beyond the video: the video uses the word once, inside the margin explanation, without defining it as a term.)"
       }
     ],
     "anchorExample": "A company sells 120,000 units at $25 each. Next year volume grows 6 percent and price rises 3 percent. Gross margin is forecast at 40 percent. Units: 120,000 x 1.06 = 127,200. Price: $25 x 1.03 = $25.75. Revenue: 127,200 x $25.75 = $3,275,400. Growth check: 1.06 x 1.03 = 1.0918, so revenue grows 9.18 percent, matching 3,275,400 / 3,000,000. COGS at a 40 percent gross margin: 60 percent x 3,275,400 = $1,965,240. Gross profit: $1,310,160. Every number in the forecast can be defended or attacked one driver at a time. That is the point of building it this way.",
@@ -205,7 +209,9 @@ export const LESSONS: Lesson[] = [
       "The PP&E schedule is the model's engine room: beginning net PP&E plus capital expenditures minus depreciation equals ending net PP&E. It produces two outputs at once, the depreciation line for the income statement and the capex line for the cash flow statement.",
       "Depreciation itself comes from a simple rule per asset or asset pool: cost divided by useful life, straight line, unless the problem states otherwise. New capex starts depreciating when placed in service, which is why a capex spike barely moves year one depreciation.",
       "Debt is a schedule too: beginning balance plus draws minus repayments equals ending balance, and the balance drives interest expense back on the income statement. That two way link is what makes a model integrated rather than three separate forecasts.",
-      "Equity rolls forward with net income minus dividends and buybacks, plus any new shares issued. Retained earnings is where the income statement plugs into the balance sheet."
+      "The days assumptions are behavior forecasts, not just arithmetic. Rising DSO means customers are paying more slowly, which can mean the company loosened credit terms to chase sales, or that its customers are struggling themselves. Rising DIO means stock is piling up faster than it sells. Rising DPO means the company is stretching its suppliers, which works right up until the day a key supplier demands cash on delivery. Every days assumption should have an answer that is about the business, not about the spreadsheet.",
+      "Line the debt repayment staircase up against the cash the model expects to generate. Repayments are promises with dates, and they do not shrink just because sales disappointed. The year the staircase stands taller than the cash is where refinancing risk lives, and finding it in a model is free. Interest then flows back to the income statement, which changes profit, which changes retained earnings, which changes the balance sheet again. That loop is not a flaw in the design; the loop is the design. It is what integrated means.",
+      "Retained earnings rolls forward: beginning retained earnings plus net income minus dividends equals ending retained earnings. That is where the income statement plugs into the balance sheet. (Extra reading beyond the video: at the whole equity level, buybacks reduce equity and new share issues add to it; the video's roll-forward covers retained earnings only.)"
     ],
     "keyTerms": [
       {
@@ -214,7 +220,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Working capital",
-        "definition": "current assets excluding cash, minus current liabilities excluding debt; the operating investment in receivables, inventory, and payables."
+        "definition": "current assets excluding cash, minus current liabilities excluding debt; the operating investment in receivables, inventory, and payables. (Extra reading beyond the video: the video introduces working capital by naming its three lines and never states this formal definition.)"
       },
       {
         "term": "Capital expenditures (capex)",
@@ -250,12 +256,14 @@ export const LESSONS: Lesson[] = [
       "The three sections sum to the change in cash, which added to beginning cash gives ending cash, and ending cash is a balance sheet line. That is the link that makes the balance sheet balance: the model balances by construction when every schedule is tied, and refuses to balance when one is not.",
       "Circularity appears when interest depends on the debt balance, the debt repayment depends on available cash, and cash depends on interest. Excel flags it as a circular reference. Modelers handle it with an interest calculation on beginning or average balances, or a deliberate circularity breaker switch, and they document which.",
       "When a model does not balance, debug in a fixed order: check the cash link first, then each roll-forward identity, then look for a line forecast on one statement and forgotten on another (the classic is depreciation expensed but never added back).",
+      "Watch what ending cash tells you. If ending cash comes out negative in some future year, the model is not broken; it is warning you that on these assumptions the company runs out of money, and something has to change: more borrowing, less capex, smaller dividends, or a harder look at the assumptions themselves. That is a model doing its real job, surfacing a problem while it is still cheap to fix.",
+      "Dividends are not a leftover. They are a decision competing with debt repayment and reinvestment for the same cash, and the financing section is where that competition becomes visible. A model that pays generous dividends while its debt schedule screams for repayment is telling an inconsistent story, and the integrated structure forces the inconsistency into the open.",
       "A balanced model is not necessarily a right model, but an unbalanced model is certainly a wrong one. Balancing is the entry fee, not the prize."
     ],
     "keyTerms": [
       {
         "term": "Indirect method",
-        "definition": "building operating cash flow by adjusting net income for noncash items and working capital changes."
+        "definition": "building operating cash flow by adjusting net income for noncash items and working capital changes. (Extra reading beyond the video: the video builds exactly this method without ever naming it.)"
       },
       {
         "term": "Noncash charge",
@@ -292,10 +300,11 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Every forecast is wrong; the professional questions are by how much, and in which direction. Two measurements answer them: error (size of the miss) and bias (direction of the miss).",
       "Percent error is measured against the actual: (forecast minus actual) divided by actual. A forecast of 1,000 against an actual of 920 is an 8.7 percent overforecast, not 8 percent.",
-      "Mean absolute percent error (MAPE) averages the absolute percent errors and measures typical miss size. Mean percent error keeps the signs and measures bias: a forecaster can average near zero bias with huge offsetting misses, or carry a small consistent bias with tiny misses. The two numbers together describe a forecaster; either alone misleads.",
+      "Mean absolute percent error (MAPE) averages the absolute percent errors and measures typical miss size. Mean signed error keeps the signs and measures bias: a forecaster can average near zero bias with huge offsetting misses, or carry a small consistent bias with tiny misses. The two numbers together describe a forecaster; either alone misleads.",
       "Bias is fixable in a way randomness is not. A forecaster who runs 3 percent high on average gets a standing correction, and the correction is documented in the model, not applied silently.",
       "Seasonality is predictable error. A business with a December peak forecast flat across months will miss in a pattern, high some months and low others, and the pattern itself is the fix: seasonal indices per month.",
-      "Forecast quality decays with horizon. A one year driver forecast is an estimate; a five year one is a story with numbers. Label long range outputs accordingly."
+      "Forecast quality decays with horizon. A one year driver forecast is an estimate; a five year one is a story with numbers. Label long range outputs accordingly.",
+      "Keep score on your own forecasts, in writing, where everyone can see. Amateurs defend their forecasts; professionals publish their own MAPE and bias. A forecaster who publishes their scorecard is one whose next number you can trust, because you know exactly how it tends to be wrong, and a known error is halfway to a corrected one. Keep the scorecard with the model, always."
     ],
     "keyTerms": [
       {
@@ -316,7 +325,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Forecast horizon",
-        "definition": "how far into the future a forecast reaches."
+        "definition": "how far into the future a forecast reaches. (Extra reading beyond the video: the video teaches that forecast quality decays with distance without using this term.)"
       },
       {
         "term": "Tracking signal",
@@ -336,8 +345,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "A single forecast pretends to know the future. Scenario analysis replaces the pretense with a small set of coherent futures: a base case (most likely), a bull case (drivers break favorably), and a bear case (drivers break badly), each moving several drivers together in a story that could actually happen.",
-      "Scenarios are stories with numbers, and the drivers must move consistently. In a recession scenario, volume falls, pricing weakens, and customers pay slower (DSO rises) together. Moving one driver down and leaving its partners untouched builds a future that cannot occur.",
-      "Sensitivity analysis is the narrower tool: move one assumption at a time and record how much the output moves. It ranks assumptions by power. The assumption that swings operating income by $80,000 per point deserves research; the one that swings it by $800 deserves a shrug.",
+      "Scenarios are stories with numbers, and the drivers must move consistently. In a recession scenario, volume falls, pricing weakens, and customers pay slower together. Moving one driver down and leaving its partners untouched builds a future that cannot occur.",
+      "Each case has a job. The base case gets the budget, because it is the most likely future. The bear case is the survival test: read it asking whether the company lives through it, and if it shows cash going negative, the plan needs a cushion, a credit line, or costs that can flex, arranged now, while arranging them is cheap. The bull case tells you what success would demand: the warehouse space and hiring it requires, met in a spreadsheet instead of in a stockout.",
+      "Sensitivity analysis is the narrower tool: move one assumption at a time and record how much the output moves. It ranks assumptions by power. The assumption that swings operating income the most per point deserves research; the one that swings it by $800 deserves a shrug.",
       "A data table automates sensitivity across one or two variables at once, laying out outputs in a grid: operating income at every combination of price and volume, for example.",
       "Operating leverage is why scenarios bite. Costs that stay fixed while revenue falls turn a 10 percent revenue miss into a far larger profit miss, and the bear case exists to show that arithmetic before reality does."
     ],
@@ -383,7 +393,7 @@ export const LESSONS: Lesson[] = [
       "The bridge is free cash flow: operating cash flow minus capex, roughly the cash the business generates after maintaining itself. The model's own schedules produce it directly, which is the payoff for integrating the statements.",
       "A simple discounted cash flow read: discount forecast free cash flows at a required return, add a terminal value for the years beyond the forecast, and the sum is an estimate of enterprise value. The mechanics reuse Foundations' present value tools; the judgment is all in the discount rate and the terminal assumptions.",
       "Terminal value dominates. In most DCF reads, the value assigned to everything after the forecast period is more than half the total. A small change in terminal growth moves the answer more than a year of forecast detail, which is why terminal assumptions get challenged first.",
-      "Cross-check with a multiple. Compare the model's implied value against what similar companies trade for per dollar of earnings or revenue. A model that values a business at three times every comparable is not automatically wrong, but it owes an explanation, and the explanation is usually an assumption.",
+      "Cross-check with a multiple. Compare the model's implied value against what similar companies trade for per dollar of earnings or revenue. A model that values a business at three times every comparable is not automatically wrong, but it owes an explanation, and the explanation is usually an assumption. A decision made from a model should be able to say what would have to be true for the answer to flip, because that sentence is where the real discussion starts.",
       "Models fail in known ways: garbage inputs stated precisely, margin expansion without a cause, terminal growth above the growth of the economy itself, and checks never run. The final professional habit is a written list of the three assumptions your answer depends on most, attached to every model you hand over."
     ],
     "keyTerms": [
@@ -405,11 +415,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Implied multiple",
-        "definition": "the ratio a model's valuation produces when divided by a current earnings or revenue figure, used for cross-checking."
+        "definition": "the ratio a model's valuation produces when divided by a current earnings or revenue figure, used for cross-checking. (Extra reading beyond the video: the video teaches the cross-check move without using this label.)"
       },
       {
         "term": "Sanity check",
-        "definition": "an independent rough calculation or comparison used to test whether a model's output is plausible."
+        "definition": "an independent rough calculation or comparison used to test whether a model's output is plausible. (Extra reading beyond the video: the video teaches the habit without using this phrase.)"
       }
     ],
     "anchorExample": "A model forecasts free cash flow of $300,000, $340,000, and $380,000 over the next three years. The required return is 10 percent and perpetual growth after year 3 is 3 percent. Terminal value at the end of year 3: 380,000 x 1.03 / (0.10 minus 0.03) = 391,400 / 0.07 = $5,591,429. Present values: 300,000 / 1.10 = 272,727. 340,000 / 1.21 = 280,992. 380,000 / 1.331 = 285,499. Terminal value: 5,591,429 / 1.331 = 4,200,924. Enterprise value: 272,727 plus 280,992 plus 285,499 plus 4,200,924 = about $5,040,000. The cross-check writes itself: $4.2 million of the $5.0 million total, about 83 percent, sits in the terminal value. Anyone challenging this valuation should start with the 3 percent perpetual growth and the 10 percent discount rate, not with year 2's forecast.",
