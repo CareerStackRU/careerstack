@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import AssessmentGate from "@/components/AssessmentGate";
 import { getCertification } from "@/data/catalog";
+import { getCertContent } from "@/data/cert-content";
 import { FOUNDATIONS_SLUG } from "@/lib/cert";
 
 /**
@@ -46,6 +47,7 @@ async function FinalContent({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  if (slug !== FOUNDATIONS_SLUG) notFound();
-  return <AssessmentGate slug={slug} assessmentId="final" />;
+  const content = getCertContent(slug);
+  if (slug !== FOUNDATIONS_SLUG || !content) notFound();
+  return <AssessmentGate slug={slug} assessmentId="final" content={content} />;
 }

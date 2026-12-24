@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import AssessmentGate from "@/components/AssessmentGate";
 import { getCertification } from "@/data/catalog";
+import { getCertContent } from "@/data/cert-content";
 import { FOUNDATIONS_SLUG } from "@/lib/cert";
 
 /**
@@ -47,6 +48,10 @@ async function QuizContent({
   params: Promise<{ slug: string; q: string }>;
 }) {
   const { slug, q } = await params;
-  if (slug !== FOUNDATIONS_SLUG || !["1", "2", "3"].includes(q)) notFound();
-  return <AssessmentGate slug={slug} assessmentId={`quiz-${q}`} />;
+  const content = getCertContent(slug);
+  if (slug !== FOUNDATIONS_SLUG || !content || !["1", "2", "3"].includes(q))
+    notFound();
+  return (
+    <AssessmentGate slug={slug} assessmentId={`quiz-${q}`} content={content} />
+  );
 }

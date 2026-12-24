@@ -1,7 +1,14 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CatalogDetail from "@/components/CatalogDetail";
+import {
+  CertHomeHeader,
+  CertHomeLive,
+  CertHomeMapFallback,
+} from "@/components/CertHome";
 import { getMajorCertification, majorCatalogs } from "@/data/majors";
+import { getCertContent } from "@/data/cert-content";
 
 const MAJOR = majorCatalogs.accounting;
 
@@ -27,6 +34,29 @@ export default async function AccountingCertificationPage({
   const { slug } = await params;
   const certification = getMajorCertification("accounting", slug);
   if (!certification) notFound();
+
+  // Certs with the full learning experience built get the progress
+  // map as their home, same as Supply Chain Foundations.
+  const content = getCertContent(slug);
+  if (content) {
+    return (
+      <div className="mx-auto w-full max-w-4xl px-4 py-14 sm:px-6">
+        <CertHomeHeader
+          item={certification}
+          backHref="/accounting#certifications"
+          backLabel="Back to the Accounting hub"
+        />
+        <Suspense fallback={<CertHomeMapFallback />}>
+          <CertHomeLive
+            slug={slug}
+            content={content}
+            certTitle={certification.title}
+          />
+        </Suspense>
+      </div>
+    );
+  }
+
   return (
     <CatalogDetail
       item={certification}
