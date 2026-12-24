@@ -16,9 +16,10 @@ export const LESSONS: Lesson[] = [
       "Security analysis is the disciplined process of turning financial statements and business facts into an investment view: what is this company worth, and what could make that view wrong.",
       "Two starting directions. Top down starts with the economy and the industry, then picks companies. Bottom up starts with the company itself, its statements and competitive position, and checks the industry after. Most student work is bottom up, because the statements are what you can actually read.",
       "The analyst's checklist runs in a fixed order: growth (is revenue growing, and from volume, price, or acquisitions), profitability (margins and return on equity), cash quality (does profit turn into cash), and balance sheet strength (can the company survive a bad year).",
+      "The raw material is the company's own filings: the annual report, the quarterly updates, and the notes behind the numbers, where management explains its choices and lists its risks in its own words. Professionals read those notes as carefully as the statements themselves, because that is where the fine print lives: how revenue was counted, what the debt promises, which customer matters most.",
       "Free cash flow is operating cash flow minus capital expenditures: the cash the business generates after maintaining and growing its asset base. It is the raw material of valuation in Video 2.",
       "Cash conversion compares free cash flow with net income. Persistently converting less than half of profit into free cash flow is a classic earnings quality warning, because profit is an accrual estimate while cash is a fact.",
-      "A moat is a durable competitive advantage (brand, switching costs, network effects, cost leadership, patents) that lets a company earn above average returns for years. Analysis asks whether returns are high, and then whether the moat can defend them.",
+      "A moat is a durable competitive advantage (brand, switching costs, network effects) that lets a company earn above average returns for years. Analysis asks whether returns are high, and then whether the moat can defend them. (Extra reading: cost leadership and patents are two further moat types the video does not name.)",
       "Every view needs its bear case stated in advance: the two or three facts that, if they changed, would kill the thesis. An analyst who cannot name what would change their mind is not analyzing, they are cheering."
     ],
     "keyTerms": [
@@ -27,7 +28,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the process of evaluating a company or bond to form a view on its value and risk."
       },
       {
-        "term": "Fundamental analysis",
+        "term": "Fundamental analysis (extra reading, not covered in this video)",
         "definition": "analysis built on financial statements and business fundamentals rather than price charts."
       },
       {
@@ -47,7 +48,7 @@ export const LESSONS: Lesson[] = [
         "definition": "a durable competitive advantage that protects a company's profits from competitors."
       },
       {
-        "term": "Thesis",
+        "term": "Thesis (extra reading, not covered in this video)",
         "definition": "the analyst's stated reason a security is mispriced, including what evidence would disprove it."
       }
     ],
@@ -97,7 +98,7 @@ export const LESSONS: Lesson[] = [
         "definition": "rerunning a model across a range of assumptions to see how much the answer moves."
       },
       {
-        "term": "Margin of safety",
+        "term": "Margin of safety (extra reading, not covered in this video)",
         "definition": "the gap a buyer demands between estimated value and price, as protection against being wrong."
       }
     ],
@@ -119,7 +120,8 @@ export const LESSONS: Lesson[] = [
       "Bonds with lower coupons and longer maturities have higher duration. A zero coupon bond's Macaulay duration equals its maturity, the maximum for its term, because every dollar arrives at the end.",
       "Credit risk is the risk the issuer misses a payment. The market prices it as a credit spread: the extra yield over a government bond of the same maturity. Spreads widen when investors fear defaults and narrow when they feel safe, so a spread is a live fear gauge.",
       "Ratings agencies grade credit risk (investment grade versus high yield, informally called junk), but ratings lag markets. The spread usually moves first.",
-      "A bond portfolio's risk is summarized by its average duration and its average spread, the two numbers a fixed income analyst checks every morning."
+      "Investors read the yield curve before they position anything. When the curve is steep, long bonds pay much more than short ones, because long bonds carry the high duration that punishes holders when rates rise. When the curve flattens or inverts, the market is saying something about where it thinks rates and the economy go next. Either way, the longer your money is committed, the more its value bends with every rate move, and duration is the number that measures the bend before it happens.",
+      "Extra reading (not covered in this video): a bond portfolio's risk is summarized by its average duration and its average spread, the two numbers a fixed income analyst checks every morning."
     ],
     "keyTerms": [
       {
@@ -140,11 +142,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Basis point",
-        "definition": "one hundredth of a percentage point; 100 basis points = 1 percent."
+        "definition": "one hundredth of a percentage point; 100 basis points = 1 percent. (Extra reading: the video uses basis points without stopping to define them.)"
       },
       {
         "term": "Investment grade / high yield",
-        "definition": "rating categories above and below the BBB minus / Baa3 line."
+        "definition": "rating categories above and below the line between them. (Extra reading: agencies draw that line at BBB minus / Baa3; the video does not name the threshold.)"
       },
       {
         "term": "Yield curve",
@@ -177,7 +179,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the set of portfolios offering the most expected return for each level of risk."
       },
       {
-        "term": "Market portfolio",
+        "term": "Market portfolio (extra reading, not covered in this video)",
         "definition": "the portfolio of all risky assets, in practice approximated by a broad market index."
       },
       {
@@ -193,11 +195,11 @@ export const LESSONS: Lesson[] = [
         "definition": "the expected return of the market minus the risk free rate."
       },
       {
-        "term": "Alpha (preview)",
+        "term": "Alpha (preview, extra reading, not covered in this video)",
         "definition": "return earned beyond what CAPM predicts for the risk taken; measured properly in Video 8."
       },
       {
-        "term": "Security market line",
+        "term": "Security market line (extra reading, not covered in this video)",
         "definition": "the graph of CAPM, expected return plotted against beta for every asset."
       }
     ],
@@ -214,7 +216,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Asset allocation is where portfolio theory meets an actual person: choosing target weights for asset classes (stocks, bonds, cash, and beyond) from the investor's goals, time horizon, and ability and willingness to bear risk.",
-      "Ability to bear risk is arithmetic: horizon length, income stability, and how soon the money is needed. Willingness is psychology: the drawdown the investor can watch without panicking and selling at the bottom. The binding constraint is whichever is lower, and it is usually willingness.",
+      "Ability to bear risk is arithmetic: time until the money is needed, income stability, and the size of the investor's cushion. Willingness is psychology: the drawdown the investor can watch without panicking and selling at the bottom. The binding constraint is whichever is lower, and it is usually willingness. The willingness test is one blunt question: if this portfolio fell twenty percent in a year, what would you actually do?",
       "The decisions get written down in an investment policy statement (IPS): goals, target allocation, allowed ranges, and the rebalancing rule. The IPS exists so that decisions in a panic were already made in a calm room.",
       "Strategic allocation is the long run target. Tactical allocation is a deliberate, bounded, temporary tilt away from it based on a market view. Tactical moves are where most investors quietly underperform, because each tilt is a forecast, and forecasts are usually wrong.",
       "Time horizon drives the stock and bond mix more than age formulas do. Money needed in 2 years cannot ride out a stock market drawdown; money not needed for 30 years is hurt more by inflation and low returns than by volatility.",
@@ -267,6 +269,7 @@ export const LESSONS: Lesson[] = [
       "Hedging means taking a position that loses when your main position gains and gains when it loses, on purpose. A perfect hedge cancels both the loss and the gain; real hedges are partial, temporary, and chosen for the risks that would actually hurt.",
       "A futures contract obligates both sides to trade at a set price on a future date, is standardized and exchange traded, and settles gains and losses daily. An airline locking in fuel prices and a fund manager shorting index futures against a stock portfolio are running the same play: fixing a price today for a risk they cannot afford to float.",
       "An option is a right, not an obligation. A call is the right to buy at the strike price; a put is the right to sell at the strike price. The buyer pays a premium for that right. A put on a stock you own is portfolio insurance: it costs money every year and pays off exactly on the worst days.",
+      "Two practical details separate real hedges from textbook ones. Futures settle daily, which means a hedge that is right over a year can still demand cash along the way when the market moves against it first. A hedger without a cash reserve can be forced out of a correct hedge at the worst moment, so liquidity is part of the hedge, not an afterthought. And every hedge has a cost beyond its price: the basis, the small gap between the thing you own and the thing the contract tracks. An index future hedges the market's moves, not your specific stocks' moves, and the difference shows up exactly when markets get strange. Knowing what your hedge does not cover is as much the skill as knowing what it does.",
       "The premium is the price of certainty. Hedging never creates value from nothing; it trades away upside to cut downside, or pays a steady small cost to remove a rare large one. Deciding which risks to keep is the actual skill.",
       "Derivatives cut both ways because of leverage: a small premium or margin controls a large exposure, so a hedge sized wrong, or a position taken to speculate, can lose more than the original risk. Every famous derivatives disaster is a hedging tool used as a bet.",
       "Risk management also includes non derivative tools: position sizing, diversification, liquidity reserves, and simply owing less. The cheapest hedge is often a smaller position."
@@ -299,6 +302,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Leverage",
         "definition": "controlling a large exposure with a small amount of committed cash, magnifying gains and losses alike."
+      },
+      {
+        "term": "Basis",
+        "definition": "the small gap between the thing you own and the thing a hedge contract tracks; the part of a move the hedge does not cover."
       }
     ],
     "anchorExample": "You own 1,000 shares of an invented stock at $50, a $50,000 position. You buy put options with a $45 strike for a premium of $2 per share, costing 1,000 x 2 = $2,000. The stock falls to $38. Unhedged loss: (50 minus 38) x 1,000 = $12,000. The puts pay (45 minus 38) = 7 per share, minus the 2 premium = 5 per share net, or $5,000. Hedged loss: 12,000 minus 5,000 = $7,000. The floor worked: below the $45 strike, every further dollar of fall is covered. The stock instead rises to $58. The puts expire worthless. Gain: (58 minus 50) x 1,000 = $8,000, minus the $2,000 premium = $6,000 net. The insurance cost 2,000 of upside. Same position, two outcomes: the hedge did not make money, it bought a smaller range of outcomes for a known price. That trade, not profit, is what risk management sells. Futures version, for scale: a $2,000,000 stock portfolio with a beta of 1.0 can be hedged with index futures worth $100,000 per contract by shorting 2,000,000 / 100,000 = 20 contracts, offsetting market wide moves while the hedge is on.",
@@ -320,6 +327,7 @@ export const LESSONS: Lesson[] = [
       "Herding is buying because others are buying and selling because others are selling. It inflates bubbles and deepens crashes, and it feels like safety from the inside, which is exactly why it is dangerous.",
       "Anchoring ties decisions to an irrelevant number, usually the price paid. A stock does not know what you paid for it; judging it against your purchase price instead of its current value is letting a sunk cost run the analysis.",
       "Recency bias treats the recent past as the permanent future: after three good years, investors project good years forever and buy risk at its peak price.",
+      "None of these biases feels like a mistake from the inside. Herding feels like prudence, anchoring feels like patience, overconfidence feels like skill, and holding a loser feels like loyalty. That is why information alone does not fix them: the bias is the emotional price tag attached to acting against the crowd, against your own purchase price, against your own story about yourself. The professionals who survive longest are not the ones who feel these pulls least; they are the ones who built systems that assume the pulls are coming.",
       "The defenses are structural, not motivational: written rules made in advance (the IPS from Video 5), automatic contributions, rebalancing bands, and judging decisions by the quality of the process rather than by the last outcome."
     ],
     "keyTerms": [
@@ -336,7 +344,7 @@ export const LESSONS: Lesson[] = [
         "definition": "selling winners too early and holding losers too long."
       },
       {
-        "term": "Overconfidence bias",
+        "term": "Overconfidence",
         "definition": "overestimating the accuracy of one's own forecasts, leading to excess trading."
       },
       {
@@ -368,6 +376,7 @@ export const LESSONS: Lesson[] = [
       "The benchmark is the passive alternative: an index matching the portfolio's asset mix. A large cap stock fund is judged against a large cap index, not against cash and not against a bond index it could never resemble. An unfair benchmark manufactures fake skill and hides real skill.",
       "Risk adjusted measures refine the Sharpe ratio from Foundations. Sharpe divides excess return by total risk (standard deviation). Treynor divides excess return by beta, the market risk only, which suits a portfolio that is one piece of a larger plan. Jensen's alpha is the return left over after CAPM takes its share: positive alpha means the portfolio beat what its market risk alone would predict.",
       "Attribution analysis splits an active result into its causes. The allocation effect rewards or blames the decision to overweight or underweight asset classes versus the benchmark. The selection effect measures picking better or worse securities inside each class. A manager can be right on allocation and wrong on selection in the same year, and the fix for each is different.",
+      "One measurement trap: whose return are we quoting? When money moves in and out of a portfolio during the year, the return of the investments and the return the investor personally experienced can part ways. A manager is judged on the return of the strategy itself, with the timing of outside cash flows stripped out, because the manager does not control when clients add or withdraw money. The investor's own experience is shaped by exactly that timing: money added just before a fall earns a worse personal result than the strategy delivered. Both numbers are honest; they answer different questions, and mixing them up starts arguments that neither side deserves.",
       "One year proves almost nothing. Returns are noisy, and a lucky coin flipper looks like a genius for a year. Serious evaluation uses many years, checks whether the process stayed consistent, and asks whether the result survived fees.",
       "The industry answer to cherry picked performance claims is the GIPS standards, global rules for how firms calculate and present performance, the standards the professional CIPM designation is built on. Students do not need the rulebook; they need the instinct behind it: comparable, honest, fully disclosed numbers."
     ],
@@ -390,7 +399,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Attribution",
-        "definition": "splitting an active return into allocation, selection, and interaction effects."
+        "definition": "splitting an active return into allocation and selection effects. (Extra reading: professionals also name an interaction effect, the leftover when allocation and selection moves combine; the video does not use it.)"
       },
       {
         "term": "Allocation effect",
@@ -419,8 +428,8 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "The capstone runs the whole certificate on one model portfolio, in the order a professional review actually happens: restate the mandate, measure performance, check risk, measure drift, decide the trades, write the verdict.",
       "Step one, the mandate: the review is judged against the IPS, not against the year's best performing asset. A portfolio that was supposed to be 60/35/5 and made money acting like 80/20 failed its job while succeeding by accident.",
-      "Step two, performance: total return, then the benchmark blended to the same target mix, then the gap. Attribute the gap with Video 8's tools: how much came from asset class returns, how much from weighting, and whether risk adjusted measures improved or slipped.",
-      "Step three, the risk check: current beta or volatility versus the level the plan assumed, concentration in any single holding or employer, liquidity (how much could be raised in cash within days), and whether any position exists that no one can still explain.",
+      "Step two, performance: total return, then the benchmark blended to the same target mix, then the gap. Explain the gap at headline level, naming its main cause in one line, as the worked example does: its stocks outran the index. The full allocation and selection split from Video 8 is the deeper tool; a routine review names the main cause and moves on.",
+      "Step three, the risk check: current volatility versus the level the plan assumed (extra reading: beta can serve as the risk measure instead; the video uses volatility), concentration in any single holding or employer, liquidity (how much could be raised in cash within days), and whether any position exists that no one can still explain.",
       "Step four, drift and rebalancing: compare current weights with target weights and the IPS bands. Drift inside the band is monitored; drift outside it is traded back, with the exact trades computed, as in Video 5.",
       "Step five, the verdict: a short written statement a client could read: what the portfolio did, why, what changes and why, and what gets watched next. Writing the verdict is the skill. Every prior video exists so this paragraph can be honest and specific.",
       "The review also names what not to do: no chasing the year's winning asset class, no firing a sound strategy for one bad quarter, and no trade whose only justification is that something must be done."
@@ -429,6 +438,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Portfolio review",
         "definition": "the periodic, structured check of a portfolio against its mandate, benchmark, risk limits, and targets."
+      },
+      {
+        "term": "Investment policy statement (IPS)",
+        "definition": "the written document from Video 5 fixing a portfolio's goals, target allocation, allowed ranges, and rebalancing rule; the mandate a review is judged against."
       },
       {
         "term": "Blended benchmark",
