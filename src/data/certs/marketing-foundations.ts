@@ -181,9 +181,10 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Each channel earns attention a different way. Search captures existing demand (people already looking). Social interrupts and discovers. Email speaks to people who opted in. Content earns visits by being useful or interesting before any pitch.",
       "Intent is the key sorting variable. A search for \"buy running shoes size 10\" is a person mid-decision; a social impression is a person mid-scroll. Budgets should respect that difference.",
-      "Paid media rents attention and stops the day spending stops. Owned media (site, email list, content library) compounds and survives budget cuts.",
-      "Click-through rate (CTR) measures how well an ad or listing matches the search or feed it appears in: clicks divided by impressions.",
-      "Cost per click (CPC) converts budget into traffic: clicks equal budget divided by CPC. Cheap clicks on the wrong intent are expensive."
+      "The four channels are four jobs, not four rivals. Search works on intent: it harvests demand that already exists and cannot create demand that does not. Social works by interruption: it puts a new idea in front of people who were not looking, so it discovers rather than closes. Email works on permission: every address belongs to someone who said \"send me this,\" which is why a small warm list can outperform a big rented audience. Content works by compounding: a useful guide keeps answering questions and attracting customers for years, and it feeds the other three channels.",
+      "Own what you can, rent what you must, and never depend on a single rented channel. The email list is the only audience you truly own, an asset on the balance sheet, because you can reach it without renting anyone's platform. Search demand is perishable: if people are already searching, fund search first, build the list from the first customer, create content steadily, and use social to learn before renting reach.",
+      "Extra reading beyond the video: marketers often label the rented side \"paid media\" and the owned side \"owned media,\" and say paid attention stops the day spending stops while owned attention compounds and survives budget cuts. The video teaches the same principle in plain words (\"own what you can, rent what you must\") inside the four-jobs frame, without using those labels.",
+      "Extra reading beyond the video: the metric vocabulary. Click-through rate (CTR) measures how well an ad or listing matches the search or feed it appears in: clicks divided by impressions. Cost per click (CPC) converts budget into traffic: clicks equal budget divided by CPC, and cheap clicks on the wrong intent are expensive. The video uses the raw ingredients (impressions, click shares, a total ad cost) but never names or computes CTR or CPC."
     ],
     "keyTerms": [
       {
@@ -191,31 +192,31 @@ export const LESSONS: Lesson[] = [
         "definition": "one display of an ad or listing."
       },
       {
+        "term": "Intent",
+        "definition": "how close a person is to taking the action you want, inferred from what they are doing."
+      },
+      {
         "term": "Click-through rate (CTR)",
-        "definition": "clicks divided by impressions, stated as a percent."
+        "definition": "(extra reading: not named in this video) clicks divided by impressions, stated as a percent."
       },
       {
         "term": "Cost per click (CPC)",
-        "definition": "the average amount paid for one click in paid media."
+        "definition": "(extra reading: not named in this video) the average amount paid for one click in paid media."
       },
       {
         "term": "Organic traffic",
-        "definition": "visits earned without paying for the placement, mainly from search results and shares."
+        "definition": "(extra reading: not named in this video) visits earned without paying for the placement, mainly from search results and shares."
       },
       {
         "term": "Owned media",
-        "definition": "channels you control, such as your site, blog, and email list."
-      },
-      {
-        "term": "Intent",
-        "definition": "how close a person is to taking the action you want, inferred from what they are doing."
+        "definition": "(extra reading: not named in this video; the video says \"own what you can\" in plain words) channels you control, such as your site, blog, and email list."
       }
     ],
-    "anchorExample": "A search ad is shown 120,000 times in a month (impressions) and earns a CTR of 1.5 percent. Clicks: 120,000 x 0.015 = 1,800 clicks. At an average CPC of $1.20, the month costs 1,800 x $1.20 = $2,160. Lesson: CTR tells you the ad matches the query. CPC tells you what the market charges for that click. Neither tells you whether the click was worth it. That is Video 7's job.",
+    "anchorExample": "Search column. A search ad campaign gets 10,000 impressions. Four percent of viewers click: 10,000 x 0.04 = 400 visits. Three percent of those visitors buy: 400 x 0.03 = 12 sales. At $50 per sale, revenue is 12 x $50 = $600. The ads cost $480, so the campaign nets $600 minus $480 = $120. Email column. The same business sends one email to its list of 2,000 subscribers. Twenty-five percent open it: 2,000 x 0.25 = 500 opens. Five percent of openers click through: 500 x 0.05 = 25 visits. These visitors are warmer, so 20 percent buy: 25 x 0.20 = 5 sales. Revenue is 5 x $50 = $250, and the send cost almost nothing. Lesson: search made more total revenue; email made more profit per dollar spent and needed no ad budget at all. Neither channel won. They did different jobs, at different costs, and a professional reads them that way. Separate practice example (extra reading: it works CTR and CPC, which the video does not name): a search ad is shown 120,000 times in a month (impressions) and earns a CTR of 1.5 percent. Clicks: 120,000 x 0.015 = 1,800 clicks. At an average CPC of $1.20, the month costs 1,800 x $1.20 = $2,160. Note: this example stops at the cost of the clicks and never reaches a sale, revenue, or outcome. The video's comparison is the one that follows the money all the way to revenue and net.",
     "walkAway": [
       "Match the channel to the intent. Search for people already looking, social for people who might care, email for people who already raised a hand.",
-      "Paid attention is rented. Owned attention is an asset. A healthy plan builds the second while renting the first.",
-      "CTR and CPC describe the click, never the outcome. Judge channels on what clicks turn into."
+      "Own what you can, rent what you must. Build the audience you own, starting with the email list from the first customer, while renting the rest, and never depend on a single rented channel.",
+      "Judge channels on what the steps turn into, and this video already does it: search turned 10,000 impressions into 12 sales, $600 of revenue, and a $120 net; email turned 2,000 subscribers into 5 sales and $250 of revenue at almost no cost. Different jobs, different costs, no winner."
     ]
   },
   {
