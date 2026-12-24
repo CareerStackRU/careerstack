@@ -71,7 +71,7 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
         "definition": "demand arrives and there is no inventory to fill it."
       }
     ],
-    "anchorExample": "End customer demand rises 5 percent. The retailer, forecasting from sales plus a safety margin, raises its orders 10 percent. The distributor sees only the retailer's orders and raises its own 20 percent. The factory sees a 40 percent jump and schedules overtime for demand that never existed at the shelf. Nothing about the product changed; the information degraded at every tier.",
+    "anchorExample": "In a normal week, customers buy 100 units. One week they buy 110, a rise of just 10 percent, ten extra units. The retailer never wants an empty shelf, so instead of ordering 110, it orders 125, adding a little safety on top. The distributor sees orders jump from 100 to 125, a 25 percent rise, and orders 160 from the manufacturer, adding its own safety. The manufacturer sees orders climbing toward 160 and orders material for 210 units, because running out of material shuts down the whole plant. The component supplier, at the far end, gets demand signals pointing past 250 units, all because customers bought ten extra units one time. True demand barely moved; every tier forecast from the orders it saw and added its own margin, so the swing grew at every tier.",
     "walkAway": [
       "Draw any product's chain: tiers, the three flows, and where lead time hides.",
       "Information is a flow, and its failure causes physical problems downstream and upstream.",
