@@ -732,11 +732,11 @@ const accountingProjects: CatalogItem[] = [
     badge: "Real dataset",
     icon: <ClipboardListIcon className={iconClass} />,
     overview:
-      "Not a school report, a workpaper. Costco's working capital story is unusual and very teachable: huge merchandise inventories, large accounts payable, and membership fees collected before the service is delivered. In this project you reconcile net income to operating cash flow by the indirect method and agree every line to Costco's filing, build lead schedules for inventories, accounts payable, and deferred membership income, log every year-over-year move above your investigation threshold with its documented explanation from the filing, and finish with an internal controls memo over the procure-to-pay cycle.",
+      "Not a school report, a workpaper. Costco's working capital story is unusual and very teachable: huge merchandise inventories, large accounts payable, and membership fees collected before the service is delivered. In this project you reconcile net income to operating cash flow by the indirect method and agree every line to Costco's filing, build lead schedules for inventories, accounts payable, and deferred membership fees, log every year-over-year move above your investigation threshold with its documented explanation from the filing, and finish with an internal controls memo over the procure-to-pay cycle.",
     highlights: [
       "Follow the demo video: set up the workpaper with tickmark references to the filing",
       "Reconcile net income to operating cash flow, indirect method, agreed line by line",
-      "Build lead schedules for inventories, accounts payable, and deferred membership income",
+      "Build lead schedules for inventories, accounts payable, and deferred membership fees",
       "Set an investigation threshold and document every exception from the filing's own notes",
       "Your turn: write the procure-to-pay controls memo, naming what breaks if each control is missing",
     ],
@@ -1410,7 +1410,7 @@ const managementProjects: CatalogItem[] = [
     badge: "Real dataset",
     icon: <BriefcaseIcon className={iconClass} />,
     overview:
-      "Since 2020 the SEC has required public companies to describe their workforce in the annual 10-K, and Walmart's disclosures are unusually complete: total headcount, US vs. international, hourly share, full-time share. In this project you pull the human capital section from six or more years of Walmart 10-Ks on EDGAR, extract the figures into one clean Excel table, compute revenue per associate from the same filings, and chart the trend. The headline finding teaches the core skill: the international headcount drop is divestitures (the Asda and Seiyu sales), not layoffs, and your one-page memo has to prove that from the filings.",
+      "Since 2020 the SEC has required public companies to describe their workforce in the annual 10-K, and Walmart's disclosures are unusually complete: total headcount, US vs. international, hourly share, full-time share. In this project you pull the human capital section from six years of Walmart 10-Ks on EDGAR, extract the figures into one clean Excel table, compute revenue per associate from the same filings, and chart the trend. The headline finding teaches the core skill: the international headcount drop is divestitures (the Asda and Seiyu sales), not layoffs, and your one-page memo has to prove that from the filings.",
     highlights: [
       "Follow the demo video: find the human capital section in Walmart's 10-K on EDGAR",
       "Extract six years of headcount, US vs. international, hourly and full-time shares",
