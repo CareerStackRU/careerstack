@@ -1,17 +1,13 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
-import {
-  CERT_STEPS,
-  FOUNDATIONS_SLUG,
-  isStepUnlocked,
-} from "@/lib/cert";
+import { buildCertSteps, isStepUnlocked } from "@/lib/cert";
 import {
   fetchStepProgress,
   markCertCompleted,
   markCertStarted,
 } from "@/lib/cert-server";
-import { getAssessment } from "@/data/foundations-content";
-import { FOUNDATIONS_KEY } from "@/data/foundations-key";
+import { getCertAssessment, getCertContent } from "@/data/cert-content";
+import { getCertKey } from "@/data/cert-keys";
 
 /**
  * Grades a quiz or final attempt on the server. The answer key lives
@@ -40,15 +36,20 @@ export async function POST(request: Request) {
   const certSlug = body?.certSlug;
   const assessmentKey = body?.assessmentKey;
   const answers = body?.answers;
+  const content =
+    typeof certSlug === "string" ? getCertContent(certSlug) : undefined;
+  const key = typeof certSlug === "string" ? getCertKey(certSlug) : undefined;
   if (
-    certSlug !== FOUNDATIONS_SLUG ||
+    !content ||
+    !key ||
     typeof assessmentKey !== "string" ||
     !Array.isArray(answers)
   ) {
     return NextResponse.json({ error: "bad_request" }, { status: 400 });
   }
-  const assessment = getAssessment(assessmentKey);
-  const step = CERT_STEPS.find((s) => s.key === assessmentKey);
+  const certSteps = buildCertSteps(content.lessons);
+  const assessment = getCertAssessment(content, assessmentKey);
+  const step = certSteps.find((s) => s.key === assessmentKey);
   if (!assessment || !step || step.kind === "video") {
     return NextResponse.json({ error: "unknown_assessment" }, { status: 400 });
   }
@@ -62,7 +63,7 @@ export async function POST(request: Request) {
   }
 
   const progress = await fetchStepProgress(supabase, user.id, certSlug);
-  if (!isStepUnlocked(step, progress)) {
+  if (!isStepUnlocked(certSteps, step, progress)) {
     return NextResponse.json({ error: "locked" }, { status: 403 });
   }
 
@@ -92,16 +93,16 @@ export async function POST(request: Request) {
 
   let correct = 0;
   const results = assessment.questions.map((q, i) => {
-    const key = FOUNDATIONS_KEY[q.id];
+    const qKey = key[q.id];
     const chosen = answers[i] as number | null;
-    const isCorrect = chosen === key.answer;
+    const isCorrect = chosen === qKey.answer;
     if (isCorrect) correct += 1;
     return {
       questionId: q.id,
       chosen,
-      correctIndex: key.answer,
+      correctIndex: qKey.answer,
       correct: isCorrect,
-      explanation: key.explanation,
+      explanation: qKey.explanation,
     };
   });
   const total = assessment.questions.length;

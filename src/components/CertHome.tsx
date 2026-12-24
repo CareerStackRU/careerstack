@@ -8,13 +8,14 @@ import { getCurrentUser, twofaGate } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import {
-  CERT_STEPS,
+  buildCertSteps,
   certIsComplete,
   computeStepViews,
   stepHref,
   type StepProgress,
 } from "@/lib/cert";
 import { fetchStepProgress } from "@/lib/cert-server";
+import type { CertContent } from "@/data/cert-content";
 
 /**
  * The certification home: the progress map is the page. The header
@@ -23,15 +24,23 @@ import { fetchStepProgress } from "@/lib/cert-server";
  * CertHomeLive below, streamed in behind a Suspense boundary.
  */
 
-export function CertHomeHeader({ item }: { item: CatalogItem }) {
+export function CertHomeHeader({
+  item,
+  backHref = "/supply-chain#certifications",
+  backLabel = "Back to the Supply Chain hub",
+}: {
+  item: CatalogItem;
+  backHref?: string;
+  backLabel?: string;
+}) {
   return (
     <div>
       <nav aria-label="Breadcrumb">
         <Link
-          href="/supply-chain#certifications"
+          href={backHref}
           className="text-sm font-semibold text-cs-blue hover:text-cs-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
         >
-          ← Back to the Supply Chain hub
+          ← {backLabel}
         </Link>
       </nav>
       <div className="mt-6 flex flex-col gap-5 sm:flex-row sm:items-start">
@@ -87,7 +96,15 @@ export function CertHomeHeader({ item }: { item: CatalogItem }) {
   );
 }
 
-export async function CertHomeLive({ slug }: { slug: string }) {
+export async function CertHomeLive({
+  slug,
+  content,
+  certTitle,
+}: {
+  slug: string;
+  content: CertContent;
+  certTitle: string;
+}) {
   let progress = new Map<string, StepProgress>();
   let signedIn = false;
 
@@ -103,9 +120,10 @@ export async function CertHomeLive({ slug }: { slug: string }) {
     }
   }
 
-  const steps = computeStepViews(progress);
+  const certSteps = buildCertSteps(content.lessons);
+  const steps = computeStepViews(certSteps, progress);
   const doneCount = steps.filter((s) => s.state === "completed").length;
-  const complete = certIsComplete(progress);
+  const complete = certIsComplete(certSteps, progress);
   const current = steps.find((s) => s.state === "current");
 
   return (
@@ -128,7 +146,7 @@ export async function CertHomeLive({ slug }: { slug: string }) {
           <p className="rounded-full bg-cs-light px-4 py-1.5 text-sm font-bold text-cs-blue">
             {complete
               ? "Certificate earned"
-              : `${doneCount} of ${CERT_STEPS.length} steps done`}
+              : `${doneCount} of ${steps.length} steps done`}
           </p>
         )}
       </div>
@@ -153,7 +171,7 @@ export async function CertHomeLive({ slug }: { slug: string }) {
       {complete && (
         <div className="mt-5 rounded-2xl bg-cs-navy px-6 py-5">
           <p className="text-lg font-extrabold text-white">
-            You earned the {`CareerStack Certificate in Supply Chain Foundations`}.
+            You earned the {certTitle}.
           </p>
           <p className="mt-1 text-[15px] leading-relaxed text-white/75">
             The final exam is passed and the certificate is recorded on
@@ -168,12 +186,12 @@ export async function CertHomeLive({ slug }: { slug: string }) {
       )}
 
       <div className="mt-6">
-        <CertPathMap steps={steps} certSlug={slug} />
+        <CertPathMap steps={steps} basePath={content.basePath} />
       </div>
 
       {signedIn && !complete && current && (
         <div className="mt-8 text-center">
-          <Button href={stepHref(slug, current)} size="lg">
+          <Button href={stepHref(content.basePath, current)} size="lg">
             {doneCount === 0
               ? `Start: ${current.title}`
               : `Continue: ${current.title}`}

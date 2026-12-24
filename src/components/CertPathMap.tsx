@@ -31,11 +31,11 @@ function kindLabel(step: StepView): string {
 
 function StepBox({
   step,
-  certSlug,
+  basePath,
   position,
 }: {
   step: StepView;
-  certSlug: string;
+  basePath: string;
   position: number;
 }) {
   const done = step.state === "completed";
@@ -116,7 +116,7 @@ function StepBox({
     );
   }
   return (
-    <Link href={stepHref(certSlug, step)} className={classes}>
+    <Link href={stepHref(basePath, step)} className={classes}>
       {inner}
     </Link>
   );
@@ -124,10 +124,10 @@ function StepBox({
 
 export default function CertPathMap({
   steps,
-  certSlug,
+  basePath,
 }: {
   steps: StepView[];
-  certSlug: string;
+  basePath: string;
 }) {
   const rows = chunkSerpentine(steps);
   const positionOf = new Map(steps.map((s, i) => [s.key, i + 1]));
@@ -144,7 +144,7 @@ export default function CertPathMap({
                 <div key={step.key} className="flex flex-1 items-center gap-1.5 sm:gap-2" role="listitem">
                   <StepBox
                     step={step}
-                    certSlug={certSlug}
+                    basePath={basePath}
                     position={positionOf.get(step.key) ?? 0}
                   />
                   {i < row.length - 1 && (

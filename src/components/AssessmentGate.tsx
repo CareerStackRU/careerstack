@@ -6,9 +6,12 @@ import AssessmentPlayer from "./AssessmentPlayer";
 import { getCurrentUser, twofaGate } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
-import { CERT_STEPS, computeStepViews } from "@/lib/cert";
+import { buildCertSteps, computeStepViews } from "@/lib/cert";
 import { fetchStepProgress } from "@/lib/cert-server";
-import { getAssessment } from "@/data/foundations-content";
+import {
+  getCertAssessment,
+  type CertContent,
+} from "@/data/cert-content";
 
 /**
  * Server gate in front of every quiz and the final exam. Decides, in
@@ -20,13 +23,16 @@ import { getAssessment } from "@/data/foundations-content";
 export default async function AssessmentGate({
   slug,
   assessmentId,
+  content,
 }: {
   slug: string;
   assessmentId: string;
+  content: CertContent;
 }) {
-  const mapHref = `/supply-chain/certifications/${slug}`;
-  const assessment = getAssessment(assessmentId);
-  const step = CERT_STEPS.find((s) => s.key === assessmentId);
+  const mapHref = content.basePath;
+  const assessment = getCertAssessment(content, assessmentId);
+  const certSteps = buildCertSteps(content.lessons);
+  const step = certSteps.find((s) => s.key === assessmentId);
   if (!assessment || !step) {
     return (
       <Shell title="Assessment not found">
@@ -97,7 +103,9 @@ export default async function AssessmentGate({
 
   const supabase = await createClient();
   const progress = await fetchStepProgress(supabase, user.id, slug);
-  const view = computeStepViews(progress).find((s) => s.key === assessmentId);
+  const view = computeStepViews(certSteps, progress).find(
+    (s) => s.key === assessmentId,
+  );
 
   if (!view || view.state === "locked") {
     return (

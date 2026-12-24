@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
-import { CERT_STEPS, FOUNDATIONS_SLUG, isStepUnlocked } from "@/lib/cert";
+import { buildCertSteps, isStepUnlocked } from "@/lib/cert";
 import { fetchStepProgress, markCertStarted } from "@/lib/cert-server";
+import { getCertContent } from "@/data/cert-content";
 
 /**
  * Marks a video step complete for the signed-in student. The gate is
@@ -22,16 +23,19 @@ export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
   const certSlug = body?.certSlug;
   const stepKey = body?.stepKey;
-  if (certSlug !== FOUNDATIONS_SLUG || typeof stepKey !== "string") {
+  const content =
+    typeof certSlug === "string" ? getCertContent(certSlug) : undefined;
+  if (!content || typeof stepKey !== "string") {
     return NextResponse.json({ error: "bad_request" }, { status: 400 });
   }
-  const step = CERT_STEPS.find((s) => s.key === stepKey);
+  const certSteps = buildCertSteps(content.lessons);
+  const step = certSteps.find((s) => s.key === stepKey);
   if (!step || step.kind !== "video") {
     return NextResponse.json({ error: "not_a_video_step" }, { status: 400 });
   }
 
   const progress = await fetchStepProgress(supabase, user.id, certSlug);
-  if (!isStepUnlocked(step, progress)) {
+  if (!isStepUnlocked(certSteps, step, progress)) {
     return NextResponse.json({ error: "locked" }, { status: 403 });
   }
 
