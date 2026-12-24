@@ -122,8 +122,8 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Inventory consumes forecasts. Order quantities, safety stock, and warehouse capacity are all set from the forecast, so a forecast error does not stay in the planning meeting; it arrives at the dock as too much stock or an empty shelf.",
-      "The methods from Foundations Video 2 (naive, moving average, weighted moving average, exponential smoothing, trend and seasonal adjustments) are read here for what they do to stock: smooth methods lag turning points, responsive methods chase noise, and either failure shows up as inventory.",
-      "Error has two separate components. Bias is the average error with its sign: a consistent direction, forecasts always high or always low. Scatter is the average size of the miss regardless of direction, measured by MAD (mean absolute deviation) or MAPE (mean absolute percentage error). They have different fixes: bias is fixed in the process and the incentives; scatter is buffered with safety stock.",
+      "The methods from Foundations Video 2 (moving average, weighted moving average, exponential smoothing, trend and seasonal adjustments) are read here for what they do to stock: smooth methods lag turning points, responsive methods chase noise, and either failure shows up as inventory. (Extra reading beyond the video: the naive method is also a Foundations method, but this video never names it; the video names only the four methods above.)",
+      "Error has two separate components. Bias is the average error with its sign: a consistent direction, forecasts always high or always low. If your forecasts run 12 percent high for six straight months, that is not bad luck. That is a tilted process: an optimistic sales team, a method mismatched to a trend, an incentive quietly pushing numbers up. Scatter is the average size of the miss regardless of direction, measured by MAD (mean absolute deviation) or MAPE (mean absolute percentage error). They have different fixes: bias is fixed in the process and the incentives; scatter is buffered with safety stock.",
       "MAD converts into the demand standard deviation safety stock needs: sigma is approximately 1.25 times MAD. This is the bridge between the forecast meeting and the reorder point in Video 4.",
       "Aggregation helps: a forecast for a product family or a whole region is more accurate in percentage terms than a forecast for one SKU at one store, because random swings cancel. Make stock decisions at the level where the forecast is trustworthy, and allocate downward.",
       "History can lie. Sales recorded during a stockout understate true demand, because the shelf capped what could be sold; this is censored demand, and forecasting from it plans the next stockout. Promotions and one time events also pollute history unless they are flagged, because the methods will treat the event as normal demand.",
@@ -151,7 +151,7 @@ export const LESSONS: Lesson[] = [
         "definition": "true demand hidden because stockouts capped recorded sales."
       },
       {
-        "term": "Lead time forecast",
+        "term": "Lead time forecast (extra reading: this term is the notes' name for the concept; the video teaches the concept without using this term)",
         "definition": "the forecast of demand over the replenishment exposure window."
       }
     ],
