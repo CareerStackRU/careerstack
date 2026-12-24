@@ -162,11 +162,11 @@ export const LESSONS: Lesson[] = [
     "title": "Leadership",
     "youtubeId": null,
     "coreConcepts": [
-      "Management is about coping with complexity (planning, budgeting, staffing, controlling). Leadership is about coping with change (setting direction, aligning people, motivating through change). Organizations need both; the titles often sit in the same person.",
+      "Management creates order: plans, budgets, schedules, systems that make results predictable. Leadership creates movement: direction, change, and the willingness of people to go somewhere they have not been. The two questions separate them: management asks, are we doing things right? Leadership asks, are we doing the right things, and will people commit to them? Organizations need both, and the titles often sit in the same person. (Extra reading beyond the video: many textbooks frame the same split as management coping with complexity and leadership coping with change.)",
       "Trait and behavior research in one line: no single trait set makes a leader, but consistent behaviors (clarity, consistency, follow-through, listening) are learnable and observable.",
-      "Situational leadership: match the approach to the person's competence and commitment on this specific task. Direct (tell and check closely) for the willing beginner, coach (explain and support) for the learner hitting difficulty, support (facilitate and share decisions) for the capable but cautious, delegate (hand over with agreed check-ins) for the proven performer.",
-      "Style defaults and their costs: directive gets speed and clarity, and dependence and silence. Participative gets buy-in and information, and slower decisions. Laissez-faire works only with expert, self-driven teams and fails quietly with everyone else.",
-      "Delegation done right: delegate the outcome, the authority, the resources, and the check-in schedule. Delegating the task but not the authority is the most common failure; it produces a messenger, not an owner."
+      "Situational leadership: there is no best style, only a best match. Match the approach to the person's readiness for that specific task: their skill at it and their confidence in it. Direct (you decide, you instruct, you check closely) for low readiness, coach (still direct, but explain, invite questions, and build skill) for growing readiness, support (the other person largely decides; you encourage, listen, and help them think) for solid readiness, delegate (hand over the decision and the method, and stay available without hovering) for high readiness. Readiness is per person, per task, and it moves, so the style has to move with it. (Extra reading terminology: textbooks often name the two readiness parts competence and commitment. The video uses skill and confidence.)",
+      "Style defaults and their costs (extra reading beyond the video; the video never uses the terms participative or laissez-faire): directive gets speed and clarity, and dependence and silence. Participative gets buy-in and information, and slower decisions. Laissez-faire works only with expert, self-driven teams and fails quietly with everyone else.",
+      "Delegation done right: hand over the outcome and the method, and stay available without hovering. Delegating the task but not the authority is the most common failure; it produces a messenger, not an owner. (Extra reading beyond the video: a fuller delegation checklist some managers use covers the outcome, the authority, the resources, and a check-in schedule. The video's delegating scene sets no check-in schedule on purpose; staying reachable is the commitment.)"
     ],
     "keyTerms": [
       {
@@ -174,11 +174,15 @@ export const LESSONS: Lesson[] = [
         "definition": "influencing people toward a shared purpose, especially through change."
       },
       {
-        "term": "Directive style",
-        "definition": "the leader decides and instructs, with close follow-up."
+        "term": "Readiness",
+        "definition": "a person's skill and confidence for one specific task, right now. It is a state, not a trait, and it changes as they learn."
       },
       {
-        "term": "Participative style",
+        "term": "Directing",
+        "definition": "you decide, you instruct, you check closely. The style for low readiness."
+      },
+      {
+        "term": "Participative style (extra reading; the video does not use this term)",
         "definition": "the leader shares the decision with the team before deciding or committing."
       },
       {
@@ -186,11 +190,11 @@ export const LESSONS: Lesson[] = [
         "definition": "ownership of the outcome, which stays with the delegator even when the task is delegated."
       }
     ],
-    "anchorExample": "Priya, a new analyst, starts Monday on client reporting she has never done. Week 1, her manager directs: exact template, daily check-in, first report reviewed line by line. By month 2 she runs the report with weekly check-ins (coaching fading into support). By month 5 she owns the report end to end and trains the next hire (delegation). Same person, same manager, three different approaches, chosen by her competence and confidence on this task. Using the week-1 approach in month 5 would not be \"consistent leadership\"; it would be micromanagement, and it is how managers lose their best people.",
+    "anchorExample": "Tomas manages a bakery, and in one week he leads three people three different ways, because each person's readiness for the task in front of them is different. Monday, directing: Priya is the bakery's newest hire, on her first solo morning with the ovens. Her readiness for this task is low: willing, but she has never run the bake alone. So Tomas directs. The bake order is written down, step by step, with times, on a card with three steps, and he checks in every twenty minutes. He is not being controlling; he is pricing her actual readiness honestly, and close direction is what low readiness needs to succeed instead of drowning. Wednesday, delegating: Ana has decorated cakes for three years and designed the bakery's best-selling one. A wedding order comes in with a tricky design, and Tomas's entire leadership act is one sentence: \"You have full call on design and timing. Flag me only if you need a second pair of hands.\" No check-in schedule, no hovering. Ana's readiness is high, and anything more from Tomas would subtract value, not add it; directing Ana the way he directed Priya would make Ana start updating her resume. Friday, coaching: a new ordering system lands, and Marco, a solid employee, is suddenly a beginner again, because readiness is per task. Tomas coaches: they place the first order together while Tomas explains the reasoning behind each choice, Marco drives the second order with Tomas watching, and the third is Marco's alone. Read: same manager, same week, three different styles, each one correct, because each one matched the person and the task in front of him. (Supporting, the fourth style, is taught in the video but not demonstrated in this week.) Separate practice example (extra reading: one person growing over months, which the video does not show): Renata, a new analyst, starts Monday on client reporting she has never done. Week 1, her manager directs: exact template, daily check-in, first report reviewed line by line. By month 2 she runs the report with weekly check-ins (coaching fading into support). By month 5 she owns the report end to end and trains the next hire (delegation). Same person, same manager, three different approaches, chosen by her growing skill and confidence on this task. Using the week-1 approach in month 5 would not be \"consistent leadership\"; it would be micromanagement, and it is how managers lose their best people.",
     "walkAway": [
       "There is no best style. There is a best fit between style, person, and task.",
       "Micromanaging an expert and abandoning a beginner are the same error: the wrong amount of direction.",
-      "Delegate outcomes and authority together, and agree the check-in before you walk away."
+      "Delegate the outcome and the method together, then stay available without hovering. Being reachable is the job; hovering is not delegating."
     ]
   },
   {
