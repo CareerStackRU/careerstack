@@ -683,38 +683,39 @@ const accountingProjects: CatalogItem[] = [
   {
     title: "Apple Three-Statement Tie-Out",
     slug: "apple-three-statement-tie-out",
-    tool: "Excel",
+    tool: "Python",
     description: [
-      "Build a linked three-statement workbook for Apple in Excel,",
-      "every check figure tying to the filed totals.",
+      "Build a three-statement tie-out for Apple in Python,",
+      "every check tying to the filed totals, proven in code.",
     ],
     difficulty: 2,
     badge: "Real dataset",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
-      "Accountants get hired to make numbers tie. In this project you build a linked three-statement workbook for Apple Inc. from its SEC EDGAR XBRL company facts and Form 10-K filings: five fiscal years of income statement, balance sheet, and cash flow statement that link to each other, where the balance sheet balances every year and the cash flow statement ties to the actual change in cash. A check page proves it, every check figure shows zero. You finish with the workbook plus a one-page memo naming the two ratio moves that matter most.",
+      "Accountants get hired to make numbers tie, and modern accounting teams prove it in code. In this project you load five fiscal years of Apple Inc.'s SEC EDGAR XBRL company facts into Python (pandas), build the income statement, balance sheet, and cash flow statement as linked tables, and write the tie-out as checks the notebook runs: the balance sheet balances every year, the cash flow statement ties to the actual change in cash, and net income agrees across statements. Every check prints zero before the model counts as done. You finish with the notebook plus a one-page memo naming the two ratio moves that matter most.",
     highlights: [
-      "Follow the demo video: pull Apple's XBRL company facts from EDGAR",
-      "Build five years of linked statements with formulas throughout, no pasted values",
-      "Prove the tie-out: balance sheet balances, cash flow ties to the change in cash",
-      "Build the ratio page: gross margin, current ratio, return on assets, debt to equity, days sales outstanding",
-      "Your turn: write the memo naming the two ratio moves that matter most, and why",
+      "Follow the demo video: load Apple's XBRL company facts from EDGAR into Python with pandas",
+      "Build five years of linked statements as tables, every total computed, no typed results",
+      "Prove the tie-out in code: balance sheet balances, cash flow ties to the change in cash",
+      "Compute the ratio set: gross margin, current ratio, return on assets, debt to equity, days sales outstanding",
+      "Your turn: add a DuPont decomposition and write the memo naming the two ratio moves that matter most, and why",
     ],
     kit: [
-      "Starter data pack, Apple's XBRL company facts from EDGAR, cleaned and ready to build from (Excel)",
+      "Starter data pack, Apple's XBRL company facts from EDGAR, cleaned and ready to load (CSV)",
       "Filing map, which Form 10-K each year came from, so you can agree totals to the source (PDF)",
-      "Follow-along step sheet, every link and formula in the demo, in order (PDF)",
-      "\"Your turn\" variation brief, the memo format and what it has to name (PDF)",
-      "Portfolio checklist, the workbook and memo your result ships as",
+      "Follow-along step sheet, every step and check in the demo, in order (PDF)",
+      "\"Your turn\" variation brief, the DuPont decomposition and memo format (PDF)",
+      "Portfolio checklist, the notebook and memo your result ships as",
     ],
     toolsNeeded: [
       {
-        name: "Microsoft Excel or Google Sheets",
-        note: "Excel is free with most school Microsoft 365 accounts; Sheets is free with a Google account, the demo works in either",
+        name: "Python with pandas",
+        note: "Free and open source; the demo runs in a Jupyter notebook, and the data pack is a CSV you load yourself",
+        href: "https://www.python.org/downloads/",
       },
     ],
     resumeLine:
-      "Built a linked three-statement Excel model for Apple Inc. from SEC EDGAR XBRL company facts and Form 10-K filings, tying the balance sheet and cash flow statement to filed totals and analyzing five years of margin, liquidity, and leverage ratios",
+      "Built a three-statement tie-out for Apple Inc. in Python (pandas) from SEC EDGAR XBRL company facts and Form 10-K filings, verifying in code that the balance sheet balances and the cash flow statement ties to filed totals, and analyzing five years of margin, liquidity, and leverage ratios",
     datasetNote:
       "The data is Apple Inc.'s reported financial facts from the SEC's EDGAR XBRL company facts API (data.sec.gov) and its Form 10-K filings. EDGAR filing content is free to access and reuse with the SEC cited as the source; totals in the project are agreed back to the actual filings. " +
       DATASET_NOTE,
@@ -761,38 +762,39 @@ const accountingProjects: CatalogItem[] = [
   {
     title: "Microsoft Tax Footnote: The Effective Rate",
     slug: "microsoft-tax-footnote-effective-rate",
-    tool: "Excel",
+    tool: "Power BI",
     description: [
-      "Rebuild Microsoft's effective tax rate bridge in Excel,",
+      "Rebuild Microsoft's effective tax rate bridge in Power BI,",
       "from the SEC's statement and notes data, checked to the 10-K.",
     ],
     difficulty: 4,
     badge: "Real dataset",
     icon: <CalculatorIcon className={iconClass} />,
     overview:
-      "The most technical project in the Accounting track. Microsoft's income tax footnote explains why its tax rate is not the statutory rate, and in this project you rebuild that story for five years: income tax expense, current vs. deferred taxes, and the effective tax rate reconciliation that bridges from the US federal statutory rate to Microsoft's actual rate, item by item, from the SEC's Financial Statement and Notes Data Sets, cross-checked against the actual Form 10-K footnote. You finish with the workbook plus a memo explaining the three biggest reasons the effective rate is not the statutory rate, and why tax expense is not cash taxes paid.",
+      "The most technical project in the Accounting track. Microsoft's income tax footnote explains why its tax rate is not the statutory rate, and in this project you rebuild that story for five years in Power BI: you load a pre-extracted slice of the SEC's Financial Statement and Notes Data Sets, model income tax expense, current vs. deferred taxes, and the deferred tax balances, and build the effective tax rate reconciliation as a waterfall that bridges from the US federal statutory rate to Microsoft's actual rate, item by item, cross-checked against the actual Form 10-K footnote. You finish with the Power BI report plus a memo explaining the three biggest reasons the effective rate is not the statutory rate, and why tax expense is not cash taxes paid.",
     highlights: [
-      "Follow the demo video: work with a pre-extracted slice of the SEC notes data for one company",
-      "Pull five years of tax expense, current vs. deferred, and deferred tax balances",
-      "Recreate the effective tax rate bridge, statutory rate to actual rate, item by item",
+      "Follow the demo video: load a pre-extracted slice of the SEC notes data into Power BI",
+      "Model five years of tax expense, current vs. deferred, and deferred tax balances",
+      "Build the effective tax rate bridge as a waterfall, statutory rate to actual rate, item by item",
       "Cross-check every figure against Microsoft's actual Form 10-K tax footnote",
       "Your turn: write the memo on the three biggest reconciling items and the cash taxes gap",
     ],
     kit: [
-      "Starter data pack, the Microsoft slice of the SEC Financial Statement and Notes Data Sets, pre-extracted (Excel)",
+      "Starter data pack, the Microsoft slice of the SEC Financial Statement and Notes Data Sets, pre-extracted (CSV)",
       "Footnote guide, where each figure lives in Microsoft's Form 10-K income tax footnote (PDF)",
       "Follow-along step sheet, every step in the demo, in order (PDF)",
       "\"Your turn\" variation brief, the memo format and what it has to explain (PDF)",
-      "Portfolio checklist, the workbook and bridge chart your result ships with",
+      "Portfolio checklist, the Power BI report and bridge chart your result ships with",
     ],
     toolsNeeded: [
       {
-        name: "Microsoft Excel or Google Sheets",
-        note: "Excel is free with most school Microsoft 365 accounts; Sheets is free with a Google account, the demo works in either",
+        name: "Power BI Desktop",
+        note: "Free from Microsoft; the demo is recorded in it on Windows",
+        href: "https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop",
       },
     ],
     resumeLine:
-      "Analyzed Microsoft's income tax footnote using the SEC Financial Statement and Notes Data Sets, rebuilding the effective tax rate reconciliation from the statutory rate and explaining deferred taxes and the gap between tax expense and cash taxes paid in Excel",
+      "Analyzed Microsoft's income tax footnote in Power BI using the SEC Financial Statement and Notes Data Sets, rebuilding the effective tax rate reconciliation from the statutory rate as a waterfall and explaining deferred taxes and the gap between tax expense and cash taxes paid",
     datasetNote:
       "The data comes from the SEC's Financial Statement and Notes Data Sets (the SEC's bulk extract of financial statements and their notes), filtered to Microsoft and cross-checked against Microsoft's Form 10-K income tax footnote. The raw SEC files run to hundreds of megabytes, so CareerStack pre-extracts the one-company slice. SEC data is free to access and reuse with the SEC cited as the source, and the SEC notes the data set is not a substitute for the filing, which is why the project requires the cross-check. " +
       DATASET_NOTE,
