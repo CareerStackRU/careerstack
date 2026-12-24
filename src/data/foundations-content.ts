@@ -478,12 +478,15 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Risk, Resilience, and Sustainability",
     "youtubeId": null,
     "coreConcepts": [
-      "Disruption types: supplier failure (bankruptcy, quality collapse, single plant fire), transport disruption (port congestion, canal blockage, weather), demand shocks (sudden spikes or collapses), and systemic events (pandemics, wars, tariffs, cyberattacks). Each type hits a different part of the chain and needs a different defense.",
-      "Efficiency and resilience trade off: single sourcing, lean inventory, and one mega facility minimize normal day cost and maximize exposure to the bad day. Resilience is bought in advance, with redundancy that looks wasteful until it is used.",
-      "The standard resilience strategies: dual or multi sourcing for critical inputs, safety stock on the items that stop the line, geographic spread of suppliers and facilities, qualified backup suppliers kept warm with small orders, and visibility into tier 2 suppliers, where many disruptions start unseen.",
-      "Resilience spending is prioritized by impact, not by fear: map which inputs stop production or break the customer promise if they fail, and protect those first. Protecting everything equally protects nothing well.",
-      "Sustainability in supply chains is measurable or it is marketing: emissions by scope (scope 1 direct, scope 2 purchased energy, scope 3 everything else, including suppliers and transport, usually the largest), packaging, waste, and labor conditions in the tiers.",
-      "The ethics angle: claims about wages, safety, and environmental performance in supplier factories are checkable against audits, regulator findings, and court records. This cert's standard, and the standard of the CareerStack ethics series, is evidence over statements: a claim with no data behind it is treated as unproven, whoever makes it."
+      "Disruption families: disruptions come in six families, and each family breaks the chain in a different place. Natural events (floods, storms, earthquakes) destroy capacity and transport routes at the same time. Geopolitical events (wars, sanctions, new tariffs) can make a legal supplier unusable overnight. Supplier failure is quieter: a bankruptcy, a factory fire, or a quality collapse at one company you depend on. Demand shocks break the plan from the other direction, when customers suddenly buy far more or far less than the forecast. Logistics failures clog ports, close canals, and strand containers in the wrong continent. Cyber and quality failures stop companies from the inside, freezing systems or forcing recalls of product already sold.",
+      "Efficiency and resilience trade off: single sourcing, lean inventory, and one mega facility minimize normal day cost and maximize exposure to the bad day. Resilience is the work you do before that week, while the spreadsheet still says everything is fine; it is bought in advance, with redundancy that looks wasteful until it is used.",
+      "Single sourcing concentrates all of that risk into one point. It earns volume discounts, simpler communication, and a deeper relationship, and it also means one fire, one strike, one failed audit, or one export ban stops your supply completely.",
+      "The danger hides in tiers you cannot see: you may buy from three suppliers who all depend on the same single source for one raw material. On paper you are diversified; in reality one failure reaches you three times at once. Ask two questions about every critical input. If this source stopped tomorrow, how long could we keep shipping? And how long would a replacement take to approve and deliver? If the second answer is longer than the first, you have found a gap that no discount can justify leaving open.",
+      "The four resilience moves: dual sourcing qualifies a second supplier before you need one, even if it only carries part of the volume; buffers hold extra stock of the items whose absence stops everything, sized by how long recovery would take, not by habit; nearshoring moves some supply closer to the customer, trading a higher unit price for shorter routes and fewer border risks; and visibility and options: know where inventory actually is, and hold alternate routes you can switch to.",
+      "None of these moves is free, so price the protection honestly: work out what the failure would cost, weight it by its chance of happening, and compare that expected loss with the premium, the way the anchor example below does.",
+      "Ethics and sustainability failures become supply chain failures through ordinary business mechanics. Goods made with forced labor can be detained at the border, and your inventory becomes evidence instead of product. A supplier with unsafe conditions gets shut down after an accident or an inspection, and your backup plan turns out to be the same labor model at a different address. False environmental claims bring fines, forced relabeling, and lost retail listings, which are demand and supply problems at the same time. And when any of this becomes public, customers and big buyers do not wait for the court case to end; they switch, and rebuilding that trust takes longer than rebuilding a shipping route. Treating people and the environment properly is not separate from running a reliable chain; it is one of the ways a chain stays reliable.",
+      "More resilience strategies: geographic spread of suppliers and facilities, qualified backup suppliers kept warm with small orders, and visibility into tier 2 suppliers, where many disruptions start unseen. (Extra reading beyond the video: the video's geographic move is nearshoring, which pulls supply closer, where geographic spread pulls it apart, so the two are different trades, not the same advice. The kept warm backups and the prioritization rule behind them, protect what stops the line first and let resilience budgets follow impact, not anxiety, are also beyond the video.)",
+      "Sustainability as measurement: emissions by scope (scope 1 direct, scope 2 purchased energy, scope 3 everything else, including suppliers and transport, usually the largest), packaging, waste, and labor conditions in the tiers; and the evidence standard that claims about wages, safety, and environmental performance in supplier factories are checkable against audits, regulator findings, and court records, so a claim with no data behind it is treated as unproven, whoever makes it. (Extra reading beyond the video: the video teaches this ground through the failure mechanics above and never names the scopes or states an evidence standard. The evidence over statements standard is the standard of the CareerStack ethics series.)"
     ],
     "keyTerms": [
       {
@@ -492,30 +495,39 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       },
       {
         "term": "Resilience",
-        "definition": "the ability to absorb a disruption and keep serving customers."
+        "definition": "the ability to absorb a disruption and keep serving customers; the work you do before the bad week arrives."
       },
       {
         "term": "Dual sourcing",
         "definition": "buying a critical input from two qualified suppliers."
       },
       {
+        "term": "Nearshoring",
+        "definition": "moving some supply closer to the customer, trading a higher unit price for shorter routes and fewer border risks."
+      },
+      {
+        "term": "Expected loss",
+        "definition": "the cost of a disruption multiplied by its chance of happening in a given year; the figure resilience spending is honestly compared against."
+      },
+      {
         "term": "Single point of failure",
-        "definition": "one node whose failure stops the whole chain."
+        "definition": "one node whose failure stops the whole chain. (Extra reading beyond the video: the script teaches this idea, one fire, strike, failed audit, or export ban stopping supply completely, and the hidden tier behind it, without using this term.)"
       },
       {
         "term": "Scope 1, 2, 3 emissions",
-        "definition": "direct emissions / emissions from purchased energy / all other emissions in the value chain."
+        "definition": "direct emissions / emissions from purchased energy / all other emissions in the value chain. (Extra reading beyond the video.)"
       },
       {
         "term": "Greenwashing",
-        "definition": "environmental or ethical claims that the underlying evidence does not support."
+        "definition": "environmental or ethical claims that the underlying evidence does not support. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "A part is used at 1,000 units a day and only one supplier makes it, on a 14 day lead time. Fourteen days of cover stock is 14,000 units. That stock is the price of surviving a two week supplier outage with no second source. Dual sourcing at a 70 / 30 split is the alternative price: the 30 percent supplier keeps product flowing and is already qualified to ramp. Resilience is choosing which of those prices to pay before the disruption, not during it.",
+    "anchorExample": "A company buys 100,000 components a year from one overseas supplier at 10 dollars each. A second, closer supplier charges 10 dollars and 60 cents. The company gives the second supplier 30 percent of the volume: 30,000 units times the extra 60 cents equals 18,000 dollars a year. That premium is the visible cost of the insurance, and it is the only number most meetings discuss. Now price the event it protects against. The company ships about 1,923 units a week (100,000 divided by 52 weeks), so a three week stop at the single supplier halts about 5,769 units of output. At 25 dollars of margin per unit, that stop costs about 144,225 dollars in lost contribution, before refunds, penalties, or customers who never return. Even if a stop like that had only a 20 percent chance in a given year, the expected loss is about 28,845 dollars. Paying 18,000 to remove most of a 28,845 dollar expected loss is not waste; it is arithmetic. Resilience does not need to survive every disaster; it needs to cost less than the failures it realistically prevents. Extra reading (beyond the video): a practice example on cover stock. A part is used at 1,000 units a day and only one supplier makes it, on a 14 day lead time. Fourteen days of cover stock is 14,000 units. That stock is the price of surviving a two week supplier outage with no second source. Dual sourcing at a 70 / 30 split is the alternative price: the 30 percent supplier keeps product flowing and is already qualified to ramp. Watch the mirror trap before comparing the two examples: this 70 / 30 split is the mirror image of the anchor example's 30 percent share to the second supplier, and the two are easy to mistake for the same plan. This example also prices resilience in units of stock only; it never prices the premium or the failure in dollars, which is the comparison the anchor example makes.",
     "walkAway": [
-      "Name the disruption type before choosing the defense; each type breaks a different link.",
-      "Protect what stops the line first. Resilience budgets follow impact, not anxiety.",
-      "Sustainability and ethics claims are evidence questions: data, audits, and records, or the claim is unproven."
+      "Name the disruption family before choosing the defense; each family breaks a different link.",
+      "Efficiency is what a chain earns on a calm day, and resilience is what it keeps on a bad one. Single sourcing is a bet, so price the failure before you accept the discount.",
+      "Ask the two questions about every critical input: how long could we keep shipping, and how long would a replacement take to approve and deliver? If the second answer is longer, the gap is open.",
+      "Ethics and sustainability are operational: the failure that starts in a factory or a river ends at your loading dock."
     ]
   }
 ];
