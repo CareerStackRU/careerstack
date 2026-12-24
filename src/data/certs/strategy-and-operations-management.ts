@@ -14,9 +14,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Foundations treated strategy as choices. This level treats it as analysis: before choosing, find out where the money in the industry is made and what protects it.",
-      "Porter's five forces, used properly: rivalry, buyer power, supplier power, threat of substitutes, and threat of new entrants. The point is not the diagram; it is that strong forces transfer profit away from the companies in the industry to customers, suppliers, substitutes, or future entrants. Rate each force from evidence (concentration, switching costs, capacity, differentiation), not from vibes.",
+      "Porter's five forces, used properly: rivalry, buyer power, supplier power, threat of substitutes, and threat of new entrants. The point is not the diagram; it is that strong forces transfer profit away from the companies in the industry to customers, suppliers, substitutes, or future entrants. Rate each force from evidence (concentration, switching costs, capacity), not from vibes.",
       "The value chain: break the company into activities (inbound logistics, operations, outbound logistics, marketing and sales, service, plus support activities) and find where cost is built and where buyers' willingness to pay is created. Advantage lives in specific activities and in the links between them, not in the company as a whole.",
-      "Positioning and trade-offs, at depth: a position is a set of activities fitted together so that copying one piece gains a rival nothing. Trade-offs are what make a position defensible; a company that refuses every trade-off ends up imitable and stuck in the middle.",
+      "Positioning and trade-offs, at depth: a position is a set of activities fitted together so that copying one piece gains a rival nothing. Trade-offs are what make a position defensible; a company that refuses every trade-off ends up imitable and stuck in the middle. The video's illustration: the low-cost airline's fast turnarounds only work because of the single aircraft type, the no-frills service, and the point-to-point routes, all at once.",
       "Operational effectiveness is not strategy: benchmarking and best practice raise everyone's game and converge competition on the same dimensions, which destroys margin for all. Necessary, but it is table stakes, not advantage."
     ],
     "keyTerms": [
@@ -25,7 +25,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the framework for judging industry attractiveness from rivalry, buyers, suppliers, substitutes, and entrants."
       },
       {
-        "term": "Profit pool",
+        "term": "Profit pool (extra reading, not covered in this video)",
         "definition": "the total profit earned across an industry's value chain, and where along the chain it concentrates."
       },
       {
@@ -56,9 +56,10 @@ export const LESSONS: Lesson[] = [
       "Corporate strategy is the level above business strategy: it decides the scope of the firm, which businesses to be in, and whether owning them together creates more value than owning them apart.",
       "The better-off test: a diversified company must make its businesses worth more together than they would be separately, through shared activities, shared capabilities, or shared customers. If the only gain is size, the test fails.",
       "The best-owner test: even if a business could gain from a corporate parent, this company must be the parent that adds the most value. A business can be a fine asset and still belong to someone else.",
-      "Vertical integration: owning more of your own chain (making components, running distribution, selling direct). It buys control, margin capture, and supply security, and costs flexibility, capital, and the discipline a market supplier faces. Integration decisions should be made activity by activity, not as an identity.",
+      "Vertical integration: owning more of your own chain (making components, running your own trucks, selling direct). It buys control, margin capture, and supply security, and costs flexibility, capital, and the discipline a market supplier faces. Integration decisions should be made activity by activity, not as an identity.",
       "Build, buy, or partner: build when the capability is core and time allows; buy when speed matters and the capability cannot be grown; partner when the need is real but non-core, or when uncertainty is high and commitment should stay reversible. Most failed acquisitions fail the price test, not the strategy test: the buyer pays the seller for synergies the buyer itself has to create.",
-      "Portfolio thinking, used carefully: plotting businesses by market position and market growth (the BCG idea) is a cash-balancing lens, stars consuming cash to hold position, cash cows funding them, question marks demanding a decision, dogs facing exit. It is a starting question about cash and attention, never a verdict on a business."
+      "Portfolio thinking, used carefully: plotting businesses by market position and market growth (the BCG idea; extra reading, the video calls it only the famous map) is a cash-balancing lens, stars consuming cash to hold position, cash cows funding them, question marks demanding a decision, dogs facing exit. It is a starting question about cash and attention, never a verdict on a business.",
+      "The diversification discount: diversified companies frequently trade for less than the sum of what their parts would fetch separately. That discount is the market's verdict, delivered daily, that the parent is subtracting value instead of adding it. When your own shareholders could own the pieces directly and be richer, your corporate strategy has some explaining to do."
     ],
     "keyTerms": [
       {
@@ -74,11 +75,15 @@ export const LESSONS: Lesson[] = [
         "definition": "whether the businesses are worth more together than apart."
       },
       {
+        "term": "Best-owner test",
+        "definition": "whether this company is the parent that adds the most value to a business, even if the business could gain from some corporate parent."
+      },
+      {
         "term": "Vertical integration",
         "definition": "owning successive stages of your own value chain."
       },
       {
-        "term": "Acquisition premium",
+        "term": "Acquisition premium (extra reading, not covered in this video)",
         "definition": "the amount paid above a target's standalone market value."
       }
     ],
@@ -96,9 +101,9 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Most strategies do not fail in the choosing; they fail in the translating. Execution is the discipline of converting choices into objectives, money, owners, and review rhythms.",
       "Resource allocation is the real strategy: budgets, headcount, and capital reveal what a company actually chose, whatever the announcement said. A new strategy with last year's budget is last year's strategy.",
-      "Objectives and key results (OKRs): a qualitative objective, a small set of measurable key results, scored honestly (0.0 to 1.0) at the end of the cycle. Their value is focus and alignment; their failure mode is sandbagging (setting results everyone can hit) or turning the score into a bonus formula, which guarantees sandbagging.",
+      "Objectives and key results (OKRs): a qualitative objective, a small set of measurable key results, scored honestly (0.0 to 1.0) at the end of the cycle. Their value is focus and alignment: a team with three objectives knows what to refuse. Their failure mode is sandbagging (setting results everyone can hit) or turning the score into a bonus formula, which guarantees sandbagging.",
       "The balanced scorecard: strategy mapped across four lenses, financial, customer, internal process, and learning and growth, connected by cause and effect (better skills enable better processes, which win customers, which produce financial results). Its discipline is forcing leading indicators (things you can still change) to sit next to lagging ones (results you can only report).",
-      "Strategy reviews: a recurring meeting that examines the measures, tests whether the cause-and-effect story still holds, and moves resources. A review that only reports status is project management wearing a strategy costume.",
+      "Strategy reviews: a recurring meeting that examines the measures, tests whether the cause-and-effect story still holds, and moves resources. A review that only reports status is project management wearing a strategy costume. Sometimes the measures are fine and the story connecting them is wrong: the training happened, the process did not improve, and the cause-and-effect arrow everyone believed in turns out to be a hope. Finding that is the review working, not failing; strategy is a set of hypotheses, and the review is where they go to be tested.",
       "The knowing-doing gap: companies frequently know exactly what to do and still do not do it, because fear, internal competition, and measurement systems punish the new behavior. Execution work is mostly removing those punishments."
     ],
     "keyTerms": [
@@ -138,7 +143,7 @@ export const LESSONS: Lesson[] = [
       "Operations strategy: the pattern of decisions that shapes what operations can and cannot do well, aligned (or not) with what the market rewards. Every operation trades among cost, quality, speed, dependability, and flexibility; excellence at all five at once is not available, so the strategic act is choosing the order of priorities.",
       "Order winners and order qualifiers: qualifiers get you considered (acceptable quality, acceptable delivery), winners get you chosen (the dimension customers actually decide on). Competing on a qualifier as if it were a winner wastes money; failing a qualifier loses you the right to compete at all.",
       "Capacity strategy: capacity is expensive, lumpy, and slow to add, while demand is uncertain and moves now. Lead strategy builds ahead of demand (buys service and share, risks idle cost); lag strategy adds only after demand is proven (protects cost, risks stockouts and lost customers); match strategy tries to track demand in smaller increments. The right choice depends on which error costs more in your market.",
-      "Utilization and variability: as utilization approaches 100 percent, wait times do not grow linearly, they explode, and variability (in arrivals, in processing, in quality) is the multiplier. Service operations cannot inventory their output, so they must hold capacity slack or make customers wait; there is no third option.",
+      "Utilization and variability: as utilization approaches 100 percent, wait times do not grow linearly, they explode, and variability (uneven arrivals, uneven processing times, and the occasional breakdown) is the multiplier. Service operations cannot inventory their output, so they must hold capacity slack or make customers wait; there is no third option.",
       "Make-or-buy at the operations level: buy when a supplier's scale or specialization beats your cost and the activity is not your advantage; make when the activity is the advantage, when quality control is inseparable from the process, or when supply failure would stop the business. The decision is per activity and revisited as volumes change.",
       "Network design in brief: every facility added trades fixed cost against transport cost and delivery time; centralization buys efficiency and loses responsiveness. The map is a strategy document."
     ],
@@ -164,7 +169,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the decision to perform an activity internally or purchase it from a supplier."
       }
     ],
-    "anchorExample": "Meridian's main plant can produce 1,200 units per day. Peak-season demand is forecast at 1,450 units per day, a gap of 250 units per day, about 21 percent above capacity (250 / 1,200 = 0.208). Running flat out at today's demand of 1,020 units per day is already 1,020 / 1,200 = 85 percent utilization, which is why lead times stretch whenever anything goes wrong. Adding a partial third shift lifts capacity by 400 units per day to 1,600; peak utilization becomes 1,450 / 1,600 = 90.6 percent, still hot but survivable, and the plant keeps a small buffer for breakdowns. The strategic question the numbers frame: is peak demand permanent enough to justify the shift's fixed cost, or is it six weeks a year that overtime and inventory build-ahead should absorb?",
+    "anchorExample": "Meridian's main plant can produce 1,200 units per day. Peak-season demand is forecast at 1,450 units per day, a gap of 250 units per day, about 21 percent above capacity (250 / 1,200 = 0.208). Running flat out at today's demand of 1,020 units per day is already 1,020 / 1,200 = 85 percent utilization, which is why lead times stretch whenever anything goes wrong. Adding a partial third shift lifts capacity by 400 units per day to 1,600; peak utilization becomes 1,450 / 1,600 = 90.6 percent, still hot but survivable, and the plant keeps a small buffer for breakdowns. The strategic question the numbers frame: is peak demand permanent enough to justify the shift's fixed cost, or is it six hard weeks that overtime and inventory build-ahead should absorb?",
     "walkAway": [
       "Choose your order winner and fund it. Spreading improvement evenly across all five performance dimensions wins at none of them.",
       "Near 100 percent utilization, small disruptions become long queues. Slack is a strategic purchase, not laziness.",
@@ -178,8 +183,9 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Foundations covered quality at the source for one process. This level covers quality as a system: how a whole company prevents, detects, and learns from defects.",
       "Cost of quality: four buckets. Prevention (training, design reviews, process capability work) and appraisal (inspection, testing, audits) are the costs of control; internal failure (scrap, rework, downtime) and external failure (returns, warranty, recalls, lost customers) are the costs of failing. In most companies the failure buckets dwarf the control buckets, and external failure is the most expensive and least visible.",
+      "The economics of the four buckets: control costs (prevention and appraisal) rise slowly and predictably as spending grows, while failure costs fall steeply, because every defect prevented upstream is a return, a warranty claim, and a lost customer that never happens downstream. Add the two curves and the total cost of quality usually bottoms out far to the right of where most companies stop spending, which means the typical company underinvests in prevention and overpays for failure, and calling the arrangement frugal.",
       "Variation is the enemy: every process output varies. Common-cause variation is the process's natural noise; special-cause variation is a specific assignable event. The expensive errors are symmetric: treating noise as a special cause (tampering, which adds variation) and treating a special cause as noise (missing the broken fixture for a month).",
-      "Six Sigma in one paragraph: a management system aiming at 3.4 defects per million opportunities, run through DMAIC projects (define, measure, analyze, improve, control). Its strength is disciplined measurement; its failure mode is bureaucracy, belts and ceremonies substituting for judgment.",
+      "Six Sigma in one paragraph: a management system aiming at 3.4 defects per million opportunities, run through DMAIC projects (define, measure, analyze, improve, control). Its strength is disciplined measurement; its failure mode is bureaucracy and ceremony: belts, tollgates, and binders substituting for judgment.",
       "Lean at scale: value-stream thinking across the whole flow (not one workstation), pull systems that cap work in progress, and respect for the people who run the process, without whom no system sustains. Lean programs fail when they are run as headcount programs; the savings get taken once and the improvement engine dies.",
       "Quality systems and standards (the ISO 9001 idea): document what you do, do what you documented, prove it, improve it. Certification audits the system, not the product; a certified system can still ship mediocrity consistently, which is why the numbers in this video matter more than the certificate on the wall."
     ],
@@ -223,17 +229,18 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Managers do not need to be accountants; they need to read the three statements as one story. The income statement reports performance over a period, the balance sheet reports position at an instant, and the cash flow statement reconciles the two by showing where cash actually moved. Profit is an opinion built on accruals; cash is a fact.",
       "Ratio analysis with a manager's eye: margins (where profit leaks), returns (profit relative to the capital tied up to earn it), and leverage (how much of the business is funded by other people's money). A ratio is a question, not an answer: a falling margin asks where, a rising return on capital asks whether it is the profit or the shrinking capital doing the work.",
+      "Leverage, read twice: borrowed money magnifies everything. Good years look brilliant, because the profit belongs to the owners while the capital came from lenders, and bad years arrive with interest already owed. A manager who understands leverage reads a low-interest offer as a question about the worst year, not the average one.",
       "Working capital and the cash conversion cycle: days inventory outstanding plus days sales outstanding minus days payables outstanding. Every day in the cycle is cash the business has spent and not yet recovered. Growing companies with long cycles can be profitable and still run out of cash; this is the single most common financial surprise for non-financial managers.",
       "Capital budgeting: a project is worth doing when the present value of its future cash exceeds its cost. Net present value discounts future cash at the cost of capital and states the answer in today's dollars; payback period is cruder (how fast the cash comes back) and ignores everything after payback, but survives as a risk screen. Managers who propose projects in NPV terms get funded; managers who propose them in enthusiasm terms get thanked.",
       "Budget ownership: a budget is a plan expressed in money, and variance analysis is the controlling loop from Foundations with dollars attached. The mature skill is explaining a variance as price, volume, mix, or timing, and stating what you will do about it, rather than narrating the past."
     ],
     "keyTerms": [
       {
-        "term": "Accrual accounting",
+        "term": "Accrual accounting (extra reading, not covered in this video)",
         "definition": "recording revenue and costs when they are earned or incurred, not when cash moves."
       },
       {
-        "term": "Working capital",
+        "term": "Working capital (extra reading, not covered in this video)",
         "definition": "the cash tied up in inventory and receivables, net of what suppliers fund through payables."
       },
       {
@@ -264,7 +271,8 @@ export const LESSONS: Lesson[] = [
       "Change at scale is a campaign, not an announcement. The unit of failure is rarely the idea; it is the sequence.",
       "Kotter's eight steps, used honestly: create urgency, build a guiding coalition, form a vision, enlist volunteers, enable action by removing barriers, generate short-term wins, sustain acceleration, and institute the change in systems and culture. The framework's real value is diagnostic: most failed changes skipped a step, and the skipped step predicts the failure mode (no coalition, and middle management quietly starves it; no short-term wins, and belief collapses before the payoff arrives).",
       "Lewin's older, shorter map still works: unfreeze (make the current state feel untenable), change (move, with support), refreeze (lock the new way into systems, metrics, and habits). Most corporate change fails at refreezing: the project ends, the old metrics return, and so does the old behavior.",
-      "Resistance is information. People resist losses (status, competence, relationships, security) far more than they resist change itself. The manager's job is to find which loss is real and address it, not to label resisters as negative. Some resistance is the design's fault, and the resisters are the only ones who can see it.",
+      "Resistance is information. People resist losses (status, competence, relationships, security) far more than they resist change itself. The manager's job is to find which loss is real and address it, not to label resisters as negative. Some resistance is the design's fault, and the resisters are the only ones who can see it. The losses are concrete: a badge, a mastered tool, a familiar desk, a trusted team. The expert of twenty years who becomes a beginner again is doing arithmetic about what the change costs them, not being difficult. And the loudest critic may be unpaid consulting: sometimes the people pushing back are the only ones who can see the design flaw.",
+      "Short-term wins deserve precision, because a fake win is worse than none. A real win is visible, unambiguous, and unmistakably caused by the change: a defect rate halved at the pilot plant, a delivery time cut that customers noticed. A declared win, a launch party, a milestone that was really just a meeting, teaches the organization that the change is theater, and theater is the one lesson employees never unlearn.",
       "Change portfolios: large organizations run many changes at once, and the binding constraint is the attention and trust of the same frontline people. Sequencing, pausing, and visibly killing low-value initiatives are leadership acts; change fatigue is a management output, not an employee attitude.",
       "Restructuring as a special case: delayering and reorganizing are sometimes necessary, and the evidence is that they fail when treated as cost exercises alone. Survivors watch what the new structure rewards; if nothing about decisions, information, or incentives changed, only the chart did."
     ],
@@ -290,7 +298,7 @@ export const LESSONS: Lesson[] = [
         "definition": "creating the felt need that makes the current state unacceptable enough to leave."
       }
     ],
-    "anchorExample": "Meridian is rolling out a new scheduling and inventory system across 8 plants. Eighteen months in, 3 of 8 plants are live, which is 3 / 8 = 37.5 percent adoption, and the other five run the old spreadsheets \"until things settle down.\" The diagnosis, step by step: urgency was real (a stockout crisis started it), a coalition existed at headquarters, but no plant manager sat on it, so the coalition had power without credibility on the floor. Short-term wins were never published, so the two live plants' improvements stayed local knowledge. Worst, the old plant scorecard still rewards the old behavior, output per shift with no credit for inventory accuracy, so the change was never refrozen into the measurement system. The fix is not more communication. It is coalition seats for plant managers, published wins, and a scorecard change, in that order.",
+    "anchorExample": "Meridian is rolling out a new scheduling and inventory system across 8 plants. Eighteen months in, 3 of 8 plants are live, which is 3 / 8 = 37.5 percent adoption, and the other five run the old spreadsheets \"until things settle down.\" The diagnosis, step by step: urgency was real (a stockout crisis started it), a coalition existed at headquarters, but no plant manager sat on it, so the coalition had power without credibility on the floor. Short-term wins were never published, so the three live plants' improvements stayed local knowledge. Worst, the old plant scorecard still rewards the old behavior, output per shift with no credit for inventory accuracy, so the change was never refrozen into the measurement system. The fix is not more communication. It is coalition seats for plant managers, published wins, and a scorecard change, in that order.",
     "walkAway": [
       "Diagnose a stalled change by finding the skipped step. The failure mode names it.",
       "Resistance is usually a loss you have not addressed, and sometimes it is the design flaw you needed to hear about.",
@@ -302,8 +310,9 @@ export const LESSONS: Lesson[] = [
     "title": "Governance, Ethics, and Risk",
     "youtubeId": null,
     "coreConcepts": [
-      "Governance is the system that decides who decides, who watches them, and what happens when they are wrong: boards, audit and compensation committees, external auditors, and disclosure rules. Its purpose is to protect the owners (and increasingly other stakeholders) from the people running the company day to day.",
-      "The agency problem: managers (agents) run the company for owners (principals) whose money is at stake, and their interests diverge predictably, empire building, risk avoidance or risk gambling, short-term results at long-term cost. Governance mechanisms (independent directors, audited statements, incentive design, takeover pressure) exist to narrow that gap, and each has a failure mode of its own.",
+      "Governance is the system that decides who decides, who watches them, and what happens when they are wrong: boards, audit and compensation committees, external auditors, and disclosure rules. Its purpose is to protect the owners from the people running the company day to day.",
+      "The agency problem: managers (agents) run the company for owners (principals) whose money is at stake, and their interests diverge predictably, empire building, risk avoidance or risk gambling, short-term results at long-term cost. Governance mechanisms (independent directors, incentive design, disclosure rules, and external auditors) exist to narrow that gap, and each has a failure mode of its own.",
+      "Extra reading (not covered in this video): governance is increasingly framed as protecting other stakeholders as well as owners, and wider treatments also list audited statements and takeover pressure among the mechanisms that narrow the agency gap.",
       "Incentives are the sharp edge: pay people on a measure and they will produce the measure, including by gaming it. Every major corporate scandal of the last decades has an incentive design and a control failure at its center, usually a target that could only be hit dishonestly, plus people who noticed and stayed silent. Design metrics in pairs (growth with returns, volume with quality, speed with safety) so gaming one side shows up on the other.",
       "Internal control, the manager's layer: segregation of duties (no one person requests, approves, and pays), authorization limits, reconciliations, and physical and system access controls. Controls are not bureaucracy; they are what make honesty the easy path and fraud the hard one.",
       "Ethical decision-making as a working method: check the law (the floor, not the ceiling), check the contract and the code, then apply the tests that catch what rules miss: the publicity test (would this survive the front page), the reversal test (would I accept this done to me), and the long-view test (what does this teach everyone watching). When tests conflict, escalate and document rather than improvise alone.",
@@ -315,7 +324,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the conflict when people managing other people's money pursue their own interests instead."
       },
       {
-        "term": "Independent director",
+        "term": "Independent director (extra reading, not covered in this video)",
         "definition": "a board member with no material ties to the company beyond the board seat."
       },
       {
@@ -323,7 +332,7 @@ export const LESSONS: Lesson[] = [
         "definition": "splitting a sensitive process across people so no single person can complete and conceal a bad act."
       },
       {
-        "term": "Incentive gaming",
+        "term": "Incentive gaming (extra reading, not covered in this video)",
         "definition": "hitting a measured target by manipulating the measure rather than improving the reality."
       },
       {
@@ -351,11 +360,11 @@ export const LESSONS: Lesson[] = [
     ],
     "keyTerms": [
       {
-        "term": "Case method",
+        "term": "Case method (extra reading, not covered in this video)",
         "definition": "learning and deciding through one detailed, realistic situation analyzed end to end."
       },
       {
-        "term": "Diagnosis",
+        "term": "Diagnosis (extra reading, not covered in this video)",
         "definition": "the evidence-based identification of the few causes that explain most of the symptoms."
       },
       {
