@@ -356,11 +356,16 @@ export const LESSONS: Lesson[] = [
     "title": "Ethics and Claims",
     "youtubeId": null,
     "coreConcepts": [
-      "Substantiation means the advertiser must hold evidence for a claim before making it, not go find evidence after a complaint. Testimonials and cherry-picked results do not substitute for typical results.",
-      "Comparative and discount claims are only honest against a genuine reference: a price the product actually sold at, a competitor's real current price, a test that actually ran.",
-      "Paid endorsements must be disclosed in a way a normal viewer cannot miss. An undisclosed paid review is deception even if every word in it is true.",
-      "Dark patterns are interface choices designed to push people into actions they did not intend: hidden fees revealed at the last step, preselected add-ons, fake countdowns, confirm-shaming, and cancellation flows built to exhaust.",
-      "Enforcement is real (regulators fine and force corrections), but the deeper cost is trust: marketing runs on the audience believing the next claim, and every exposed trick taxes every future message."
+      "Substantiation means the advertiser must hold evidence for a claim before making it, not go find evidence after a complaint. If you say a product improves something by 30 percent, you need a competent test that actually measured that improvement, on a reasonable number of people, under conditions like real use. Testimonials and cherry-picked results do not substitute for typical results.",
+      "Every improvement claim hides a comparison, and the first test of any claim is to ask: compared to what? A percentage with no baseline has no meaning: compared to water, compared to coffee, compared to a nap? A claim that cannot name its comparison has not earned its number.",
+      "Self-reported results are not measured results. People who expect to feel sharper usually report feeling sharper, so a survey of how users felt is weaker evidence than a test that measured what they did.",
+      "The strength of a claim can never exceed the strength of the evidence. A study of twelve people can honestly support \"some early users reported,\" and nothing stronger. Regulators in most countries enforce this, but the professional standard is higher than the legal one: would this claim survive your customer reading the study themselves? If not, rewrite the claim until it would.",
+      "Paid endorsements must be disclosed in a way a normal viewer cannot miss: a clear \"Paid partnership\" or a plain \"#ad\" at the start, in a place they will actually see, in words they actually understand. Burying it in a wall of hashtags, or hinting with \"thanks to our friends,\" does not count, and an undisclosed paid review is deception even if every word in it is true. Disclosure does not weaken the message in practice: audiences are so used to sponsored content that hiding it reads as the one dishonest thing in an otherwise normal ad, and the cover-up costs more trust than the sponsorship ever would.",
+      "Dark patterns are design choices built to trick people into actions they did not intend: pre-checked add-ons that quietly raise the price, countdown timers that reset forever and manufacture urgency that does not exist, free trials that are easy to start and deliberately miserable to cancel, and shame wording on the decline button, like \"No, I hate saving money.\" Each one converts a customer's mistake into your revenue, and the refund requests, chargebacks, reviews, and regulator attention that follow cost far more than the trick earned.",
+      "Reviews and testimonials are the proof future customers trust most, and the same rules cover them. Real reviews from real customers, shown with their rough edges, persuade. Invented reviews, paid reviews dressed as spontaneous ones, and cherry-picked star ratings with the failures deleted are claims without substantiation. Protect the real ones, and answer the angry ones in public, calmly: they are worth more than the perfect ones, because they prove the rest are genuine.",
+      "Marketing is a repeated game, and trust is the asset it compounds. Every honest claim kept is a deposit. Every trick discovered is a withdrawal with interest, because the customer does not just leave; they tell people, and their story is more believable than your ads. Trust sits behind brand equity, repeat purchases, and low acquisition costs.",
+      "Enforcement is real (regulators fine and force corrections), but the deeper cost is trust: marketing runs on the audience believing the next claim, and every exposed trick taxes every future message.",
+      "Extra reading beyond the video: hidden fees revealed at the last step. Marketers and regulators also count a fee that stays invisible until the final payment step as a dark pattern. The video's four examples do not include it; its list is pre-checked add-ons, resetting countdowns, hard-to-cancel trials, and shame wording."
     ],
     "keyTerms": [
       {
@@ -377,14 +382,14 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Reference price",
-        "definition": "the genuine earlier or prevailing price a discount is measured against."
+        "definition": "(extra reading: not named in this video; the video never works a discount or a price) the genuine earlier or prevailing price a discount is measured against."
       },
       {
         "term": "Deceptive scarcity",
-        "definition": "claiming limited stock or time that does not actually exist."
+        "definition": "(extra reading: not named in this video; the video teaches the idea once, unnamed, in the countdown timers that manufacture urgency that does not exist) claiming limited stock or time that does not actually exist."
       }
     ],
-    "anchorExample": "Honest version: a jacket genuinely sold at $50 for months and goes on sale at $30. Discount: ($50 minus $30) divided by $50 = 0.40, so \"40 percent off\" is true. Deceptive version: the same jacket is advertised as \"75 percent off, was $100,\" but it never sold at $100 anywhere. Against its genuine prevailing price of $40 at other sellers, the real saving at $25 would be ($40 minus $25) divided by $40 = 0.375, about 37.5 percent, not 75. Lesson: the percent is arithmetic. The honesty lives in the reference price.",
+    "anchorExample": "A drink company wants to say, \"Our drink improves focus by 40 percent.\" The evidence: one study, 30 people, who drank it and rated their own focus on a survey, with no comparison group drinking anything else. Three problems, in order. First, 30 people is a small sample, so the result could easily be luck. Second, self-reported focus is not measured focus; people who expect to feel sharper usually report feeling sharper. Third, with no comparison group, the 40 percent has no baseline: compared to water, compared to coffee, compared to a nap? The honest rewrite, given this evidence, is: \"In a small early test, drinkers said they felt more focused.\" No percentage survives, because the evidence cannot carry one. Separate practice example (extra reading: it works reference pricing, a discount skill the video does not use): Honest version: a jacket genuinely sold at $50 for months and goes on sale at $30. Discount: ($50 minus $30) divided by $50 = 0.40, so \"40 percent off\" is true. Deceptive version: the same jacket is advertised as \"75 percent off, was $100,\" but it never sold at $100 anywhere. Against its genuine prevailing price of $40 at other sellers, the real saving at $25 would be ($40 minus $25) divided by $40 = 0.375, about 37.5 percent, not 75. Lesson: the percent is arithmetic. The honesty lives in the reference price.",
     "walkAway": [
       "Evidence first, claim second. If you cannot show the proof today, the claim does not run today.",
       "A disclosure you have to hunt for is not a disclosure.",
