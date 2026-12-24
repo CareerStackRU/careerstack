@@ -1432,7 +1432,7 @@ const managementProjects: CatalogItem[] = [
     resumeLine:
       "Built a six year workforce tracker for Walmart from its SEC 10-K human capital disclosures in Excel, calculating revenue per associate and identifying divestitures as the driver of a 200,000 person headcount decline",
     datasetNote:
-      "The data is Walmart Inc.'s own Human Capital Management disclosures in its Form 10-K filings on SEC EDGAR (fiscal 2019 through the latest filing). SEC filings are public disclosure documents, free for student project and portfolio use; the figures are rounded by Walmart and the wording shifts slightly year to year, and the project teaches students to note that. " +
+      "The data is Walmart Inc.'s own Human Capital Management disclosures in its Form 10-K filings on SEC EDGAR (fiscal 2021 through fiscal 2026). SEC filings are public disclosure documents, free for student project and portfolio use; the figures are rounded by Walmart and the wording shifts slightly year to year, and the project teaches students to note that. " +
       DATASET_NOTE,
   },
   {
