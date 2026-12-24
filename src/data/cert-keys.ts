@@ -14,6 +14,8 @@ import { KEY as marketingL3Key } from "./certs/brand-strategy-and-campaign-leade
 import { KEY as managementFoundationsKey } from "./certs/management-foundations-key";
 import { KEY as managementL2Key } from "./certs/leading-teams-and-people-key";
 import { KEY as managementL3Key } from "./certs/strategy-and-operations-management-key";
+import { KEY as supplyChainL2Key } from "./certs/inventory-management-key";
+import { KEY as supplyChainL3Key } from "./certs/logistics-and-distribution-key";
 
 /**
  * SERVER-ONLY answer keys for every certification with the learning
@@ -37,6 +39,8 @@ export const CERT_KEYS: Record<string, CertKey> = {
   "management-foundations": managementFoundationsKey,
   "leading-teams-and-people": managementL2Key,
   "strategy-and-operations-management": managementL3Key,
+  "inventory-management": supplyChainL2Key,
+  "logistics-and-distribution": supplyChainL3Key,
 };
 
 export function getCertKey(slug: string): CertKey | undefined {

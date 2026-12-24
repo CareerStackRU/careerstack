@@ -17,6 +17,8 @@ import * as marketingL3 from "./certs/brand-strategy-and-campaign-leadership";
 import * as managementFoundations from "./certs/management-foundations";
 import * as managementL2 from "./certs/leading-teams-and-people";
 import * as managementL3 from "./certs/strategy-and-operations-management";
+import * as supplyChainL2 from "./certs/inventory-management";
+import * as supplyChainL3 from "./certs/logistics-and-distribution";
 
 export type { Assessment, AssessmentQuestion, Lesson } from "./foundations-content";
 
@@ -111,6 +113,16 @@ export const CERT_CONTENT: Record<string, CertContent> = {
     "strategy-and-operations-management",
     "/management/certifications/strategy-and-operations-management",
     managementL3,
+  ),
+  "inventory-management": cert(
+    "inventory-management",
+    "/supply-chain/certifications/inventory-management",
+    supplyChainL2,
+  ),
+  "logistics-and-distribution": cert(
+    "logistics-and-distribution",
+    "/supply-chain/certifications/logistics-and-distribution",
+    supplyChainL3,
   ),
 };
 
