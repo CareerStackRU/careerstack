@@ -399,9 +399,13 @@ export const LESSONS: Lesson[] = [
       "Capital budgeting is the first question, answered with the tools from Video 4: forecast the project's cash flows, discount them, accept positive NPV projects.",
       "The discount rate for those decisions is the company's weighted average cost of capital (WACC): the blended return demanded by everyone funding the company, lenders and shareholders, weighted by how much each provides.",
       "Debt interest is tax deductible, so the cost of debt used in WACC is the after tax rate: pretax rate x (1 minus tax rate). Dividends get no such deduction, one reason debt often looks cheaper.",
-      "Cheaper is not free. More debt means fixed payments in bad years too, which raises the risk of financial distress. Capital structure is a trade off between the tax benefit of debt and the danger of too much of it.",
-      "Money already inside the company is not free either. Retained earnings carry an opportunity cost: shareholders could have received that cash and invested it themselves.",
-      "Financing choices signal information. Managers who issue new shares may be telling the market they think the stock is fully priced, which is why share prices often dip on new stock issues."
+      "Cheaper is not free. More debt means fixed payments in bad years too, which raises the risk of financial distress. The right mix balances cheapness against survival, trading the tax benefit of debt against the danger of too much of it. (Extra reading beyond the video: the formal name for that funding mix is capital structure. The video teaches the mix in plain words and uses neither that term nor tax shield for interest's tax deduction.)",
+      "When projects do earn more than their funding costs, managers face the happiest argument in finance: reinvest the profits into more positive NPV projects, or return cash to owners as dividends and buybacks. Growing firms usually reinvest, because their opportunity list is rich. Mature firms with few good projects should hand the cash back, because money parked in a company without good uses tends to find bad ones.",
+      "Good teams interrogate their own forecasts before trusting them. They ask which single assumption the NPV depends on most, rerun the numbers with that assumption at its pessimistic end, and see whether the project survives. If a five percent dip in sales flips the sign, the honest conclusion is not that the project is bad. It is that the decision is really a bet on that one assumption, and it should be debated as a bet, openly, instead of hiding inside an average.",
+      "Two traps ambush even careful teams. The first is the sunk cost: money already spent feels like a reason to continue, and it is not. A half-built project that no longer clears the bar should be stopped, because the spent money is gone under every future. Only future cash counts.",
+      "The second trap is ignoring what the chosen project displaces: the warehouse expansion that consumes the land the future factory needed. Good capital budgeting prices the road not taken, every time, or the spreadsheet quietly lies by omission.",
+      "Extra reading beyond the video: money already inside the company is not free either. Retained earnings carry an opportunity cost: shareholders could have received that cash and invested it themselves. The video touches internal cash only in passing and names neither retained earnings nor opportunity cost.",
+      "Extra reading beyond the video: financing choices signal information. Managers who issue new shares may be telling the market they think the stock is fully priced, which is why share prices often dip on new stock issues. The video never mentions signaling or issuing shares."
     ],
     "keyTerms": [
       {
@@ -422,11 +426,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Capital structure",
-        "definition": "the mix of debt and equity a company uses to fund itself."
+        "definition": "the mix of debt and equity a company uses to fund itself. (Extra reading beyond the video.)"
       },
       {
         "term": "Tax shield",
-        "definition": "the tax saving created because interest payments are tax deductible."
+        "definition": "the tax saving created because interest payments are tax deductible. (Extra reading beyond the video.)"
       },
       {
         "term": "Retained earnings",
@@ -435,13 +439,21 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Dividend",
         "definition": "a cash payment from the company to its shareholders."
+      },
+      {
+        "term": "Buyback",
+        "definition": "the company buying back its own shares, one of the two ways (with dividends) to return cash to owners."
+      },
+      {
+        "term": "Sunk cost",
+        "definition": "money already spent, gone under every future. Only future cash counts in a decision."
       }
     ],
-    "anchorExample": "A company is funded 60 percent by equity costing 9 percent and 40 percent by debt costing 5 percent before tax. The tax rate is 25 percent. After tax cost of debt: 5% x (1 minus 0.25) = 3.75 percent. WACC = 0.60 x 9% + 0.40 x 3.75% = 5.4% + 1.5% = 6.9 percent. Meaning: a new project of average risk must earn more than 6.9 percent a year to create value. A project returning 6 percent destroys value even though 6 percent sounds like a good return, because the investors funding it demand 6.9.",
+    "anchorExample": "A company is funded 60 percent by equity costing 9 percent and 40 percent by debt costing 5 percent before tax. The tax rate is 25 percent. After tax cost of debt: 5% x (1 minus 0.25) = 3.75 percent. WACC = 0.60 x 9% + 0.40 x 3.75% = 5.4% + 1.5% = 6.9 percent. Meaning: a new project of average risk must earn more than 6.9 percent a year to create value. A project returning 6 percent destroys value even though 6 percent sounds like a good return, because the investors funding it demand 6.9. Second act, the factory run (the same teaching example, continued in the video): a factory project costs 100,000 today and is expected to return 30,000 a year for five years, discounted at the WACC from the blend above. Discount rate: the firm's WACC, 6.9 percent, from the blend. Present value of the five receipts: discounting five equal payments of 30,000 at 6.9 percent gives each year less weight; together they are worth about 123,336 in today's dollars. NPV = about 123,336 minus 100,000 = about plus 23,336. Meaning: the project clears the bar with room to spare, so it earns approval. The size of that cushion tells the board how much forecasting error the decision can survive. A project with NPV near zero is a coin flip wearing a spreadsheet; a project with a fat cushion is a decision you can defend.",
     "walkAway": [
       "WACC is the hurdle every project must clear. It is set by the market's demands, not by management's hopes.",
       "Debt's tax shield makes it cheaper, and its fixed payments make it dangerous. Both facts are always true at once.",
-      "Internal cash has an opportunity cost. \"We already have the money\" is never a reason to fund a weak project."
+      "Extra reading beyond the video: internal cash has an opportunity cost. \"We already have the money\" is never a reason to fund a weak project."
     ]
   },
   {
