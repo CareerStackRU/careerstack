@@ -317,11 +317,13 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Form 10-K is the audited annual report every US public company files with the SEC. It is free on EDGAR, the SEC's filing database.",
+      "The 10-K has four parts. Part One describes the business and its risks. Part Two holds the financial statements. Parts Three and Four cover leadership, pay, and exhibits. You will live mostly in Part Two.",
       "Layout that matters: Item 7 is MD&A (Management's Discussion and Analysis), management's own explanation of the results. Item 8 holds the financial statements and notes. Item 1 is the business description, Item 1A is risk factors.",
-      "The three core statements appear in Item 8 as the consolidated statements of operations (income statement), balance sheet, and cash flows, usually with two or three years side by side.",
-      "The notes to the financial statements are part of the statements, not an appendix to skip. The first note, summary of significant accounting policies, states the rules the company chose: revenue recognition, inventory method, depreciation lives.",
-      "The auditor's report sits with the statements and states whether the statements are fairly presented. An unqualified (clean) opinion is the normal, good outcome.",
-      "MD&A explains; the statements prove. When the two disagree, trust the statements and the notes."
+      "Four statements appear in Item 8, in this order: the income statement, the balance sheet, the cash flow statement, and the statement of changes in equity. Each shows comparative columns, usually three years of income and cash flow and two years of balance sheets, so trends are built into the document.",
+      "Before the statements sits the auditor's report, an independent firm's signed opinion on whether the statements are fairly presented. A clean opinion is the normal, good outcome.",
+      "The notes to the financial statements are part of the statements, not an appendix to skip. The first note, significant accounting policies, tells you the rules the company chose: how it recognizes revenue, how it values inventory, how it spreads costs. (Extra reading: the policies note is also where a filing spells out specifics such as the lives it uses for depreciation; the video describes this only as how it spreads costs.)",
+      "MD&A explains; the statements prove. Read them as a pair, on purpose: the statements give you the numbers, the MD&A gives you management's story about the numbers, and your job is to check whether the story and the numbers agree.",
+      "The practical EDGAR route: search the company by name or stock ticker on EDGAR, open its filing index, filter the form type to 10-K, then use the financial report viewer or the table of contents to jump straight to Item 8. Pull up the income statement and the cash flow statement side by side, and keep the notes one click away. The whole setup takes about five minutes and costs nothing."
     ],
     "keyTerms": [
       {
@@ -341,19 +343,24 @@ export const LESSONS: Lesson[] = [
         "definition": "disclosures that explain policies, details, and commitments behind the statement numbers."
       },
       {
+        "term": "Statement of changes in equity",
+        "definition": "the fourth statement in Item 8, alongside the income statement, balance sheet, and cash flow statement."
+      },
+      {
         "term": "Unqualified opinion",
-        "definition": "an auditor's conclusion that the statements are fairly presented in all material respects."
+        "definition": "an auditor's conclusion that the statements are fairly presented in all material respects. (Extra reading, not covered in this video.)"
       },
       {
         "term": "Consolidated statements",
-        "definition": "statements combining a parent company and its subsidiaries into one set of numbers."
+        "definition": "statements combining a parent company and its subsidiaries into one set of numbers. (Extra reading, not covered in this video.)"
       }
     ],
-    "anchorExample": "A company's consolidated statements of operations show revenue of $2,000 million last year and $2,300 million this year. Growth = ($2,300M − $2,000M) ÷ $2,000M = $300M ÷ $2,000M = 15 percent. Now check the cash flow statement before celebrating: if operating cash flow fell while revenue rose 15 percent, the notes and MD&A need to explain where the cash went, usually receivables or inventory. The statements cross check each other; that is the skill this video teaches.",
+    "anchorExample": "Riverbend Outdoors is a made-up company with invented figures, the same example the video reads. You open its 10-K and start at the income statement in Item 8. Revenue across the three columns reads $410 million, $455 million, then $470 million. Growth, first step: ($455M − $410M) ÷ $410M = $45M ÷ $410M = about 11 percent. Growth, second step: ($470M − $455M) ÷ $455M = $15M ÷ $455M = about 3 percent. Growth is slowing. Net income for the latest year is $21 million. Now flip to the cash flow statement and find operating cash flow for the same year: $9 million. Profit of $21 million against operating cash of $9 million: that gap is your research assignment. Hunt the gap in four rooms. One: the balance sheet, where receivables jumped, so customers are paying more slowly, or sales were pushed late in the year. Two: the notes, which explain a change in how Riverbend books returns. Three: Item 7, the MD&A: check whether management mentions any of this, or only celebrates the revenue line. Four: Item 1A, the risk factors in Part One, where the company must list what could hurt it. Second practice example (separate from the Riverbend example used in the video; it works a two-year growth computation on different figures): A company's income statement shows revenue of $2,000 million last year and $2,300 million this year. Growth = ($2,300M − $2,000M) ÷ $2,000M = $300M ÷ $2,000M = 15 percent. Now check the cash flow statement before celebrating: if operating cash flow fell while revenue rose 15 percent, the notes and MD&A need to explain where the cash went, usually receivables or inventory. The statements cross check each other; that is the skill this video teaches.",
     "walkAway": [
       "Item 8 has the statements and notes, Item 7 has management's story, Item 1A has the risks.",
-      "Read the accounting policies note first. It tells you which rules produced every number after it.",
-      "Compare the statements against each other. Revenue up and operating cash down is a question, not a conclusion."
+      "Read in this order: the auditor's report first (that is the video's habit; a warning there reframes everything after it), then the accounting policies note, which tells you which rules produced every number after it, then the statements.",
+      "Compare the statements against each other. Revenue up and operating cash down is a question, not a conclusion.",
+      "Never read one year alone. A single year is a claim; three years of columns is evidence."
     ]
   },
   {
