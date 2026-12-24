@@ -149,11 +149,14 @@ grant select, insert, update, delete on public.twofa_challenges to service_role;
 -- RLS enabled before data exists, students only ever touch their
 -- OWN rows, base table grants included (the Dec 23 lesson).
 --
--- cert_steps: one row per (student, certification, step). A step is
--- a video (status 'completed'), a quiz, or the final (status
--- 'passed'). best_score keeps the student's best percentage on an
--- assessment; attempts counts graded attempts. Passing is sticky:
--- once 'passed', later attempts never un-pass the step.
+-- cert_steps: one row per (student, certification, step). A video
+-- step is 'completed' when the student marks it done. A quiz or
+-- final step gets a row on its first graded attempt: 'passed' once
+-- the student passes, 'completed' while attempts exist but no pass
+-- yet (the pathway logic only treats 'passed' as done for
+-- assessments). best_score keeps the student's best percentage;
+-- attempts counts graded attempts. Passing is sticky: once
+-- 'passed', later attempts never un-pass the step.
 --
 -- assessment_attempts: append-only log of every graded attempt,
 -- answers included, so a student (and only the student) can review

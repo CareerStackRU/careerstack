@@ -1,7 +1,14 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CatalogDetail from "@/components/CatalogDetail";
+import {
+  CertHomeHeader,
+  CertHomeLive,
+  CertHomeMapFallback,
+} from "@/components/CertHome";
 import { certifications, getCertification } from "@/data/catalog";
+import { FOUNDATIONS_SLUG } from "@/lib/cert";
 
 export function generateStaticParams() {
   return certifications.map((c) => ({ slug: c.slug }));
@@ -25,5 +32,20 @@ export default async function CertificationPage({
   const { slug } = await params;
   const certification = getCertification(slug);
   if (!certification) notFound();
+
+  // Supply Chain Foundations is the first cert with the full learning
+  // experience built: its home is the progress map. The other certs
+  // keep the catalog detail page until their content lands.
+  if (slug === FOUNDATIONS_SLUG) {
+    return (
+      <div className="mx-auto w-full max-w-4xl px-4 py-14 sm:px-6">
+        <CertHomeHeader item={certification} />
+        <Suspense fallback={<CertHomeMapFallback />}>
+          <CertHomeLive slug={slug} />
+        </Suspense>
+      </div>
+    );
+  }
+
   return <CatalogDetail item={certification} kind="certification" />;
 }

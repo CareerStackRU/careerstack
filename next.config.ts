@@ -2,11 +2,11 @@ import type { NextConfig } from "next";
 
 /**
  * Security headers on every response (accounts chunk, Dec 13, 2026).
- * The CSP is deliberately conservative for a site with no third-party
- * embeds yet: only our own origin, Supabase (auth/data), and inline
- * scripts/styles that Next.js and the theme init script require. If a
- * YouTube embed lands later (project demo videos), frame-src must be
- * widened for youtube-nocookie.com at that point, deliberately.
+ * The CSP is deliberately conservative: only our own origin,
+ * Supabase (auth/data), and inline scripts/styles that Next.js and
+ * the theme init script require. frame-src is widened for exactly
+ * one host, youtube-nocookie.com, for the unlisted lesson and demo
+ * video embeds (cert experience build, Dec 23, 2026), deliberately.
  */
 const securityHeaders = [
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -29,6 +29,7 @@ const securityHeaders = [
       "img-src 'self' data: https:",
       "font-src 'self' data:",
       "connect-src 'self' https://*.supabase.co wss://*.supabase.co",
+      "frame-src https://www.youtube-nocookie.com",
       "frame-ancestors 'none'",
       "base-uri 'self'",
       "form-action 'self'",
