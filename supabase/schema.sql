@@ -126,3 +126,15 @@ create index if not exists twofa_challenges_user_idx
 -- ------------------------------------------------------------------
 grant select, insert, update, delete on public.profiles to authenticated;
 grant select, insert, update, delete on public.progress to authenticated;
+
+-- ------------------------------------------------------------------
+-- Service role grants (added late Dec 23, 2026). The 2FA send route
+-- failed for hours with Postgres 42501 ("permission denied for table
+-- profiles", surfaced as no_profile) because service_role bypasses
+-- RLS but still needs base table grants, and it had none. The Vercel
+-- key was correct all along. twofa_challenges is granted ONLY to
+-- service_role, which matches its no-user-policies design above.
+-- ------------------------------------------------------------------
+grant select, insert, update, delete on public.profiles to service_role;
+grant select, insert, update, delete on public.progress to service_role;
+grant select, insert, update, delete on public.twofa_challenges to service_role;
