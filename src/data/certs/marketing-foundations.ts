@@ -224,39 +224,38 @@ export const LESSONS: Lesson[] = [
     "title": "Social Media Marketing",
     "youtubeId": null,
     "coreConcepts": [
-      "Platforms are not interchangeable. Each has a native job: LinkedIn for professional identity and B2B reach, Instagram and TikTok for visual discovery and entertainment, YouTube for search-driven depth, X for fast commentary. Content built for one platform's job underperforms when pasted into another's.",
-      "Organic social is unpaid distribution: you earn reach by being worth attention. Paid social buys placement and targeting on top of the same feeds.",
-      "Engagement (likes, comments, shares, saves) signals that content held attention or felt useful. It does not, by itself, signal intent to buy.",
-      "Not all engagement is equal. A share puts your content in front of someone else's audience and a save signals future use; both are stronger signals than a reflexive like.",
-      "Engagement rate must state its denominator: engagements divided by reach (people who saw it) and engagements divided by followers give very different numbers for the same post."
+      "Platforms are not interchangeable pipes; each is a different room with different behavior. Short video platforms reward entertainment and discovery. Image platforms reward visual identity and aspiration. Discussion platforms reward genuine participation and punish obvious selling. Professional platforms reward expertise and career value. The same post can be perfect in one room and tone-deaf in another, so professionals ask what the room rewards, not just what to post.",
+      "Organic versus paid. Organic social is everything you publish without paying for placement: your posts, your replies, your presence. It builds slowly and is where your brand's real voice gets proven. Paid social is rented reach: fast and controllable, in front of people who have never heard of you. They work best together: let organic content show what people genuinely respond to, then put paid money behind the proven ideas.",
+      "Rank engagement by what it costs the viewer. A like is the cheapest action on the internet: half a second, no commitment, mild approval only. A share is an endorsement. A save is utility. A comment with real words means the content started a thought. A click through or a follow means interest survived contact with the content. Ranked this way, you stop chasing applause and start reading evidence.",
+      "Saves and shares per reach, tracked over time, are the signal beginners overlook. A single post can spike by luck, but a rising save rate across twenty posts means your content is becoming genuinely more useful to a real audience. Trends in your own honest signals beat any viral screenshot from another account.",
+      "Follower counts mislead. A hundred thousand followers who ignore you are worth less than five thousand who share, save, and buy. Platforms distribute content based on how people respond to each post, not on how many followers the account collected years ago. Your real audience is the people who respond now.",
+      "Two habits separate professional accounts from hopeful ones. A sustainable rhythm: posting consistently at a pace the team can hold for a year beats a frantic month followed by silence. And participation: replying to comments, answering questions, and joining conversations is the content working twice, because every thoughtful reply is seen by everyone who reads the thread. Accounts that only broadcast feel like billboards; accounts that converse feel like neighbors, and neighbors get recommended.",
+      "Extra reading beyond the video: the denominator discipline. Marketers often name the video's rates \"engagement rate\" and insist a rate is meaningless without its base stated: the same post's engagements divided by reach (people who saw it) and divided by followers give very different numbers. The video computes every rate against reach and never uses the term engagement rate or the followers base.",
+      "Extra reading beyond the video: platform job assignments. Marketers often map the rooms to named platforms: LinkedIn for professional identity and B2B reach, Instagram and TikTok for visual discovery and entertainment, YouTube for search-driven depth, X for fast commentary. The video names no platform and describes the rooms generically (short video, image, discussion, professional)."
     ],
     "keyTerms": [
       {
-        "term": "Reach",
-        "definition": "the number of unique people who saw a piece of content."
-      },
-      {
         "term": "Engagement",
-        "definition": "any tracked interaction with content: like, comment, share, save, or click."
-      },
-      {
-        "term": "Engagement rate",
-        "definition": "engagements divided by a stated base (reach or followers), stated as a percent."
+        "definition": "any tracked interaction with content: like, comment, share, save, or click. The video ranks these by what they cost the viewer."
       },
       {
         "term": "Organic reach",
         "definition": "people reached without paying for distribution."
       },
       {
+        "term": "Engagement rate",
+        "definition": "(extra reading: not named in this video) engagements divided by a stated base (reach or followers), stated as a percent."
+      },
+      {
         "term": "Boosted post",
-        "definition": "an organic post turned into an ad with paid distribution behind it."
+        "definition": "(extra reading: not named in this video) an organic post turned into an ad with paid distribution behind it."
       }
     ],
-    "anchorExample": "A brand with 50,000 followers posts a short video. The platform shows it to 18,000 people (reach). Interactions: 1,080 likes, 90 comments, 130 shares, 100 saves. Total engagements: 1,080 + 90 + 130 + 100 = 1,400. Engagement rate by reach: 1,400 divided by 18,000 = 0.078, about 7.8 percent. Engagement rate by followers: 1,400 divided by 50,000 = 0.028, or 2.8 percent. Same post, two very different numbers. Any engagement rate quoted without its denominator is meaningless.",
+    "anchorExample": "Post A reaches 50,000 people and gets 2,500 likes. Like rate: 2,500 divided by 50,000 = 5 percent. It also gets 40 shares and 25 saves. Total meaningful actions for Post A: 2,500 + 40 + 25 = 2,565, out of 50,000 reached, about 5 percent. Post B reaches 10,000 people and gets 900 likes. Like rate: 900 divided by 10,000 = 9 percent. It also earns 300 shares and 420 saves. Total meaningful actions for Post B: 900 + 300 + 420 = 1,620, out of 10,000 reached, just over 16 percent. Post B's audience responded at about three times the rate, and its shares put it in front of new people for free. Post A won the screenshot. Post B won the marketing. Separate practice example (extra reading: it works the engagement rate denominator distinction, which the video does not name; note that its 50,000 is a follower count, a different quantity from Post A's reach of 50,000 in the video's example): a brand with 50,000 followers posts a short video. The platform shows it to 18,000 people (reach). Interactions: 1,080 likes, 90 comments, 130 shares, 100 saves. Total engagements: 1,080 + 90 + 130 + 100 = 1,400. Engagement rate by reach: 1,400 divided by 18,000 = 0.078, about 7.8 percent. Engagement rate by followers: 1,400 divided by 50,000 = 0.028, or 2.8 percent. Same post, two very different numbers. Any engagement rate quoted without its denominator is meaningless.",
     "walkAway": [
-      "Choose the platform by the job it does for your buyer, not by where your content is easiest to make.",
-      "Engagement measures attention, not demand. Treat it as a content quality signal, then verify demand with clicks, signups, and sales.",
-      "Always state the denominator. A rate without a base is a number designed to impress, not inform."
+      "Match the message to the room. Each platform rewards different behavior, so ask what the room rewards and whether your message belongs there.",
+      "Rank engagement by cost to the viewer. Shares, saves, and real comments signal far more than likes ever will, and a rising save rate across many posts is the trend that matters.",
+      "Follower counts mislead, and habits win. Five thousand people who share, save, and buy beat a hundred thousand who ignore you; a sustainable rhythm and real participation are what separate professional accounts from hopeful ones."
     ]
   },
   {
