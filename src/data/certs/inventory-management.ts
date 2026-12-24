@@ -13,13 +13,13 @@ export const LESSONS: Lesson[] = [
     "title": "Why Inventory Exists and What It Costs",
     "youtubeId": null,
     "coreConcepts": [
-      "Inventory performs five functions: decoupling (letting steps that run at different speeds work independently), cycle stock (the working quantity between replenishments, created by batch ordering and batch production), safety stock (the buffer against variability), pipeline stock (goods ordered or in transit), and anticipation stock (built ahead of a season, promotion, or shutdown).",
+      "Inventory performs five functions: decoupling (letting steps that run at different speeds work independently), cycle stock (the working quantity between replenishments, created by batch ordering and batch production), safety stock (the buffer against variability), pipeline stock (everything you have paid for that is still moving: on a truck, on a ship; you own it, but you cannot sell it yet), and anticipation stock (built ahead of a season, promotion, or shutdown).",
       "Stock is never free and never pointless by default. Every pile of inventory is performing one of those functions, or it is waste left over from a function that ended. The planner's first question about any stock is which function it serves now.",
       "Carrying cost (holding cost) has more lines than rent: cost of capital tied up in the stock, storage space, handling, insurance, taxes, shrinkage, and obsolescence. It is quoted as a carrying rate, a percentage of inventory value per year; 20 to 30 percent is the common teaching range.",
       "Ordering cost is the fixed cost of placing and receiving one order: paperwork, approval, receiving, inspection, and any per shipment charges. It does not depend on order size, so it falls per unit as orders get bigger, which is the pressure toward large orders.",
       "Stockout cost is what an empty shelf costs: lost margin on the missed sale, expediting and premium freight to recover, production downtime when the missing item is a component, and customers who do not come back. It is the hardest of the three to measure, so many companies manage it indirectly through a service level target instead of a dollar figure (Video 4).",
       "The three costs trade against each other. Cutting stock raises stockout exposure; ordering in bulk cuts ordering cost and raises carrying cost. An inventory policy is a chosen balance of the three, and it should be chosen with all three priced, not by minimizing whichever one is loudest this quarter.",
-      "Total relevant cost for a policy: annual carrying cost on average inventory, plus annual ordering cost, plus expected annual stockout cost. Purchase cost joins the comparison only when the price itself changes with the policy, which is exactly the quantity discount case in Video 5."
+      "Total relevant cost for a policy: annual carrying cost on average inventory, plus annual ordering cost, plus expected annual stockout cost. (Extra reading beyond the video: purchase cost joins the comparison only when the price itself changes with the policy, which is exactly the quantity discount case in Video 5. The video prices exactly these three lines and never adds purchase cost.)"
     ],
     "keyTerms": [
       {
@@ -41,6 +41,18 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Decoupling stock",
         "definition": "inventory that lets two steps run at their own speeds instead of in lockstep."
+      },
+      {
+        "term": "Cycle stock",
+        "definition": "the working pile between replenishments, created by batch ordering; it rises when a delivery lands and drains until the next one."
+      },
+      {
+        "term": "Safety stock",
+        "definition": "the buffer held against variability, so a bad week of demand or a late truck does not become an empty shelf."
+      },
+      {
+        "term": "Pipeline stock",
+        "definition": "everything you have paid for that is still moving, on a truck or on a ship; you own it, but you cannot sell it yet."
       },
       {
         "term": "Anticipation stock",
