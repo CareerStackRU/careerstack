@@ -94,9 +94,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "A brand is the set of associations a customer holds about a product or company: what they expect before they buy. A logo is a label for the brand, not the brand itself.",
-      "A positioning statement has four parts: target customer, frame of reference, key benefit (point of difference), and reason to believe.",
+      "A positioning statement follows the five-slot frame from Video 2: For [customer], who [problem], this is [offer], unlike [alternative], it [key difference].",
       "Brand equity is the extra value the brand itself adds: the price premium, preference, and repeat buying a name earns beyond the physical product.",
-      "Equity shows up in measurable signals: unaided awareness, consideration, repeat rate, and the premium customers pay over an equivalent unbranded option.",
+      "You can see equity in four places: recognition (customers notice and remember you), preference (they pick you when offers look equal), trust (they forgive a mistake and try your new products), and price power (they accept a higher price because the name itself reduces their risk).",
       "Consistency compounds equity. Changing the promise, look, or voice every campaign resets recognition to near zero each time."
     ],
     "keyTerms": [
@@ -110,21 +110,21 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Unaided awareness",
-        "definition": "naming a brand in a category with no list or prompt provided."
+        "definition": "extra reading, not used in this video: naming a brand in a category with no list or prompt provided."
       },
       {
         "term": "Reason to believe",
-        "definition": "the evidence that makes a positioning claim credible."
+        "definition": "extra reading, not part of the five-slot frame taught in Video 2: the evidence that makes a positioning claim credible."
       },
       {
         "term": "Touchpoint",
-        "definition": "any moment a customer encounters the brand, from an ad to a support reply."
+        "definition": "extra reading, not used in this video: any moment a customer encounters the brand, from an ad to a support reply."
       }
     ],
-    "anchorExample": "A branded laundry detergent sells at $9.60. A store brand with near-identical cleaning performance sells at $7.20. Price premium: ($9.60 minus $7.20) divided by $7.20 = $2.40 divided by $7.20 = 0.333, about a 33 percent premium. That premium is brand equity made visible: customers pay a third more for the name, the trust, and the reduced risk they associate with it. Lesson: equity is not a vibe. It appears in prices, repeat rates, and survey recall, and it can be measured.",
+    "anchorExample": "An unbranded water bottle sells for $2, and a shop moves 1,000 of them in a month: revenue is 1,000 x $2 = $2,000. A trusted brand sells a comparable bottle for $3.50, and the shop moves 1,400 of them: revenue is 1,400 x $3.50 = $4,900. The brand added $4,900 minus $2,000 = $2,900 of monthly revenue, from a higher price and higher volume at the same time. Lesson: that double effect, charging more and selling more, is the signature of real brand equity.",
     "walkAway": [
       "The brand lives in the customer's memory, not in the design file. You manage it through every touchpoint.",
-      "A positioning statement without a reason to believe is a slogan, not a position.",
+      "Positioning is the strategy; the brand is that same idea expressed in the customer's world, repeated until it becomes familiar.",
       "Consistency is how equity accumulates. Novelty for its own sake spends the recognition you already bought."
     ]
   },
