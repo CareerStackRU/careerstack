@@ -419,9 +419,9 @@ export const projects: CatalogItem[] = [
     badge: "Real dataset",
     icon: <CartIcon className={iconClass} />,
     overview:
-      "SQL is the language supply chain data actually lives in, and this is a dataset worth querying. Walmart released real weekly sales for 45 stores and their departments, along with the holidays, markdown events, fuel prices, and local conditions around them. In this project you load it into SQL, join the tables, and answer the questions a demand planner asks: how much do holidays really lift sales, what do markdowns do to a department, and which stores behave nothing alike? The most technical project in the track, and the strongest line on the page when it's done.",
+      "SQL is the language supply chain data actually lives in, and this is a dataset worth querying. Walmart released real weekly sales for 45 stores and their departments, along with the holidays, markdown events, fuel prices, and local conditions around them. You download the dataset from Kaggle yourself, free under your own account, and build your own queryable database with the schema and loader in your kit. Then you join the tables and answer the questions a demand planner asks: how much do holidays really lift sales, what do markdowns do to a department, and which stores behave nothing alike? The most technical project in the track, and the strongest line on the page when it's done.",
     highlights: [
-      "Follow the demo video: load the Walmart tables and write your first joins",
+      "Follow the demo video: build your database from your Kaggle download and write your first joins",
       "Query weekly sales by store, department, and week across 420,000+ rows",
       "Measure the holiday effect, Super Bowl, Thanksgiving, Christmas weeks vs. normal weeks",
       "Test what promotional markdowns actually do to department sales",
@@ -429,7 +429,8 @@ export const projects: CatalogItem[] = [
       "Your turn: pick one store and build its demand profile from your own queries",
     ],
     kit: [
-      "Student database, Walmart store sales, ready to query (SQLite · 420,000+ rows)",
+      "Download guide, get the dataset from Kaggle under your own free account",
+      "Database schema and loader, build your own queryable SQLite database (420,000+ rows)",
       "Starter queries, the demo's first joins, saved as a .sql file",
       "Follow-along step sheet, every query in the demo, in order (PDF)",
       "\"Your turn\" variation brief, build one store's demand profile (PDF)",
@@ -441,11 +442,15 @@ export const projects: CatalogItem[] = [
         note: "Free and open source, the demo is recorded in it; runs on Windows, Mac, and Linux",
         href: "https://sqlitebrowser.org/dl/",
       },
+      {
+        name: "Kaggle account",
+        note: "Free; the dataset is downloaded from Kaggle under your own account and the competition terms you accept there",
+      },
     ],
     resumeLine:
       "Analyzed 420,000+ rows of Walmart store sales data in SQL, quantifying holiday and markdown effects on department-level demand across 45 stores",
     datasetNote:
-      "The dataset is Walmart's historical store sales data (2010–2012, 45 stores, store and department identifiers anonymized), released publicly by Walmart for its recruiting forecasting competition and structured here for learning. " +
+      "The dataset is Walmart's historical store sales data (2010 to 2012, 45 stores, store and department identifiers anonymized), released by Walmart for its recruiting forecasting competition on Kaggle. You download it from Kaggle yourself, under your own free account and your own acceptance of the competition terms. CareerStack provides the database schema, the loader, and the query set, and never hosts or redistributes the dataset. " +
       DATASET_NOTE,
   },
 ];
