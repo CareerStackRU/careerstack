@@ -14,7 +14,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Foundations covered delegation as an idea. The intermediate skill is calibrating it. Every delegation sits on a level of authority: report back before acting, recommend and wait, decide and report the same day, or act fully and report on the normal cycle. Name the level out loud; most delegation failures are two people assuming different levels.",
-      "Choose what to delegate by two tests: does someone else gain capability or capacity from this, and does it need your specific judgment or authority? Delegate for development and for leverage. Keep decisions only you can legitimately make (your own reports' ratings, discipline, confidential matters), and keep accountability, which never transfers.",
+      "Choose what to delegate by two tests: does someone else gain capability or capacity from this, and does it need your specific judgment or authority? Delegate for development and for leverage. Keep decisions only you can legitimately make (your own reports' ratings, discipline, confidential matters), and keep accountability, which never transfers. The video's funnel tags the keep side: ONLY MY SIGNATURE and URGENT JUDGMENT CALL.",
       "The brief is the work: outcome, why it matters, constraints, deadline, authority level, and the check-in schedule. A vague brief plus close hovering is the worst combination; a clear brief plus agreed check-ins is what trust actually looks like.",
       "Reverse delegation: an employee brings a problem back with no attempted thinking (\"what should I do about this?\"). The counter is not solving it; it is asking what they have considered, what they recommend, and what they need from you. Accept the question and you have re-hired yourself as the bottleneck.",
       "Taking work back: sometimes necessary (risk spiked, deadline collapsed), but do it explicitly and temporarily, say why, and hand it back with a plan. Silent take-backs teach the team to wait you out."
@@ -33,8 +33,8 @@ export const LESSONS: Lesson[] = [
         "definition": "the short, complete handoff of outcome, constraints, deadline, authority, and check-ins."
       },
       {
-        "term": "Leverage",
-        "definition": "manager time converted into team output; delegation is the main source of it."
+        "term": "Leverage (extra reading; the video does not use this term)",
+        "definition": "manager time converted into team output; delegation is the main source of it. The video teaches the idea through the worked example's roughly 60 hours."
       }
     ],
     "anchorExample": "A manager personally produces a weekly operations pack: 2 hours a week. She delegates it at the decide-and-report level: a 30-minute brief the first week, then a 15-minute review each week. Her weekly cost falls from 120 minutes to 15 minutes, saving 105 minutes a week in steady state; even counting a heavier first month, she saves roughly 75 minutes a week on average across the year, which over 48 working weeks is about 60 hours, a week and a half of capacity, from one delegation. The analyst, meanwhile, now owns a visible product and is visibly better at the job. Delegation done right pays twice.",
@@ -49,11 +49,11 @@ export const LESSONS: Lesson[] = [
     "title": "Coaching and Developing People",
     "youtubeId": null,
     "coreConcepts": [
-      "Coaching is not directing and not mentoring. Directing gives answers from your expertise. Mentoring gives advice from your career. Coaching asks questions that produce the other person's thinking, plan, and commitment, which is why it builds capability instead of dependence.",
+      "Coaching is not directing and not mentoring. Directing gives answers from your expertise. Mentoring gives advice from your career. Coaching asks questions that produce the other person's thinking, plan, and commitment, which is why it builds capability instead of dependence. In the video's terms: every answer you hand over is a small loan of capability; every good question is a deposit in theirs.",
       "A reliable conversation structure (GROW): Goal (what do you want from this, concretely), Reality (what is true now, with evidence), Options (what could you do, all of them, before judging), Will (what will you do, by when, and how will we know). The manager's discipline is staying in questions through Reality and Options, where most managers jump in with the answer.",
       "Development is mostly assignments, not courses. The durable rule of thumb: most growth comes from challenging work, some from other people, least from formal training. Stretch assignments, acting roles, presentations to senior audiences, and fixing a real problem are the curriculum.",
       "Coaching different people differently: the struggling performer needs diagnosis first (skill, will, or obstacle; each has a different fix). The solid performer needs challenge and visibility. The star needs honest talk about the next level and what it actually requires, not just more of the same work.",
-      "The one-on-one is the coaching venue: employee-owned agenda, regular cadence, mostly listening. A one-on-one that is only a status report is a wasted coaching asset, because status can be written down and growth cannot."
+      "The one-on-one is the coaching venue: employee-owned agenda, regular cadence, mostly listening. A one-on-one that is only a status report is a wasted coaching asset, because status can be written down and read in four minutes, and growth cannot."
     ],
     "keyTerms": [
       {
@@ -69,7 +69,7 @@ export const LESSONS: Lesson[] = [
         "definition": "work deliberately beyond a person's current proven level, with support, chosen for growth."
       },
       {
-        "term": "Development plan",
+        "term": "Development plan (extra reading; the video does not use this term)",
         "definition": "a short written plan tying growth goals to specific assignments, people to learn from, and any training."
       }
     ],
@@ -85,28 +85,28 @@ export const LESSONS: Lesson[] = [
     "title": "Feedback and Hard Conversations at Depth",
     "youtubeId": null,
     "coreConcepts": [
-      "Foundations covered SBI (situation, behavior, impact). The depth is in the second half of the conversation: after delivering the observation, the manager's job is to listen, because the employee's information (a broken tool, an unclear priority, a personal crisis) often changes the diagnosis. A hard conversation run as a verdict produces compliance or resentment; run as a joint diagnosis it can produce change.",
-      "Prepare like it matters: the specific examples, the pattern over time, the business impact, the outcome you need, and the support you can offer. Decide in advance what is negotiable (methods, timelines, support) and what is not (the standard itself).",
-      "Handling hard reactions without folding or escalating: tears (pause, offer a break, do not abandon the message), anger (let it vent briefly, do not match volume, return to the behavior and its impact), silence (wait; ask what they are hearing and what they would add), and deflection to others (acknowledge, then return to what this person controls).",
+      "Foundations covered SBI (situation, behavior, impact). The depth is in the second half of the conversation: after delivering the observation, the manager's job is to listen, because the employee's information (a broken tool, three conflicting priorities from three different leaders, a personal crisis) often changes the diagnosis. A hard conversation run as a verdict produces compliance or resentment; run as a joint diagnosis it can produce change.",
+      "Prepare like it matters: the specific examples, the pattern over time, the business impact, the outcome you need, and the support you can offer. Decide in advance what is negotiable (methods, timelines, support, sequencing) and what is not (the standard itself).",
+      "Handling hard reactions without folding or escalating: tears (pause, offer a break, do not abandon the message; a message abandoned for tears teaches that tears end conversations), anger (let it vent briefly, do not match volume, return to the behavior and its impact, which have not moved), silence (wait; silence is usually just processing; ask what they are hearing and what they would add), and deflection to others (acknowledge, then return to what this person controls). None of these reactions mean the conversation is failing; they mean it is real.",
       "Feedforward: for the next step, ask what the person will do differently on the next occasion, and agree how both of you will see it. Past-focused feedback explains; future-focused agreement changes.",
       "Close properly every time: summarize what was agreed, the support committed, the follow-up date, and write the dated note the same day. An undocumented hard conversation will be remembered two different ways, and the disagreement about the conversation becomes the next problem."
     ],
     "keyTerms": [
       {
-        "term": "Hard conversation",
-        "definition": "a discussion about behavior or performance where the message is unwelcome and the relationship still has to work afterward."
+        "term": "Hard conversation (extra reading; the video does not use this term)",
+        "definition": "a discussion about behavior or performance where the message is unwelcome and the relationship still has to work afterward. The video teaches the conversation throughout without using this label."
       },
       {
         "term": "Feedforward",
         "definition": "focusing the improvement discussion on the next occasion and future behavior rather than re-litigating the past."
       },
       {
-        "term": "Pattern",
-        "definition": "the same behavior across multiple occasions; conversations address patterns, not single bad days."
+        "term": "Pattern (extra reading: not named as a term in this video)",
+        "definition": "the same behavior across multiple occasions; conversations address patterns, not single bad days. The video says \"the pattern over time\" without naming it as a term."
       },
       {
-        "term": "Agreed action",
-        "definition": "the specific, dated commitment both parties leave the conversation with."
+        "term": "Agreed action (extra reading; the video does not use this term)",
+        "definition": "the specific, dated commitment both parties leave the conversation with. The video teaches the dated commitment without using this label."
       }
     ],
     "anchorExample": "A lead notices in January that one analyst's work needs constant rescue. Two teammates quietly cover for him, each losing about 2 hours a week. The manager waits until June, roughly 20 weeks, to say anything. The cover alone cost 2 people x 2 hours x 20 weeks = 80 hours; at a loaded $35 an hour, that is $2,800, before counting the resentment the two teammates now feel toward both the analyst and the manager. The conversation did not get easier in those 20 weeks. It only got more expensive, and now it also has to repair the team's trust.",
@@ -122,9 +122,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Diagnose before treating. Task conflict is disagreement about the work itself (goals, methods, facts) and is often healthy. Process conflict is disagreement about how work gets divided and done. Relationship conflict is personal friction, and it is almost always corrosive. The same argument can be any of the three; the fix differs completely, so the diagnosis is the skill.",
-      "The five resolution modes (Thomas-Kilmann): competing (assert, low cooperation), collaborating (high both), compromising (middle both), avoiding (low both), accommodating (cooperate, low assertion). None is universally best. Competing fits emergencies and non-negotiable standards. Collaborating fits important, complex problems where both sides hold part of the answer. Avoiding fits trivia and cooling-off periods. The failure mode is using one mode for everything, usually your comfortable one.",
+      "The five resolution modes (the Thomas-Kilmann name is extra reading; the video teaches the five modes without naming the framework): competing (assert, low cooperation), collaborating (high both), compromising (middle both), avoiding (low both), accommodating (cooperate, low assertion). None is universally best. Competing fits emergencies and non-negotiable standards. Collaborating fits important, complex problems where both sides hold part of the answer. Avoiding fits trivia and cooling-off periods. The failure mode is using one mode for everything, usually your comfortable one.",
       "A mediation structure for two people in conflict: meet each separately first (their account, their interest under their position), then together with ground rules (behavior descriptions, no interruptions, one issue at a time), find the shared interest, generate options, agree specifics, and schedule the check-back. Positions are what people demand; interests are why, and agreements live at the interest level.",
-      "Escalation judgment: handle at your level what is about work and behavior. Escalate to your manager or HR when it involves harassment, discrimination, safety, threats, or a pattern that has survived a genuine attempt. Escalating a normal work conflict too early teaches the team you cannot handle people; escalating a rights or safety issue too late is a serious failure.",
+      "Escalation judgment: handle at your level what is about work and behavior. Escalate to your manager or HR when it involves harassment, discrimination, safety, threats, or a pattern that has survived a genuine attempt. Escalating a normal work conflict too early teaches the team you cannot handle people; escalating a rights or safety issue too late is a serious failure. When in doubt, ask which error you would rather explain.",
       "Your own conflict is a case too: when you are a party, not the mediator, say so, and use the same structure with your peer or bring in your manager early."
     ],
     "keyTerms": [
@@ -160,8 +160,8 @@ export const LESSONS: Lesson[] = [
       "Foundations covered structured interviews. Depth starts before the interview: job analysis. Define the work's actual outputs in the first 90 days, the capabilities those outputs require, and how each capability will be evidenced. Most bad hires are bad job analyses: the team hired for the interview, not the job.",
       "Scorecards at depth: each interviewer owns specific capabilities, scores independently against anchored descriptions (what a 2 looks like, what a 5 looks like) before any discussion, and the debrief starts from the widest disagreements, because disagreement between interviewers is information, not noise.",
       "Work samples and simulations beat questions about hypothetical behavior: a short, realistic slice of the actual job, scored against the same rubric for every candidate. Keep them short and respectful of candidate time, and identical across candidates, or the comparison is meaningless.",
-      "Reference checks done properly: talk to former managers where possible, ask what role and context they saw, ask what the person needed to succeed and what a new manager should know, and listen for what is not said. References rarely disqualify; they calibrate onboarding.",
-      "Close the loop: selling the role honestly (including its hard parts) prevents early quits better than overselling. Then onboarding is part of hiring: a written 30-60-90 plan, a named buddy, the tools and access ready on day one, and scheduled check-ins at each milestone. A hire is not finished at the signature; it is finished when the person is productive and still glad they came."
+      "Reference checks done properly: talk to former managers where possible, ask what role and context they saw, ask what the person needed to succeed and what a new manager should know, and listen for what is not said. References rarely disqualify; they calibrate onboarding. Ask one more question while you have them: knowing everything you know now, where would you place this person first, and what would you hand them in week one?",
+      "Close the loop: selling the role honestly (including its hard parts) prevents early quits better than overselling. Then onboarding is part of hiring: a written 30-60-90 plan, a named buddy (not their manager), the tools and access ready on day one, and scheduled check-ins at each milestone. A hire is not finished at the signature; it is finished when the person is productive and still glad they came."
     ],
     "keyTerms": [
       {
@@ -193,9 +193,9 @@ export const LESSONS: Lesson[] = [
     "title": "Performance Systems",
     "youtubeId": null,
     "coreConcepts": [
-      "A performance system is the whole loop: goals set at the top cascade into team and individual goals, work is observed and coached through the year, results are calibrated across teams, ratings and consequences follow, and the outcomes feed the next cycle's goals and hiring. Managers usually inherit the system; the skill is operating their part of it honestly.",
+      "A performance system is the whole loop: goals set at the top cascade into team and individual goals, work is observed and coached through the year, results are calibrated across teams, ratings and consequences follow (raises, promotions, development, exits), and the outcomes feed the next cycle's goals and hiring. Managers usually inherit the system; the skill is operating their part of it honestly.",
       "Goal quality at scale: each level's goals should be few (three to five), measurable or observable, and visibly connected to the level above. When every goal is a priority, the cascade has failed and individuals quietly choose their own, which is how organizations work hard in twelve directions.",
-      "Calibration: managers meet to compare their rating proposals against shared evidence, so that a top rating means the same thing across teams. Calibration is where leniency, severity, and halo effects get corrected by peers asking one question: what is the evidence? Come with examples, not adjectives.",
+      "Calibration: managers meet to compare their rating proposals against shared evidence, so that a top rating means the same thing across teams. Calibration is where leniency, severity, and halo effects get corrected by peers asking one question: what is the evidence? Come with examples, not adjectives. The video's example of evidence: \"Took over the returns backlog in March and cleared it by May, here are the numbers.\"",
       "Rating errors to police in yourself: halo (one strength inflates everything), horns (one weakness sinks everything), leniency and severity (your personal scale drift), recency (the last month outweighs the year, which dated notes prevent), and similarity (rating people like you more generously, the system-level version of affinity bias).",
       "Improvement plans done properly: a PIP is a genuine last structured chance, not a paper trail to a decided exit. It states the gap with examples, the specific standard, the support and resources provided, the timeline, the check-in cadence, and the consequence. If the support or the timeline is not real, the plan is not fair and will not hold up, to the employee or to anyone reviewing it later."
     ],
@@ -211,6 +211,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Halo effect",
         "definition": "one strong trait inflating a person's ratings on unrelated dimensions."
+      },
+      {
+        "term": "Affinity bias",
+        "definition": "the pull to rate people like you more generously; similarity is its system-level version in a rating system."
       },
       {
         "term": "Performance improvement plan (PIP)",
@@ -230,9 +234,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Every meeting is a purchase: the attendees' hours at their loaded cost, paid for expected decisions or coordination. Intermediate skill is designing the portfolio: recurring meetings expire and must re-justify themselves, and the default question is what breaks if this becomes a document, a dashboard, or a message.",
-      "Match the format to the purpose. Status and information flow one way and usually belong in writing. Coordination (dependencies, handoffs, blockers) needs a short, structured sync. Decisions need a named decision owner, a pre-read, and the actual deciders in the room. Problem-solving and creative work need the longest runway and the smallest group that holds the knowledge.",
-      "Run it like it costs money, because it does: agenda with the decision or output stated per item, pre-reads sent early enough to read, start and end on time, one conversation at a time, and a close that reads back decisions, owners, and deadlines out loud. Notes go out the same day; an unrecorded decision is a future argument.",
-      "Facilitation problems and their counters: the dominant voice (direct questions to others, round-robin on key items), the silent expert (ask them by name, they often hold the deciding fact), the derailer (name the parked topic and the time it will get), and the meeting after the meeting (surface the real objection in the room by asking what has not been said).",
+      "Match the format to the purpose. Status and information flow one way and usually belong in writing, where people can absorb it in four minutes at their own speed. Coordination (dependencies, handoffs, blockers) needs a short, structured sync. Decisions need a named decision owner, a pre-read, and the actual deciders in the room. Problem-solving and creative work need the longest runway and the smallest group that holds the knowledge.",
+      "Run it like it costs money, because it does: agenda with the decision or output stated per item, pre-reads sent days, not minutes, ahead so they can actually be read, start and end on time, one conversation at a time, and a close that reads back decisions, owners, and deadlines out loud. Notes go out the same day; an unrecorded decision is a future argument.",
+      "Facilitation problems and their counters: the dominant voice (direct questions to others, round-robin on key items), the silent expert (ask them by name, they often hold the deciding fact), the derailer (name the parked topic and the time it will get), and the most dangerous one, the meeting after the meeting, where the real objections get voiced in the hallway where they can do no good (surface it in the room: ask, before we close, what has not been said).",
       "Async is a design choice, not an absence of management: written updates with a clear ask, comment deadlines instead of discussion meetings, and office hours instead of standing one-to-many briefings. Reserve synchronous time for ambiguity, conflict, and decisions, the things text handles badly."
     ],
     "keyTerms": [
@@ -253,7 +257,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the recorded list of off-agenda topics with an owner and a time to address them."
       }
     ],
-    "anchorExample": "A weekly operations meeting has 12 attendees, runs 90 minutes, and the average loaded cost is $50 an hour. Cost per meeting: 12 x 1.5 x $50 = $900. Across 46 working weeks, that is $41,400 a year for one recurring meeting. The redesign: the status half moves to a written update, and the meeting becomes 45 minutes every two weeks for decisions and blockers only: 12 x 0.75 x $50 = $450 per meeting, 23 meetings a year, $10,350. The change returns about $31,050 of capacity a year, roughly three quarters of one meeting's original cost, without losing a single decision, because the decisions were never in the status half.",
+    "anchorExample": "A weekly operations meeting has 12 attendees, runs 90 minutes, and the average loaded cost is $50 an hour. Cost per meeting: 12 x 1.5 x $50 = $900. Across 46 working weeks, that is $41,400 a year for one recurring meeting. The redesign: the status half moves to a written update, and the meeting becomes 45 minutes every two weeks for decisions and blockers only: 12 x 0.75 x $50 = $450 per meeting, 23 meetings a year, $10,350. The change returns about $31,050 of capacity a year, roughly three quarters of the original cost, without losing a single decision, because the decisions were never in the status half.",
     "walkAway": [
       "Price your meetings. A recurring meeting is a subscription, and subscriptions get reviewed.",
       "One-way information goes in writing. Save live time for decisions, ambiguity, and conflict.",
@@ -266,10 +270,10 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Most managers run projects without the project manager title: a system rollout, a process fix, a hiring surge, a move. The day-to-day craft is a small set of tools used consistently, not a formal methodology.",
-      "Scope and the triple constraint: scope, time, and cost trade against each other. When a stakeholder adds scope mid-project, the honest response names which of the other two moves, or which existing scope comes out. Silent absorption of new scope is how projects become late and teams become resentful.",
+      "Scope and the triangle it lives in: scope, time, and cost trade against each other. (Triple constraint is extra reading terminology for the same shape; the video calls it the triangle.) When a stakeholder adds scope mid-project, the honest response names which of the other two moves, or which existing scope comes out. Silent absorption of new scope is how projects become late and teams become resentful. Naming the trade also protects you: the stakeholder who chose cannot later pretend the scope was promised too, because everyone in the room heard the choice get made.",
       "Milestones and the critical path: break the work into tasks with owners and durations, order them by dependency, and find the longest chain: that chain sets the finish date, and only delays on it delay the project. Tasks off the chain have float, spare time before they threaten the date, and knowing the difference stops managers from panicking about the wrong delay.",
       "RACI for project decisions and deliverables: Responsible (does it), Accountable (owns it, exactly one per item), Consulted (input before), Informed (told after). Two Accountables means none; that single rule prevents most project finger-pointing.",
-      "Run the week: a short standup or written check on milestones and blockers, a living risk log (what could hurt us, how likely, how bad, what we are doing about it), and status reported honestly in three lines: where we are against the plan, what changed, what I need. Green status that hides a known problem is the one unforgivable project sin, because it steals everyone's chance to help."
+      "Run the week: a short standup or written check on milestones and blockers, a living risk log (what could hurt us, how likely, how bad, what we are doing about it), reviewed weekly because the risks that hurt projects are usually the ones that arrived quietly in week five, and status reported honestly in three lines: where we are against the plan, what changed, what I need. Green status that hides a known problem is the one unforgivable project sin, because it steals everyone's chance to help."
     ],
     "keyTerms": [
       {
@@ -302,9 +306,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Change fails socially before it fails technically: people do not resist change in the abstract, they resist loss (of competence, status, routine, relationships), uncertainty, and being changed without a voice. Diagnosing which of the three is driving a given person's resistance tells you the response: training for competence loss, honesty and involvement for uncertainty, real consultation for voice.",
-      "A reliable sequence (Kotter, in plain terms): make the reason undeniable, build a guiding group with real credibility, state a clear picture of the destination, communicate it repeatedly through every channel, remove obstacles and empower people to act, engineer short-term wins that prove it works, use the wins to push further, and anchor the new way in routines and systems so it survives your attention moving on. Skipping steps works until it does not, and declaring victory at the first win is the classic unforced error.",
-      "Adoption is a curve, not a switch: a few enthusiasts first, then the persuadable majority once they see peers succeeding, then the skeptics, some of whom need the old way to actually close before they move. Manage to the curve: equip the enthusiasts as visible proof, aim communication at the majority's practical questions, and do not let the loudest skeptics set the perceived temperature.",
-      "Communication cadence: people hear a change message when it reaches them through their manager, in their context, more than once, with a chance to ask questions. One launch email is not communication; it is notification. Repeat the why, report progress including the honest problems, and close feedback loops publicly so people learn that speaking up changes things.",
+      "A reliable sequence (in plain terms; the Kotter name is extra reading, and the video does not use it): make the reason undeniable, build a guiding group with real credibility, state a clear picture of the destination, communicate it repeatedly through every channel, remove obstacles and empower people to act, engineer short-term wins that prove it works, use the wins to push further, and anchor the new way in routines and systems so it survives your attention moving on. Skipping steps works until it does not, and declaring victory at the first win is the classic unforced error.",
+      "Adoption is a curve, not a switch: a few enthusiasts first, then the persuadable majority once they see peers succeeding, then the skeptics, some of whom need the old way to actually close before they move. Manage to the curve: equip the enthusiasts as visible proof, aim communication at the majority's practical question (\"how does this change my Tuesday\"), and do not let the loudest skeptics set the perceived temperature. In the video's phrase, volume is not a census: the loudest voices are not a headcount.",
+      "Communication cadence: people hear a change message when it reaches them through their manager, in their context, more than once, with a chance to ask questions. One launch email is not communication; it is notification. Repeat the why, because the why decays fastest. Report progress including the honest problems, and close feedback loops publicly, by name, when someone's objection changes the plan, so people learn that speaking up changes things.",
       "Sustain or decay: whatever gets measured, scheduled, and rewarded becomes the real process. If the old metrics still pay, the old behavior still wins, no matter what the launch deck said. Anchor change by changing the scoreboard, the agenda, and the onboarding, in that order of visibility."
     ],
     "keyTerms": [
