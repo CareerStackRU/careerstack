@@ -116,7 +116,7 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
         "definition": "the process of turning forecasts, promotions, and market input into one demand number the company plans against."
       }
     ],
-    "anchorExample": "Demand: January 200, February 220, March 210. The three month moving average forecast for April is (200 + 220 + 210) / 3 = 210. Actual April demand is 240. Error is 30 units, or 12.5 percent of actual. The method is not broken; it is smooth by design, and the 12.5 percent is exactly the information inventory planning needs.",
+    "anchorExample": "Demand runs 90, 100, then 110 over the last three periods. The three period moving average forecast for next period is (90 + 100 + 110) / 3 = 100. The method is smooth by design, which is also why it lags a real trend, arriving late to every change. Now measure the error on a three month teaching example: forecast 100 against actual 105 (error +5), forecast 110 against actual 100 (error -10), forecast 90 against actual 100 (error +10). The miss sizes are 5, 10, and 10; averaged, (5 + 10 + 10) / 3 = 25 / 3, about 8.3 units, the mean absolute deviation. As percentages of actual demand, those misses average near 8 percent. That typical miss is exactly the information inventory planning needs.",
     "walkAway": [
       "Pick a method by demand pattern, not by habit.",
       "Always state a forecast with its error; a forecast with no error figure is an opinion.",
