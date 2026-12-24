@@ -134,27 +134,29 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Research exists to reduce the risk of a specific decision. If no decision depends on the answer, the research is entertainment.",
-      "The research objective comes first, stated as the decision to be made and what evidence would change it. Questions are written last, not first.",
-      "Primary research collects new data (surveys, interviews, observation, tests). Secondary research uses data that already exists (public statistics, reviews, competitor materials, internal records).",
+      "Every project starts by writing down the decision it will inform, and what evidence would change it. If you cannot name the decision, you are collecting trivia. Questions are written last, not first.",
+      "There are four core methods. Surveys ask many people the same questions and give you numbers. Interviews ask a few people open questions and give you understanding. Observation watches what people actually do instead of what they say they do, in stores, on websites, in reviews. Public data uses evidence that already exists: search trends, sales rankings, competitor reviews, census figures. Combine them: numbers without reasons mislead, and reasons without numbers do not scale.",
+      "Competitor reviews are where professionals start: thousands of customers have written, in public, exactly what delighted them and exactly what made them return a product, in the customers' own words. It costs nothing but time.",
       "Sample quality beats sample size theater: a large sample of the wrong people answers the wrong question with great confidence.",
-      "Common traps: leading questions, asking what people will do instead of what they did, unrepresentative samples, and treating stated preference as behavior."
+      "Four traps: say versus do (people report future intentions politely and inaccurately, so ask what they did last time, not what they would do), leading questions (if your question makes one answer embarrassing, you have measured embarrassment, not preference), wrong people (researching your snack idea on your friends measures your friends), and tiny samples (twenty fans who already love you cannot speak for ten thousand strangers).",
+      "Extra reading beyond the video: researchers often sort the methods into primary research (collecting new data: surveys, interviews, observation, tests) and secondary research (using data that already exists: public statistics, reviews, competitor materials, internal records). The video does not use this split, and it never names tests as a separate method."
     ],
     "keyTerms": [
       {
         "term": "Research objective",
-        "definition": "the decision the study must inform, stated before any questions are written."
+        "definition": "extra reading: the video teaches this discipline in plain words, \"writing down the decision it will inform,\" without naming it. The decision the study must inform, stated before any questions are written."
       },
       {
         "term": "Primary data",
-        "definition": "data collected firsthand for this specific question."
+        "definition": "extra reading, not used in this video: data collected firsthand for this specific question."
       },
       {
         "term": "Secondary data",
-        "definition": "existing data collected earlier, often for another purpose."
+        "definition": "extra reading, not used in this video: existing data collected earlier, often for another purpose."
       },
       {
         "term": "Response rate",
-        "definition": "completed responses divided by people invited, stated as a percent."
+        "definition": "extra reading, not used in this video; the video's example starts from completed responses and never computes a rate: completed responses divided by people invited, stated as a percent."
       },
       {
         "term": "Leading question",
@@ -162,13 +164,13 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Representative sample",
-        "definition": "a sample whose makeup matches the population being studied."
+        "definition": "extra reading, not used in this video; the video teaches the same idea through the wrong-people and tiny-sample traps: a sample whose makeup matches the population being studied."
       }
     ],
-    "anchorExample": "A gym emails a survey to 4,000 members and gets 520 completed responses. Response rate: 520 divided by 4,000 = 0.13, or 13 percent. Of the 520, 312 say price is the main reason they might cancel: 312 divided by 520 = 0.60, or 60 percent of respondents. The honest sentence is \"60 percent of the 13 percent who answered say price,\" not \"60 percent of members say price.\" The 87 percent who stayed silent may think something entirely different.",
+    "anchorExample": "You survey 200 people from your target segment about a $25 product. 60 say they would definitely buy it: 60 out of 200 is 30 percent stated intent. Correction one: stated intent overstates real buying, so plan on a fraction of it, one third of the people who said definitely. One third of 60 is 20 buyers per 200 people, or 10 percent planned. Correction two: check the segment size. If the segment holds 5,000 reachable people, 10 percent of 5,000 is 500 buyers. 500 buyers x $25 = $12,500 of expected revenue. Lesson: that chain, 30 percent stated, 10 percent planned, 500 buyers, $12,500, is what research is for: not optimism, but a number you can defend. Separate practice example (extra reading: it works the response rate, which the video does not use): a gym emails a survey to 4,000 members and gets 520 completed responses. Response rate: 520 divided by 4,000 = 0.13, or 13 percent. Of the 520, 312 say price is the main reason they might cancel: 312 divided by 520 = 0.60, or 60 percent of respondents. The honest sentence is \"60 percent of the 13 percent who answered say price,\" not \"60 percent of members say price.\" The 87 percent who stayed silent may think something entirely different.",
     "walkAway": [
       "No decision, no research. Write the decision down before the first question.",
-      "Report who actually answered. A biased sample stated honestly is usable; the same sample stated as \"customers think\" is a lie by omission.",
+      "Plan on a fraction of stated intent. Thirty percent who say they will buy is not 30 percent of the market; correct it first, then size the segment.",
       "Ask about past behavior. \"What did you buy last time?\" predicts far better than \"What would you buy?\""
     ]
   },
