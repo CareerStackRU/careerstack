@@ -127,7 +127,7 @@ export default function PortfolioLive({
       {identityLine && (
         <p className="mt-2 text-base text-cs-gray-dark/70">{identityLine}</p>
       )}
-      <p className="mt-1 text-sm text-cs-gray-dark/60">{profile.email}</p>
+      <p className="mt-1 text-sm text-cs-gray-dark/70">{profile.email}</p>
 
       <h2 className="mt-10 text-2xl font-extrabold tracking-tight text-cs-navy">
         My Projects
@@ -154,7 +154,7 @@ export default function PortfolioLive({
                   <p className="text-[15px] font-bold text-cs-navy">
                     {item.title}
                   </p>
-                  <p className="text-sm text-cs-gray-dark/60">{item.tool}</p>
+                  <p className="text-sm text-cs-gray-dark/70">{item.tool}</p>
                 </div>
                 <span
                   className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
@@ -204,11 +204,11 @@ export default function PortfolioLive({
                   <p className="text-[15px] font-bold text-cs-navy">
                     {item.title}
                   </p>
-                  <p className="text-sm text-cs-gray-dark/60">
+                  <p className="text-sm text-cs-gray-dark/70">
                     {majorName} certification
                   </p>
                   {steps && steps.total > 0 && (
-                    <p className="text-sm text-cs-gray-dark/60">
+                    <p className="text-sm text-cs-gray-dark/70">
                       {steps.done} of {steps.total} steps complete
                     </p>
                   )}
@@ -249,7 +249,7 @@ export default function PortfolioLive({
                 <li key={line}>{line}</li>
               ))}
             </ul>
-            <p className="mt-3 text-sm text-cs-gray-dark/60">
+            <p className="mt-3 text-sm text-cs-gray-dark/70">
               Copy these onto your resume and LinkedIn exactly as
               written. They describe work you actually did.
             </p>
