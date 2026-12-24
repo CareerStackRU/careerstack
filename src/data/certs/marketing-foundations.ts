@@ -263,12 +263,16 @@ export const LESSONS: Lesson[] = [
     "title": "Marketing Analytics",
     "youtubeId": null,
     "coreConcepts": [
-      "A funnel counts how many people survive each step from first touch to purchase. The losses between steps are where the diagnosis lives.",
+      "A funnel counts how many people survive each step from first touch to purchase. The losses between steps are where the diagnosis lives: huge traffic with tiny clicks is a message problem, and strong clicks with abandoned carts is an offer or price problem. The leak's location decides the repair.",
       "Conversion rate is completions divided by starters for a step (or the whole funnel), always with the step named.",
-      "Customer acquisition cost (CAC) is total acquisition spending divided by new customers gained in the same period. Mixing periods or hiding costs inside \"brand spend\" corrupts it.",
-      "Lifetime value (LTV) is the expected gross margin one customer produces over the whole relationship, not their first order and not their revenue.",
-      "A vanity metric is a number that rises easily and predicts nothing: total followers, raw impressions, cumulative downloads. If a metric cannot change a decision, it is decoration.",
-      "Read dashboards in order: outcome first (revenue, customers, margin), then the drivers that explain it, then the activity metrics. Never the reverse."
+      "Customer acquisition cost (CAC) is everything spent on marketing and sales to win one new customer: total acquisition spending divided by the customers won. The video's example divides the month's $3,000 of marketing spend by the 300 orders the funnel produced, for a CAC of $10 per customer.",
+      "Lifetime value (LTV) is the total profit a typical customer brings across the whole relationship, not just the first purchase and not their revenue. The rule that keeps businesses alive: LTV must comfortably exceed CAC. A customer worth less than they cost is a loss bought at scale.",
+      "Honest dashboards follow three rules. Every number gets a denominator and a time period. Beware vanity metrics: numbers that rise easily and feel good while deciding nothing (total followers, total impressions, total likes); they are not fake, just rarely the point. And when a number jumps, ask what changed in how it was counted before celebrating.",
+      "The weekly habit: once a week, read the funnel, the CAC, and the LTV in that order, write one sentence about what changed, and one sentence about what you will do about it.",
+      "One honest warning about credit. Simple reports credit whichever channel touched the customer last, so last-touch reporting quietly starves the channels that create demand (the social post on Monday) and overfeeds the ones that harvest it (the email on Friday), until a business cuts the very activity that was filling its funnel. Each number is one camera angle, not the whole game, so judge channels partly by the job you assigned them back in Video 5.",
+      "Extra reading beyond the video: a stricter CAC. Professionals often insist CAC use acquisition spending from the same period divided by new customers only, with new customers counted separately from total orders, and warn that mixing periods or hiding costs inside \"brand spend\" corrupts it. The video's example divides by all 300 orders and calls the result a per-customer cost, without the new-versus-total distinction.",
+      "Extra reading beyond the video: a dashboard reading order. Some practitioners read dashboards outcome first (revenue, customers, margin), then the drivers that explain it, then the activity metrics, never the reverse. The video never states that order; its stated discipline is the three rules and the weekly habit above.",
+      "Extra reading beyond the video: a stricter vanity test. Some practitioners call any dashboard number that cannot change a decision a vanity metric. The video never states that test; its definition is a number that rises easily and feels good while deciding nothing."
     ],
     "keyTerms": [
       {
@@ -281,26 +285,26 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "CAC",
-        "definition": "customer acquisition cost, acquisition spend divided by new customers acquired."
+        "definition": "customer acquisition cost, everything spent on marketing and sales to win one new customer."
       },
       {
         "term": "LTV",
-        "definition": "lifetime value, the gross margin expected from one customer over the relationship."
+        "definition": "lifetime value, the total profit expected from one customer over the whole relationship."
       },
       {
         "term": "Vanity metric",
-        "definition": "a metric that looks good, moves easily, and does not predict business outcomes."
+        "definition": "a number that rises easily and feels good while deciding nothing."
       },
       {
         "term": "Average order value (AOV)",
-        "definition": "revenue divided by number of orders in a period."
+        "definition": "(extra reading: not named in this video; the video says \"the average order is 45 dollars\" in plain words) revenue divided by number of orders in a period."
       }
     ],
-    "anchorExample": "A store runs ads for one month. Sessions: 40,000. Orders: 1,000. Overall conversion rate: 1,000 divided by 40,000 = 0.025, or 2.5 percent. Of the 1,000 orders, 500 come from new customers. Ad spend was $20,000. CAC: $20,000 divided by 500 = $40 per new customer. Average order value is $55. A typical customer orders 2.5 times a year and stays 2 years, so lifetime revenue per customer: $55 x 2.5 x 2 = $275. At a 40 percent gross margin, lifetime gross margin (LTV): $275 x 0.40 = $110. LTV to CAC: $110 divided by $40 = 2.75. The business earns $2.75 of gross margin for every $1 of acquisition cost. Workable, with little room for sloppy spending.",
+    "anchorExample": "A store gets 20,000 visitors in a month. Six percent add something to a cart: 20,000 x 0.06 = 1,200 carts. Twenty-five percent of those complete checkout: 1,200 x 0.25 = 300 orders. The month's marketing spend was $3,000, so CAC is $3,000 divided by 300 = $10 per customer. The average order is $45, and the average customer orders 3 times over their relationship, so lifetime revenue is $45 x 3 = $135. If profit is 40 percent of revenue, lifetime profit (LTV) is $135 x 0.40 = $54. Compare: $54 of lifetime profit against $10 of acquisition cost. That business can afford to grow. The funnel also shows where growth is cheapest: doubling the cart-to-checkout rate from 25 percent to 50 percent would double customers without a cent more traffic. Separate practice example (extra reading: it works the LTV-to-CAC ratio, which the video never states, and the stricter same-period, new-customers-only CAC from the extra reading above; note that its $20,000 is an ad spend, a different quantity from the 20,000 visitors in the video's example): a store runs ads for one month. Sessions: 40,000. Orders: 1,000. Overall conversion rate: 1,000 divided by 40,000 = 0.025, or 2.5 percent. Of the 1,000 orders, 500 come from new customers. Ad spend was $20,000. CAC: $20,000 divided by 500 = $40 per new customer. Average order value is $55. A typical customer orders 2.5 times a year and stays 2 years, so lifetime revenue per customer: $55 x 2.5 x 2 = $275. At a 40 percent gross margin, lifetime gross margin (LTV): $275 x 0.40 = $110. LTV to CAC: $110 divided by $40 = 2.75. The business earns $2.75 of gross margin for every $1 of acquisition cost. Workable, with little room for sloppy spending.",
     "walkAway": [
-      "CAC and LTV only mean something together, in the same period, with margin (not revenue) inside LTV.",
+      "LTV must comfortably exceed CAC, and LTV counts profit, not revenue. A customer worth less than they cost is a loss bought at scale.",
       "The funnel's job is locating the leak. Report the step where people leave, not just the total that arrived.",
-      "If a dashboard number cannot change a decision, it is a vanity metric, no matter how big it is."
+      "Every number needs a denominator and a time period, and vanity metrics are decoration."
     ]
   },
   {
