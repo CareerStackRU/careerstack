@@ -320,33 +320,42 @@ export const LESSONS: Lesson[] = [
     "title": "Managing People Processes",
     "youtubeId": null,
     "coreConcepts": [
-      "Hiring is the highest-leverage management decision and the one most often run on gut feel. Unstructured interviews are weak predictors of job performance; structured interviews (same core questions, defined criteria, scored independently before discussion) are far stronger, and work samples are stronger still.",
-      "Score independently, then discuss. If the panel talks first, the senior voice anchors everyone and the structure was theater.",
-      "Feedback that works is specific, behavioral, timely, and about the work: situation, behavior, impact, next step. Feedback about personality (\"you're careless\") triggers defense and teaches nothing; feedback about observable behavior (\"the last two reports went out without the totals check, and finance caught an error\") gives the person something to change.",
-      "Performance conversations: no surprises. If a rating surprises the employee, the manager failed months earlier. Ongoing feedback plus contemporaneous notes makes the formal review a summary, not an ambush.",
-      "Documentation: short, factual, dated notes written at the time (what happened, what was said, what was agreed). Documentation protects the employee as much as the company: it prevents decisions based on memory, mood, or the most recent week, and it is what makes a process fair and defensible."
+      "Hiring starts before any candidate exists, with job analysis: what will this person do, what does success look like in six months, and what evidence would show it? Most bad hires are born in a vague picture of the role that lets interviewers fall in love with polish instead of fit.",
+      "Then structure the selection. The ranking the research supports: work samples predict job performance best (watch the person do a piece of the actual job), structured interviews come next (every candidate gets the same core questions, scored against a rubric), and unstructured interviews are weakest. The charming unstructured interview, the one that feels like great judgment, mostly measures how much the candidate resembles the interviewer. That is not a hiring method. That is a mirror.",
+      "Score independently, then discuss. Same questions, same rubric, notes taken at the time: that is what makes two candidates comparable and the decision defensible. If the panel talks first, the senior voice anchors everyone and the structure was theater. Instinct still gets a vote; it just stops getting the only vote.",
+      "Feedback is the steering wheel, and working feedback has three properties: it is specific (about a behavior that can be seen, not a trait that can only be argued with), timely (close to the event, not stockpiled for a review months later), and two-way (the employee's information about obstacles and causes is data you need, not defiance you punish). \"The report went to the client with two wrong figures\" steers; \"you are careless\" just wounds. The frame is SBI: Situation, Behavior, Impact. Name the situation, describe the behavior, state the impact. Three sentences, no adjectives about character. (Extra reading beyond the video: some feedback frames add a fourth element, next step, after impact; the video's frame stops at three.)",
+      "Performance conversations: no surprises. If an employee first hears about a serious problem in the formal review, the manager failed months earlier, in all the weeks when a small conversation could have fixed it cheaply. A performance conversation reviews evidence, agrees on what must change, sets support and a timeline, and states consequences plainly if change does not come. It has to be firm and fair at the same time: firm without fair is cruelty, fair without firm is fiction.",
+      "Documentation: brief, factual, dated notes made at the time (what happened, what was said, what was agreed), not adjectives and theories about motives. Good documentation protects the employee from a manager's faulty memory and shifting standards, and it protects everyone else too. The test for every note: would this sentence look fair and accurate if the employee read it? If not, rewrite it until it would."
     ],
     "keyTerms": [
+      {
+        "term": "Job analysis",
+        "definition": "defining the role before hiring for it: what the person will do, what success looks like in six months, and what evidence would show it."
+      },
       {
         "term": "Structured interview",
         "definition": "an interview using the same planned questions and scoring criteria for every candidate for a role."
       },
       {
-        "term": "Scorecard",
-        "definition": "the written rubric used to rate candidates or performance against defined criteria."
+        "term": "Rubric",
+        "definition": "the written scoring guide used to rate candidates against defined criteria. (The video's visuals label this a scorecard; the narration's word is rubric.)"
+      },
+      {
+        "term": "SBI",
+        "definition": "Situation, Behavior, Impact, the three-sentence frame for feedback that stays about work."
       },
       {
         "term": "Recency effect",
-        "definition": "judging a whole period by its most recent weeks; documentation is the counter."
+        "definition": "(extra reading: not named in this video) judging a whole period by its most recent weeks. The video teaches the problem behind the term, a manager's faulty memory and shifting standards, and documentation as the counter, without using the term."
       },
       {
         "term": "Performance improvement plan",
-        "definition": "a formal, documented plan with specific expectations, support, and a timeline, used when informal coaching has not worked."
+        "definition": "(extra reading: not named in this video) a formal, documented plan with specific expectations, support, and a timeline, used when informal coaching has not worked. The video never mentions a formal plan."
       }
     ],
-    "anchorExample": "A department of 250 people loses 20 employees in a year. Turnover: 20 / 250 = 8 percent. If replacing one employee costs roughly half a year's salary (recruiting, vacancy, training, ramp time) and the average salary is $60,000, each exit costs about $30,000, so 20 exits cost about $600,000. That number is why managers treat retention, hiring quality, and early feedback as financial decisions, not soft ones.",
+    "anchorExample": "Daniel, an account coordinator, has sent client reports late three times in two months. His manager, Ruth, documented each one at the time: dates, deliverable, impact, no adjectives, no theory about Daniel's attitude. While the third instance is fresh, she runs SBI. Situation: \"On Tuesday, the Henderson report.\" Behavior: \"It went out at four, two hours after the deadline we agreed.\" Impact: \"The client called me before they called you, and the team stayed late to cover the follow-up.\" Daniel cannot argue with any of it, because none of it is about who he is. Then Ruth does the two-way part, and it pays immediately: Daniel explains that the data he needs arrives late from another team almost every week, and he has been absorbing the delay silently. Part of this problem is a process problem wearing a people problem's clothes. So they agree, in writing, in three lines: Daniel flags any late data the same day it happens; Ruth takes the data problem to the other team's manager this week; they review together in three weeks against the documented dates. Expectations, support, timeline, and consequences, all understood. If Daniel improves, the notes prove it. If he does not, the notes prove that too. Separate practice example (extra reading: turnover cost, which the video does not use; Quiz 3 Q10 and Final Q29 work these exact figures): A department of 250 people loses 20 employees in a year. Turnover: 20 / 250 = 8 percent. If replacing one employee costs roughly half a year's salary (recruiting, vacancy, training, ramp time) and the average salary is $60,000, each exit costs about $30,000, so 20 exits cost about $600,000. That number is why managers treat retention, hiring quality, and early feedback as financial decisions, not soft ones.",
     "walkAway": [
-      "Structure beats intuition in hiring: same questions, defined criteria, independent scores, then discussion.",
+      "Hire against a defined job: job analysis first, then same questions, defined criteria, independent scores, then discussion.",
       "Feedback describes behavior and impact, never personality, and it happens close to the event.",
       "Write it down at the time. Fair decisions are built on dated facts, not on December memories of March."
     ]
