@@ -1,0 +1,1205 @@
+/**
+ * GENERATED from the approved cert content files in
+ * goals/career-stack-launch/files/cert-fundamentals/ (Dec 23, 2026).
+ * Client-safe: questions carry NO correct answers. The answer key
+ * lives in foundations-key.ts (server-only).
+ */
+
+export type Lesson = {
+  video: number;
+  title: string;
+  /** Unlisted YouTube video id, or null while the video is in production. */
+  youtubeId: string | null;
+  coreConcepts: string[];
+  keyTerms: { term: string; definition: string }[];
+  anchorExample: string;
+  walkAway: string[];
+};
+
+export type AssessmentQuestion = {
+  id: string;
+  type: "Scenario" | "Data" | "Applied Concept";
+  video: number;
+  prompt: string;
+  options: string[];
+};
+
+export type Assessment = {
+  id: string;
+  title: string;
+  minutes: number;
+  passPercent: number;
+  questions: AssessmentQuestion[];
+};
+
+export const FOUNDATIONS_LESSONS: Lesson[] = [
+  {
+    "video": 1,
+    "title": "What a Supply Chain Actually Is",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A supply chain is a network, not a line: suppliers, manufacturers, distributors, retailers, and logistics providers, connected by contracts and handoffs.",
+      "Three flows run through it at all times: goods flow downstream toward the customer, money flows upstream as payment, information flows both ways and is the flow that fails first.",
+      "Tiers count distance from the company: tier 1 suppliers sell to it directly, tier 2 suppliers sell to tier 1, and most companies have no direct relationship with tier 2 and beyond.",
+      "Lead time is the total elapsed time from order to delivery, and it hides at handoffs: waiting, transport, inspection, and paperwork usually cost more time than production does.",
+      "The bullwhip effect: small swings in end customer demand become larger swings in orders at each tier upstream, because every tier forecasts from the orders it sees instead of from true demand, then adds its own safety margin.",
+      "Every tier decides with incomplete information about the others. That single fact explains most of the behavior in Videos 2 through 9."
+    ],
+    "keyTerms": [
+      {
+        "term": "Supply chain",
+        "definition": "the network of companies and activities that moves a product from raw material to end customer."
+      },
+      {
+        "term": "Upstream",
+        "definition": "toward the suppliers; downstream: toward the customer."
+      },
+      {
+        "term": "Tier 1 / tier 2 supplier",
+        "definition": "a direct supplier to the company / a supplier to that supplier."
+      },
+      {
+        "term": "Lead time",
+        "definition": "time from placing an order to having the goods available for use."
+      },
+      {
+        "term": "Bullwhip effect",
+        "definition": "demand variability amplifying as orders move upstream through the tiers."
+      },
+      {
+        "term": "Stockout",
+        "definition": "demand arrives and there is no inventory to fill it."
+      }
+    ],
+    "anchorExample": "End customer demand rises 5 percent. The retailer, forecasting from sales plus a safety margin, raises its orders 10 percent. The distributor sees only the retailer's orders and raises its own 20 percent. The factory sees a 40 percent jump and schedules overtime for demand that never existed at the shelf. Nothing about the product changed; the information degraded at every tier.",
+    "walkAway": [
+      "Draw any product's chain: tiers, the three flows, and where lead time hides.",
+      "Information is a flow, and its failure causes physical problems downstream and upstream.",
+      "The bullwhip effect is an information problem, not a people problem; sharing real demand data is the standard counter."
+    ]
+  },
+  {
+    "video": 2,
+    "title": "Demand Planning and Forecasting",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A forecast is an estimate of future demand used to make decisions now: what to buy, what to make, how much stock to hold. Lead times force forecasting; you cannot wait for real orders for everything.",
+      "Qualitative methods use judgment: expert opinion, sales team input, market research. Right tool for new products and long horizons where no history exists.",
+      "Quantitative methods use history: moving average (average of the last n periods), weighted moving average (recent periods count more), exponential smoothing (each forecast adjusts partway toward the last error), and trend and seasonality adjustments on top.",
+      "Good methods match the demand pattern: stable demand suits averages, growing demand needs trend, seasonal demand needs a seasonal index. Using a flat average on seasonal demand guarantees being wrong on a schedule.",
+      "Forecast error is the gap between forecast and actual, tracked as a percentage or in units. Error is measured so the method can be improved and so inventory can be sized to it (Video 5).",
+      "Forecasts are always wrong because demand contains randomness no method can see in advance. They are still necessary because every supply decision has a lead time. The job is to be less wrong, and to know how wrong you are."
+    ],
+    "keyTerms": [
+      {
+        "term": "Forecast",
+        "definition": "a data based estimate of future demand for a stated period."
+      },
+      {
+        "term": "Moving average",
+        "definition": "a forecast equal to the mean of the most recent n periods of demand."
+      },
+      {
+        "term": "Exponential smoothing",
+        "definition": "a forecast method that corrects the last forecast by a fraction of its error."
+      },
+      {
+        "term": "Seasonality",
+        "definition": "a demand pattern that repeats on a fixed cycle, such as weekly or yearly."
+      },
+      {
+        "term": "Forecast error",
+        "definition": "actual demand minus forecast demand for a period."
+      },
+      {
+        "term": "Demand planning",
+        "definition": "the process of turning forecasts, promotions, and market input into one demand number the company plans against."
+      }
+    ],
+    "anchorExample": "Demand: January 200, February 220, March 210. The three month moving average forecast for April is (200 + 220 + 210) / 3 = 210. Actual April demand is 240. Error is 30 units, or 12.5 percent of actual. The method is not broken; it is smooth by design, and the 12.5 percent is exactly the information inventory planning needs.",
+    "walkAway": [
+      "Pick a method by demand pattern, not by habit.",
+      "Always state a forecast with its error; a forecast with no error figure is an opinion.",
+      "Wrong is normal. Unmeasured is the failure."
+    ]
+  },
+  {
+    "video": 3,
+    "title": "Sourcing and Procurement",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Sourcing is choosing who to buy from; procurement is the day to day act of buying: purchase orders, receiving, payment. Sourcing decisions lock in most of the cost and risk before procurement touches anything.",
+      "Supplier selection scores more than price: quality, capacity, delivery reliability, financial stability, and risk exposure all belong on the scorecard, weighted by what the item is. Critical and high spend items get the deepest review.",
+      "Total cost of ownership (TCO) counts every cost a supplier causes: unit price, freight, duties, defect and rework cost, expediting from late deliveries, inventory carried against long lead times, and the admin cost of managing the relationship.",
+      "The cheapest unit price is often the most expensive supplier once defects, lateness, and freight are counted. TCO is how that gets proven instead of argued.",
+      "Make or buy: make in house when the capability is core, volume justifies the fixed cost, and control matters; buy when a supplier's scale or expertise beats internal cost, or when demand is too uncertain to own the capacity. The decision is revisited when volume or strategy changes, not made once forever.",
+      "Buyers negotiate more than price: lead time, payment terms, minimum order quantities, and flexibility when demand moves are all negotiable and all worth money."
+    ],
+    "keyTerms": [
+      {
+        "term": "Sourcing",
+        "definition": "the strategic process of selecting suppliers for goods and services."
+      },
+      {
+        "term": "Procurement",
+        "definition": "the operational process of ordering, receiving, and paying for goods."
+      },
+      {
+        "term": "Total cost of ownership",
+        "definition": "the full cost of buying from a supplier, beyond unit price."
+      },
+      {
+        "term": "Purchase order",
+        "definition": "the formal buyer document committing to quantity, price, and terms."
+      },
+      {
+        "term": "Make or buy",
+        "definition": "the decision to produce an item internally or purchase it from a supplier."
+      },
+      {
+        "term": "Supplier scorecard",
+        "definition": "a weighted rating of supplier performance on cost, quality, delivery, and risk."
+      }
+    ],
+    "anchorExample": "Supplier A: price 10.00, freight 0.80, expected defect cost 1.00, expected lateness cost 0.60. TCO 12.40. Supplier B: price 11.00, freight 0.40, expected defect cost 0.20, expected lateness cost 0.10. TCO 11.70. B charges 10 percent more per unit and costs 0.70 less per unit to own. Unit price picked A; TCO picks B, and TCO is right.",
+    "walkAway": [
+      "Never select a supplier on unit price alone; run the TCO.",
+      "Sourcing is the decision, procurement is the execution; confusing them hides bad decisions.",
+      "Make or buy turns on capability, volume, and control, and it expires when those change."
+    ]
+  },
+  {
+    "video": 4,
+    "title": "Production and Operations",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Capacity is the maximum output a process can sustain in a period, set by its slowest step. Producing to demand above capacity creates backlog, not output.",
+      "The bottleneck is the step with the lowest capacity. Only improving the bottleneck raises the line's output; improving any other step adds cost and inventory, not throughput.",
+      "Make to stock builds to forecast and ships from inventory: fast delivery, stock risk. Make to order builds after the order arrives: no finished stock, long customer wait. Most real operations mix the two somewhere in the middle.",
+      "Lean basics: value is what the customer pays for; everything else is waste. The classic wastes are overproduction, waiting, excess transport, overprocessing, excess inventory, unnecessary motion, and defects.",
+      "Quality at the source means catching and fixing a defect at the step that made it, not at final inspection. A defect caught late has already consumed capacity, materials, and transport, and may already have shipped.",
+      "Small batches and short changeovers are what make lean possible: they cut the cost of switching products, which cuts the pressure to run large batches, which cuts inventory."
+    ],
+    "keyTerms": [
+      {
+        "term": "Capacity",
+        "definition": "the maximum sustainable output of a process per period."
+      },
+      {
+        "term": "Bottleneck",
+        "definition": "the lowest capacity step, which sets the output of the whole process."
+      },
+      {
+        "term": "Throughput",
+        "definition": "the actual rate at which a process completes sellable units."
+      },
+      {
+        "term": "Make to stock / make to order",
+        "definition": "building to forecast / building only after an order."
+      },
+      {
+        "term": "Lean",
+        "definition": "a method focused on removing activity the customer does not value."
+      },
+      {
+        "term": "Quality at the source",
+        "definition": "detecting and correcting defects where they occur."
+      }
+    ],
+    "anchorExample": "A line has three stations with capacities of 12, 7, and 10 units per hour. Line capacity is 7 units per hour, the bottleneck's rate, so an 8 hour shift tops out at 56 units no matter how fast stations one and three run. Speeding station one to 15 per hour changes output by zero units and only piles up work in front of station two.",
+    "walkAway": [
+      "Find the bottleneck first; it is the only improvement that raises output.",
+      "Make to stock and make to order are a tradeoff between delivery speed and inventory risk.",
+      "A defect is cheapest at the step that made it and more expensive at every step after."
+    ]
+  },
+  {
+    "video": 5,
+    "title": "Inventory Management",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Inventory exists for three reasons: to decouple steps that run at different speeds, to cover the gap between ordering and arrival, and to protect against demand and lead time variability. Stock is a buffer against a real problem, not a mistake by default.",
+      "The three stock types: cycle stock (the working quantity used up between replenishments), safety stock (the reserve held against variability), and pipeline stock (goods ordered and in transit).",
+      "Holding inventory costs money: capital tied up, storage, insurance, handling, shrinkage, and obsolescence. Ordering also costs money: each order carries a fixed administrative and delivery cost. Inventory policy is the balance of those two costs against the cost of a stockout.",
+      "EOQ, the economic order quantity, is the order size that minimizes ordering cost plus holding cost. Order too often and ordering cost dominates; order too much at once and holding cost dominates.",
+      "Safety stock is sized from variability and the service level the company chooses: more protection costs more stock. It is insurance with a stated price, not a guess.",
+      "The reorder point is when to order: expected demand during lead time, plus safety stock. Reorder point answers when; EOQ answers how much.",
+      "Inventory turns measure how many times stock is sold and replaced in a year. Higher turns mean less cash sitting in stock for the same sales, if service holds."
+    ],
+    "keyTerms": [
+      {
+        "term": "Cycle stock",
+        "definition": "inventory consumed between one replenishment and the next."
+      },
+      {
+        "term": "Safety stock",
+        "definition": "reserve inventory held against demand or lead time variability."
+      },
+      {
+        "term": "Pipeline stock",
+        "definition": "inventory that has been ordered and is in transit."
+      },
+      {
+        "term": "Holding cost",
+        "definition": "the cost of carrying one unit of inventory for a year."
+      },
+      {
+        "term": "EOQ",
+        "definition": "the order quantity minimizing total ordering plus holding cost."
+      },
+      {
+        "term": "Reorder point",
+        "definition": "the inventory level that triggers a new order."
+      },
+      {
+        "term": "Service level",
+        "definition": "the probability of meeting demand from stock during a replenishment cycle."
+      }
+    ],
+    "anchorExample": "Annual demand 12,000 units, ordering cost 50 per order, holding cost 2 per unit per year. EOQ = square root of (2 x 12,000 x 50 / 2) = square root of 600,000, about 775 units per order, roughly 15.5 orders a year. At that quantity the two costs meet: annual ordering cost is about 775 (15.5 orders x 50) and annual holding cost is about 775 (average inventory of about 388 units x 2), for a total near 1,550 a year. Order 200 at a time and ordering cost balloons; order 2,000 at a time and the warehouse is paying to hold stock for months.",
+    "walkAway": [
+      "Inventory is a priced buffer against variability and lead time, not waste by definition.",
+      "EOQ answers how much, reorder point answers when, safety stock answers how much risk.",
+      "Every service level is bought with stock; state the price when you choose the level."
+    ]
+  },
+  {
+    "video": 6,
+    "title": "Warehousing and Distribution",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A warehouse does four jobs: receive and inspect, store, pick and pack, and ship. Facilities lean toward different jobs: a distribution center emphasizes flow and fast picking, a fulfillment center picks individual customer orders, a storage warehouse holds slow stock cheaply.",
+      "Storage is not the point; throughput and accuracy are. Goods that sit still are cost, so warehouse design is judged on how fast and accurately product moves through, not how much fits.",
+      "Cross-docking skips storage: inbound goods are sorted and loaded onto outbound trucks the same day. It fits fast moving, predictable product and removes putaway, storage, and picking touches. It fails when inbound timing is unreliable, because there is no buffer.",
+      "Location and network decisions trade transport cost against inventory and service: more locations put stock closer to customers (faster delivery, lower outbound transport) but split inventory across sites, raising total safety stock, and each site adds fixed cost.",
+      "The square root law: splitting the same demand across more stocking locations raises total safety stock roughly with the square root of the location count, all else equal.",
+      "Slotting and layout basics: fast movers near the dock and at easy reach heights, heavy items low, pick paths short. Most warehouse labor is walking; layout is a labor decision."
+    ],
+    "keyTerms": [
+      {
+        "term": "Distribution center",
+        "definition": "a facility built for fast flow of goods to stores or customers."
+      },
+      {
+        "term": "Cross-docking",
+        "definition": "moving goods from inbound to outbound transport without storage."
+      },
+      {
+        "term": "Putaway",
+        "definition": "moving received goods into their storage location."
+      },
+      {
+        "term": "Picking",
+        "definition": "retrieving items from storage to fill an order."
+      },
+      {
+        "term": "Network design",
+        "definition": "deciding how many facilities to run and where to put them."
+      },
+      {
+        "term": "Square root law",
+        "definition": "total safety stock grows with the square root of the number of stocking locations."
+      }
+    ],
+    "anchorExample": "One distribution center holds 1,000 units of safety stock for a product. Split the same total demand across four centers and total safety stock rises to about 1,000 x the square root of 4, roughly 2,000 units, because each site must protect itself against its own demand swings. The four site network may still win on delivery speed; the point is that the extra 1,000 units are part of its true price.",
+    "walkAway": [
+      "Warehouses are flow machines; judge them on speed and accuracy, not fullness.",
+      "Cross-docking trades storage cost for timing discipline, and only works with reliable inbound flow.",
+      "Every added location buys service with inventory and fixed cost. Name both sides of the trade."
+    ]
+  },
+  {
+    "video": 7,
+    "title": "Transportation and Logistics",
+    "youtubeId": null,
+    "coreConcepts": [
+      "The five modes: truck (flexible, door to door, mid cost), rail (cheap for heavy bulk over land, slow, fixed routes), air (fastest, most expensive, light high value goods), ocean (cheapest per unit over distance, slowest), and pipeline (continuous flow for liquids and gas). Intermodal combines modes in one shipment, usually container by ship or rail then truck.",
+      "Mode choice is cost versus speed versus reliability versus capacity, matched to the product: value density, perishability, and how much a day of delay costs decide the mode more than habit does.",
+      "Time in transit is inventory: goods on a slow mode are pipeline stock the company has paid for and cannot sell, so the freight rate is not the whole cost of the mode.",
+      "Freight cost drivers: distance, weight and volume, fuel, backhaul availability, and how much handling the shipment needs. Consolidating shipments is the standard lever: fuller trucks cost less per unit.",
+      "Incoterms are the standard three letter rules (set by the International Chamber of Commerce) that state, for a shipment, who arranges and pays for transport at each stage and the exact point where risk passes from seller to buyer.",
+      "The two ends of the Incoterms range teach the idea: under EXW (Ex Works) the buyer takes nearly everything from the seller's door; under DDP (Delivered Duty Paid) the seller carries cost and risk to the buyer's destination, taxes included. FOB, common for ocean freight, splits cost and risk at the ship's rail at the origin port."
+    ],
+    "keyTerms": [
+      {
+        "term": "Mode",
+        "definition": "a category of transport: truck, rail, air, ocean, or pipeline."
+      },
+      {
+        "term": "Intermodal",
+        "definition": "one shipment moved by two or more modes under one contract."
+      },
+      {
+        "term": "Lead time variability",
+        "definition": "how much arrival times swing around their average."
+      },
+      {
+        "term": "Freight consolidation",
+        "definition": "combining shipments to fill capacity and cut per unit cost."
+      },
+      {
+        "term": "Incoterms",
+        "definition": "standard rules defining buyer and seller duties, costs, and risk in a shipment."
+      },
+      {
+        "term": "EXW / FOB / DDP",
+        "definition": "Incoterms placing nearly all duty on the buyer / splitting at the origin port / placing nearly all duty on the seller."
+      }
+    ],
+    "anchorExample": "A shipment worth 100,000 dollars is in transit. At a 20 percent annual holding cost rate, each day in transit costs about 100,000 x 0.20 / 365, roughly 55 dollars. Choosing a mode that takes 28 days longer costs about 1,534 dollars in holding cost alone, before stockout risk. Slow freight is only cheaper if the rate saving beats that number.",
+    "walkAway": [
+      "Pick the mode by the product and the cost of a day of delay, not by the freight rate alone.",
+      "Transit time is inventory, and inventory has a daily price.",
+      "An Incoterm is a contract about cost and risk at each handoff; quote one in every international deal."
+    ]
+  },
+  {
+    "video": 8,
+    "title": "Supply Chain Data and KPIs",
+    "youtubeId": null,
+    "coreConcepts": [
+      "A KPI is a metric tied to a decision. A metric nobody acts on is decoration; every core metric in this video exists because a specific decision changes when it moves.",
+      "The core scoreboard: inventory turns (cost of goods sold divided by average inventory), days of inventory on hand (365 divided by turns), on-time in-full (orders delivered complete and on the promised date, as a percentage), fill rate (share of demand met from stock), and forecast error from Video 2.",
+      "Metrics trade against each other: raising fill rate usually means more stock and lower turns; cutting inventory usually costs service. Reading one metric alone invites gaming it; the scoreboard is read as a set.",
+      "Dashboards earn their place when they are current, visible to the people who can act, and built on definitions everyone shares. One agreed definition of on time beats five dashboards that disagree.",
+      "Data habits that matter: record at the source, timestamp everything, keep one system of record, fix bad records instead of working around them, and review the same metrics on a fixed rhythm so trends, not single days, drive decisions.",
+      "Bad data compounds quietly: a wrong stock record produces a wrong reorder, a stockout, and an expedite, in that order. Data quality is an operations issue, not an IT side task."
+    ],
+    "keyTerms": [
+      {
+        "term": "KPI",
+        "definition": "a key performance indicator, a metric tied to a decision and a target."
+      },
+      {
+        "term": "Inventory turns",
+        "definition": "cost of goods sold divided by average inventory, per year."
+      },
+      {
+        "term": "Days of inventory on hand",
+        "definition": "average days current stock would cover demand."
+      },
+      {
+        "term": "On-time in-full (OTIF)",
+        "definition": "percentage of orders delivered complete on the promised date."
+      },
+      {
+        "term": "Fill rate",
+        "definition": "percentage of demand satisfied immediately from stock."
+      },
+      {
+        "term": "System of record",
+        "definition": "the single agreed source for a given piece of data."
+      }
+    ],
+    "anchorExample": "Cost of goods sold of 1,200,000 dollars against average inventory of 300,000 dollars gives 4 inventory turns, and 365 / 4, about 91 days of inventory on hand. The same company at 6 turns holds about 61 days. Neither number is good or bad alone; read against its fill rate, it tells you whether the stock is earning its keep or just sitting.",
+    "walkAway": [
+      "Every KPI must be wired to a decision, or it gets cut from the dashboard.",
+      "Read the scoreboard as a set; single metrics get gamed and lie.",
+      "Bad records become bad orders. Data quality is operations work."
+    ]
+  },
+  {
+    "video": 9,
+    "title": "Risk, Resilience, and Sustainability",
+    "youtubeId": null,
+    "coreConcepts": [
+      "Disruption types: supplier failure (bankruptcy, quality collapse, single plant fire), transport disruption (port congestion, canal blockage, weather), demand shocks (sudden spikes or collapses), and systemic events (pandemics, wars, tariffs, cyberattacks). Each type hits a different part of the chain and needs a different defense.",
+      "Efficiency and resilience trade off: single sourcing, lean inventory, and one mega facility minimize normal day cost and maximize exposure to the bad day. Resilience is bought in advance, with redundancy that looks wasteful until it is used.",
+      "The standard resilience strategies: dual or multi sourcing for critical inputs, safety stock on the items that stop the line, geographic spread of suppliers and facilities, qualified backup suppliers kept warm with small orders, and visibility into tier 2 suppliers, where many disruptions start unseen.",
+      "Resilience spending is prioritized by impact, not by fear: map which inputs stop production or break the customer promise if they fail, and protect those first. Protecting everything equally protects nothing well.",
+      "Sustainability in supply chains is measurable or it is marketing: emissions by scope (scope 1 direct, scope 2 purchased energy, scope 3 everything else, including suppliers and transport, usually the largest), packaging, waste, and labor conditions in the tiers.",
+      "The ethics angle: claims about wages, safety, and environmental performance in supplier factories are checkable against audits, regulator findings, and court records. This cert's standard, and the standard of the CareerStack ethics series, is evidence over statements: a claim with no data behind it is treated as unproven, whoever makes it."
+    ],
+    "keyTerms": [
+      {
+        "term": "Disruption",
+        "definition": "an unplanned event that stops or degrades flow in the chain."
+      },
+      {
+        "term": "Resilience",
+        "definition": "the ability to absorb a disruption and keep serving customers."
+      },
+      {
+        "term": "Dual sourcing",
+        "definition": "buying a critical input from two qualified suppliers."
+      },
+      {
+        "term": "Single point of failure",
+        "definition": "one node whose failure stops the whole chain."
+      },
+      {
+        "term": "Scope 1, 2, 3 emissions",
+        "definition": "direct emissions / emissions from purchased energy / all other emissions in the value chain."
+      },
+      {
+        "term": "Greenwashing",
+        "definition": "environmental or ethical claims that the underlying evidence does not support."
+      }
+    ],
+    "anchorExample": "A part is used at 1,000 units a day and only one supplier makes it, on a 14 day lead time. Fourteen days of cover stock is 14,000 units. That stock is the price of surviving a two week supplier outage with no second source. Dual sourcing at a 70 / 30 split is the alternative price: the 30 percent supplier keeps product flowing and is already qualified to ramp. Resilience is choosing which of those prices to pay before the disruption, not during it.",
+    "walkAway": [
+      "Name the disruption type before choosing the defense; each type breaks a different link.",
+      "Protect what stops the line first. Resilience budgets follow impact, not anxiety.",
+      "Sustainability and ethics claims are evidence questions: data, audits, and records, or the claim is unproven."
+    ]
+  }
+];
+
+export const FOUNDATIONS_ASSESSMENTS: Assessment[] = [
+  {
+    "id": "quiz-1",
+    "title": "Quiz 1",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-1-q1",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "A grocery chain runs a one week promotion on pasta sauce and forgets to tell its distributor. Store orders jump 30 percent for one week, the distributor orders 60 percent more from the manufacturer just in case, and the manufacturer books extra production for a demand spike that was never real. What is this pattern called, and what caused it?",
+        "options": [
+          "The bullwhip effect, caused by each tier reacting to distorted order signals instead of true end demand",
+          "Safety stock, caused by the manufacturer holding too little inventory",
+          "Cross-docking, caused by the distributor moving product too quickly",
+          "Forecast bias, caused by the grocery chain using the wrong forecasting method"
+        ]
+      },
+      {
+        "id": "quiz-1-q2",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "A carmaker buys finished seats from a supplier, which buys seat frames from a steel processor, which buys raw steel from a mill. The carmaker's supply chain team wants to map disruption risk. Which statement is correct?",
+        "options": [
+          "The steel mill is a tier 1 supplier because it supplies the most basic material",
+          "The seat supplier is tier 1, the frame maker is tier 2, and the mill is tier 3, and risk can hide at any tier",
+          "Only tier 1 suppliers matter for risk because the carmaker has no contract with the others",
+          "Tiers are counted downstream, so the car dealer is tier 1"
+        ]
+      },
+      {
+        "id": "quiz-1-q3",
+        "type": "Data",
+        "video": 2,
+        "prompt": "A planner forecast 1,000 units for June. Actual demand was 1,250 units. What are the forecast error and the absolute percentage error for June?",
+        "options": [
+          "Error of 250 units and absolute percentage error of 20 percent",
+          "Error of 250 units and absolute percentage error of 25 percent",
+          "Error of minus 250 units and absolute percentage error of 2.5 percent",
+          "Error of 25 units and absolute percentage error of 20 percent"
+        ]
+      },
+      {
+        "id": "quiz-1-q4",
+        "type": "Data",
+        "video": 2,
+        "prompt": "Monthly demand for a product was: April 90 units, May 120 units, June 150 units. Using a simple 3 month moving average, what is the forecast for July?",
+        "options": [
+          "110 units",
+          "120 units",
+          "130 units",
+          "150 units"
+        ]
+      },
+      {
+        "id": "quiz-1-q5",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A sales team consistently forecasts 15 to 20 percent above actual demand, quarter after quarter, because higher forecasts help them hit their pipeline targets. Actual demand itself is fairly stable. What is the best diagnosis?",
+        "options": [
+          "The forecast has random error, so the team should just add more safety stock",
+          "The forecast is biased, so the fix is to address the incentive and measure bias, not just average error",
+          "The forecast is fine, because forecasting high is always safer than forecasting low",
+          "The team should switch to a moving average, which removes all bias automatically"
+        ]
+      },
+      {
+        "id": "quiz-1-q6",
+        "type": "Data",
+        "video": 3,
+        "prompt": "A buyer compares two suppliers for 1,000 units. Supplier A: price 50 dollars per unit, shipping 4,000 dollars, expected defect and rework cost 3,000 dollars. Supplier B: price 54 dollars per unit, shipping 2,000 dollars, expected defect and rework cost 500 dollars. Using total cost of ownership, which supplier is cheaper and by how much?",
+        "options": [
+          "Supplier A, by 4,000 dollars",
+          "Supplier B, by 500 dollars",
+          "Supplier B, by 4,500 dollars",
+          "They cost exactly the same"
+        ]
+      },
+      {
+        "id": "quiz-1-q7",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A bakery chain can buy bread mix from a supplier for 2.10 dollars per unit, or make it in house at a variable cost of 1.40 dollars per unit plus 14,000 dollars per year in fixed equipment and supervision costs. Expected volume is 30,000 units per year. What should the chain do, based on these numbers?",
+        "options": [
+          "Buy, because the purchase price per unit is lower than the in house variable cost",
+          "Make, because total in house cost is 56,000 dollars versus 63,000 dollars to buy",
+          "Buy, because fixed costs should never be counted in a make or buy decision",
+          "Make, because in house production is always higher quality"
+        ]
+      },
+      {
+        "id": "quiz-1-q8",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Which of the following is an example of the information flow in a supply chain, as opposed to the flow of goods or money?",
+        "options": [
+          "A truck delivering finished laptops to a retail distribution center",
+          "A retailer sending point of sale data and a rolling forecast to its supplier",
+          "A supplier invoicing a manufacturer for delivered components",
+          "A customer paying a retailer by card at checkout"
+        ]
+      },
+      {
+        "id": "quiz-1-q9",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "A forecaster says: \"Our forecasts are always wrong, so we should stop forecasting and just react to orders as they arrive.\" What is the strongest response from the course material?",
+        "options": [
+          "Correct, because a wrong forecast has no planning value",
+          "Wrong, because capacity, purchasing, and hiring decisions have lead times, so the business needs a forward estimate even if it is imperfect, and it should plan around the error",
+          "Correct, because reacting to orders removes the bullwhip effect entirely",
+          "Wrong, because a good forecasting method can be made 100 percent accurate with enough data"
+        ]
+      },
+      {
+        "id": "quiz-1-q10",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "A purchasing manager picks a supplier mainly because it quoted the lowest unit price, without checking tooling fees, delivery reliability, or defect rates. Which course idea has the manager ignored?",
+        "options": [
+          "The bullwhip effect",
+          "Economic order quantity",
+          "Total cost of ownership",
+          "Cross-docking"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-2",
+    "title": "Quiz 2",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-2-q1",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A bottling plant can fill 1,000 bottles per hour, cap 800 per hour, and label 1,200 per hour. The plant manager wants to raise total output and proposes buying a second filler. What is the correct diagnosis?",
+        "options": [
+          "The filler is the bottleneck, so a second filler raises plant output to 1,600 per hour",
+          "Capping is the bottleneck at 800 per hour, so plant output is capped at 800 per hour and a second filler adds nothing until capping improves",
+          "Labeling is the bottleneck because it is the last step in the line",
+          "There is no bottleneck because total capacity across the three steps is 3,000 per hour"
+        ]
+      },
+      {
+        "id": "quiz-2-q2",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A workshop has a design capacity of 500 units per day. It actually produces 400 units per day. What is its capacity utilization?",
+        "options": [
+          "125 percent",
+          "100 percent",
+          "80 percent",
+          "20 percent"
+        ]
+      },
+      {
+        "id": "quiz-2-q3",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "On an assembly line, workers notice a recurring defect in a component. Under the lean idea of quality at the source, what should happen?",
+        "options": [
+          "Keep the line running and let final inspection catch the defects at the end",
+          "Stop, flag the problem where it occurs, and fix the cause at that step so defects are not passed forward",
+          "Add a larger buffer of finished goods so customers never notice",
+          "Sort the defective units out at the warehouse before shipping"
+        ]
+      },
+      {
+        "id": "quiz-2-q4",
+        "type": "Data",
+        "video": 5,
+        "prompt": "Annual demand for a part is 10,000 units. Each order costs 50 dollars to place. Holding cost is 2 dollars per unit per year. Using the EOQ formula, square root of (2 times demand times order cost, divided by holding cost), what is the economic order quantity, rounded to the nearest whole unit?",
+        "options": [
+          "224 units",
+          "500 units",
+          "707 units",
+          "1,000 units"
+        ]
+      },
+      {
+        "id": "quiz-2-q5",
+        "type": "Data",
+        "video": 5,
+        "prompt": "A retailer has cost of goods sold of 600,000 dollars for the year and average inventory of 100,000 dollars. What are its inventory turns, and roughly how many days of inventory does it hold?",
+        "options": [
+          "6 turns, about 61 days",
+          "0.6 turns, about 610 days",
+          "60 turns, about 6 days",
+          "6 turns, about 6 days"
+        ]
+      },
+      {
+        "id": "quiz-2-q6",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A store keeps running out of a popular item during supplier delays, while a slow moving item fills the back room. A supply chain analyst recommends raising safety stock on the popular item only. Why is that consistent with the course material?",
+        "options": [
+          "Safety stock should be equal on every item to keep the policy simple",
+          "Safety stock exists to absorb demand and lead time uncertainty, so it belongs where stockouts are likely and costly, not spread evenly",
+          "Safety stock replaces the need to forecast",
+          "Safety stock is only needed for perishable goods"
+        ]
+      },
+      {
+        "id": "quiz-2-q7",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A retailer receives full truckloads of mixed products from suppliers at its distribution center and wants most of them sorted and sent straight to stores the same day, without putting them into storage racks. Which warehouse approach fits?",
+        "options": [
+          "Long term storage warehousing",
+          "Cross-docking",
+          "Safety stock buffering",
+          "Make to order production"
+        ]
+      },
+      {
+        "id": "quiz-2-q8",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "An online retailer currently ships everything from one warehouse on the East Coast. West Coast customers wait five days and shipping costs are climbing, but a second warehouse would duplicate inventory and fixed costs. What is the core tradeoff the retailer is facing in network design?",
+        "options": [
+          "Whether to use cross-docking or storage racks",
+          "Whether the service and outbound shipping gains of a closer warehouse outweigh the added facility and inventory costs",
+          "Whether to switch from trucks to air freight for every order",
+          "There is no tradeoff, because more warehouses always lower total cost"
+        ]
+      },
+      {
+        "id": "quiz-2-q9",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "Why does a well run business hold inventory at all, instead of ordering exactly what it needs each day?",
+        "options": [
+          "Because inventory is free once the warehouse is built",
+          "Because demand and lead times are uncertain and ordering and transport take time, so inventory decouples supply from demand and protects service",
+          "Because holding inventory raises inventory turns",
+          "Because suppliers refuse to deliver more than once a year"
+        ]
+      },
+      {
+        "id": "quiz-2-q10",
+        "type": "Applied Concept",
+        "video": 4,
+        "prompt": "Which of the following is the clearest example of lean waste in a production process?",
+        "options": [
+          "A machine set up once to run a full shift of one product",
+          "Workers waiting idle for parts, extra product moved between buildings twice, and a pile of finished goods nobody ordered",
+          "A quality check built into the step where the work is done",
+          "A delivery schedule shared with a supplier in advance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quiz-3",
+    "title": "Quiz 3",
+    "minutes": 15,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "quiz-3-q1",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "A company must move 40 tons of low value, non perishable building materials 1,500 miles, and delivery any time in the next three weeks is fine. A junior buyer proposes air freight so the shipment arrives early. What is the best response?",
+        "options": [
+          "Agree, because faster is always better for the customer",
+          "Use a slower, cheaper mode such as rail or truck, because the shipment is heavy, low value, and not time sensitive, so air freight cost buys nothing the business needs",
+          "Split the shipment across all four modes to diversify risk",
+          "Delay the decision until a faster mode becomes cheaper"
+        ]
+      },
+      {
+        "id": "quiz-3-q2",
+        "type": "Data",
+        "video": 7,
+        "prompt": "Option 1: ocean freight costs 3,000 dollars and takes 30 days, and the inventory tied up in transit costs the company 40 dollars per day. Option 2: air freight costs 4,100 dollars and takes 3 days, with the same 40 dollars per day transit cost. Ignoring all other costs, which option has the lower total cost, and what is it?",
+        "options": [
+          "Ocean, at 4,200 dollars total",
+          "Air, at 4,220 dollars total",
+          "Ocean, at 3,000 dollars total",
+          "Air, at 4,100 dollars total"
+        ]
+      },
+      {
+        "id": "quiz-3-q3",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "A buyer agrees to buy goods under the Incoterm EXW (Ex Works). What has the buyer taken on?",
+        "options": [
+          "Almost nothing, because the seller arranges delivery to the buyer's door",
+          "Nearly all transport cost and risk from the seller's gate onward, including loading, main transport, and import steps",
+          "Only the cost of insurance during the sea voyage",
+          "The same responsibilities as under DDP (Delivered Duty Paid)"
+        ]
+      },
+      {
+        "id": "quiz-3-q4",
+        "type": "Data",
+        "video": 8,
+        "prompt": "A supplier shipped 1,000 orders in a month. Of those, 920 arrived on time and complete, with no damage or paperwork errors. What is the perfect order rate for the month?",
+        "options": [
+          "100 percent",
+          "92 percent",
+          "80 percent",
+          "8 percent"
+        ]
+      },
+      {
+        "id": "quiz-3-q5",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A dashboard shows that warehouse labor cost per order fell 15 percent this quarter, and the operations director celebrates. In the same quarter, late shipments doubled and returns from damaged goods rose sharply. What is the best reading of the data?",
+        "options": [
+          "The operation improved, because the main cost KPI went down",
+          "A single KPI improved while service KPIs worsened, so the cost cut likely traded off against quality and delivery, and the dashboard needs to be read as a set",
+          "The data must be wrong, because cost and service can never move in opposite directions",
+          "The director should remove the service KPIs from the dashboard so the team stays focused on cost"
+        ]
+      },
+      {
+        "id": "quiz-3-q6",
+        "type": "Applied Concept",
+        "video": 8,
+        "prompt": "A supply chain manager wants a metric that warns the team about problems before customers feel them, rather than one that only reports results afterward. Which type of metric should she add?",
+        "options": [
+          "A lagging indicator such as last quarter's total logistics cost",
+          "A leading indicator such as supplier orders already running late against their promised dates",
+          "An annual summary published once a year",
+          "A revenue total with no operational detail"
+        ]
+      },
+      {
+        "id": "quiz-3-q7",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A manufacturer buys 85 percent of a critical chip from a single supplier in one region. A flood closes that supplier's plant for a month and production stops. Which resilience strategy would most directly have reduced this specific exposure before the flood?",
+        "options": [
+          "A sustainability report published after the event",
+          "Qualifying a second source in a different region, or holding a targeted buffer of the critical chip, so one site failure cannot stop production",
+          "Switching all purchasing to spot buying after the flood",
+          "Signing a longer contract with the same single supplier"
+        ]
+      },
+      {
+        "id": "quiz-3-q8",
+        "type": "Data",
+        "video": 9,
+        "prompt": "A company reviews its spend on a key component: Supplier X provides 8,000 dollars of a 10,000 dollar total monthly spend, Supplier Y provides 1,500 dollars, and Supplier Z provides 500 dollars. What share comes from the single largest supplier, and what does the course say about that level of concentration?",
+        "options": [
+          "80 percent, and it is a concentration risk because one supplier failure disrupts most of the supply",
+          "80 percent, and concentration is always the cheapest and safest option",
+          "20 percent, and it is well diversified",
+          "33 percent, because there are three suppliers"
+        ]
+      },
+      {
+        "id": "quiz-3-q9",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A clothing brand discovers that a low cost supplier it uses has repeatedly failed independent labor audits. The brand's leadership says the supplier is not their employee, so it is not their problem. Which course position is strongest?",
+        "options": [
+          "Leadership is right, because ethics stops at the company's own payroll",
+          "A company's supply chain ethics include the conditions under which its products are made, and knowingly continuing after failed audits is a choice the brand owns, commercially and reputationally",
+          "The brand should switch all production in house immediately, whatever the cost",
+          "The brand should stop auditing, because then it will not know about problems"
+        ]
+      },
+      {
+        "id": "quiz-3-q10",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "Which of the following is a demand side disruption, as opposed to a supply side disruption?",
+        "options": [
+          "A port strike stops containers from unloading",
+          "A viral social media post causes demand for a product to triple in a week, then collapse",
+          "A fire destroys a key supplier's factory",
+          "A drought reduces a crop harvest used as a raw material"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "final",
+    "title": "Final Exam",
+    "minutes": 60,
+    "passPercent": 80,
+    "questions": [
+      {
+        "id": "final-q1",
+        "type": "Scenario",
+        "video": 1,
+        "prompt": "News reports suggest a possible shortage of a household staple. Shoppers buy double for two weeks, stores triple their orders, and the distributor orders five times normal volume from factories, even though total household use of the product never actually changed. Once shelves refill, orders collapse. Which explanation fits best?",
+        "options": [
+          "End demand rose sharply and then fell just as sharply",
+          "The bullwhip effect: small changes and fear at the consumer end amplified into huge order swings upstream",
+          "Cross-docking caused factories to overproduce",
+          "The factories used the wrong Incoterm"
+        ]
+      },
+      {
+        "id": "final-q2",
+        "type": "Applied Concept",
+        "video": 1,
+        "prompt": "Which event belongs to the money flow of a supply chain?",
+        "options": [
+          "A supplier ships components to a factory",
+          "A factory sends a production schedule to a supplier",
+          "A retailer pays a distributor for delivered goods",
+          "A customer returns a damaged product to a store"
+        ]
+      },
+      {
+        "id": "final-q3",
+        "type": "Data",
+        "video": 2,
+        "prompt": "Demand for the last three months, oldest to newest, was 100, 120, and 110 units. A planner uses a weighted moving average with weights of 0.2 on the oldest month, 0.3 on the middle month, and 0.5 on the most recent month. What is the forecast?",
+        "options": [
+          "110 units",
+          "111 units",
+          "115 units",
+          "120 units"
+        ]
+      },
+      {
+        "id": "final-q4",
+        "type": "Scenario",
+        "video": 2,
+        "prompt": "A company launches a completely new product category with no sales history. The planning manager proposes using a 12 month moving average of sales data. What is the problem, and what should she do instead?",
+        "options": [
+          "There is no problem, because moving averages work for new products",
+          "There is no history to average, so she should start with qualitative judgment, comparable product data, and test market results, then switch to statistical methods as real data arrives",
+          "She should refuse to forecast until a full year of data exists",
+          "She should copy a competitor's exact sales figures as the forecast"
+        ]
+      },
+      {
+        "id": "final-q5",
+        "type": "Data",
+        "video": 3,
+        "prompt": "Per unit costs: Supplier A charges 20 dollars, plus 2 dollars freight, plus an expected 1 dollar defect cost. Supplier B charges 22 dollars, plus 0.50 dollars freight, plus an expected 0.20 dollars defect cost. Which supplier has the lower total cost of ownership per unit, and what is it?",
+        "options": [
+          "Supplier A, at 23.00 dollars",
+          "Supplier B, at 22.70 dollars",
+          "Supplier A, at 22.00 dollars",
+          "Supplier B, at 22.00 dollars"
+        ]
+      },
+      {
+        "id": "final-q6",
+        "type": "Scenario",
+        "video": 3,
+        "prompt": "A hospital group is choosing a supplier for a critical piece of equipment. One bidder is cheapest but has missed delivery dates for other customers and has thin service coverage. The procurement lead recommends the second cheapest bidder with a strong delivery and service record. What is she applying?",
+        "options": [
+          "Lowest price always wins in professional procurement",
+          "Supplier selection using multiple criteria, where reliability and service can outweigh a small price gap for a critical item",
+          "A make or buy decision",
+          "The economic order quantity model"
+        ]
+      },
+      {
+        "id": "final-q7",
+        "type": "Applied Concept",
+        "video": 3,
+        "prompt": "A company is deciding whether to outsource its in house packaging operation. Which cost belongs in the make or buy comparison?",
+        "options": [
+          "The salary of the CEO, because all company costs count",
+          "The packaging labor and materials that would go away if the work is outsourced, plus any equipment costs that would actually change",
+          "Money spent last year on packaging equipment, even though it cannot be recovered",
+          "Only the outside supplier's quoted price, with no in house figures needed"
+        ]
+      },
+      {
+        "id": "final-q8",
+        "type": "Data",
+        "video": 4,
+        "prompt": "A three step process has capacities of 60 units per hour at step 1, 45 units per hour at step 2, and 90 units per hour at step 3. What is the current throughput of the whole process, and what happens if step 2 is raised to 70 units per hour?",
+        "options": [
+          "Current throughput is 65 per hour, and it rises to 90 after the upgrade",
+          "Current throughput is 45 per hour, and it rises to 60 per hour after the upgrade, because step 1 becomes the new bottleneck",
+          "Current throughput is 195 per hour, and it does not change",
+          "Current throughput is 45 per hour, and it stays at 45 after the upgrade"
+        ]
+      },
+      {
+        "id": "final-q9",
+        "type": "Scenario",
+        "video": 4,
+        "prompt": "A factory produces large batches of products to keep machines busy, even when there are no orders for them. Finished goods pile up, and defects in an early batch are only discovered weeks later after hundreds more units were made the same way. Which two lean problems are most visible?",
+        "options": [
+          "Quality at the source and cross-docking",
+          "Overproduction, and large batches delaying defect detection",
+          "Safety stock and supplier concentration",
+          "Forecast bias and total cost of ownership"
+        ]
+      },
+      {
+        "id": "final-q10",
+        "type": "Applied Concept",
+        "video": 4,
+        "prompt": "What is the practical difference between quality at the source and traditional end of line inspection?",
+        "options": [
+          "There is no difference, only different names for the same check",
+          "Quality at the source builds error prevention and checking into each step so defects are not made or passed on, while end of line inspection only sorts good from bad after the cost of making both has been spent",
+          "End of line inspection is always cheaper and faster",
+          "Quality at the source means inspecting each unit three times at the end"
+        ]
+      },
+      {
+        "id": "final-q11",
+        "type": "Data",
+        "video": 5,
+        "prompt": "Annual demand is 7,200 units. Ordering cost is 40 dollars per order. Holding cost is 3 dollars per unit per year. Using the EOQ formula, square root of (2 times demand times order cost, divided by holding cost), what is the EOQ, rounded to the nearest whole unit?",
+        "options": [
+          "310 units",
+          "438 units",
+          "620 units",
+          "960 units"
+        ]
+      },
+      {
+        "id": "final-q12",
+        "type": "Data",
+        "video": 5,
+        "prompt": "A product sells an average of 20 units per day. Supplier lead time is 5 days. The store holds safety stock of 30 units. What is the reorder point?",
+        "options": [
+          "50 units",
+          "100 units",
+          "130 units",
+          "150 units"
+        ]
+      },
+      {
+        "id": "final-q13",
+        "type": "Scenario",
+        "video": 5,
+        "prompt": "A warehouse stocks 2,000 different items. The manager has limited time for cycle counting and tight stock control. Using ABC classification, where should the tightest control go?",
+        "options": [
+          "Evenly across all 2,000 items, because fairness matters",
+          "On the small group of A items that account for most of the inventory value and movement, with looser control on the many low value C items",
+          "Only on C items, because there are more of them",
+          "On whichever items were counted last year"
+        ]
+      },
+      {
+        "id": "final-q14",
+        "type": "Applied Concept",
+        "video": 5,
+        "prompt": "A retailer's inventory turns fall from 8 per year to 5 per year while sales stay flat. What does that most likely mean?",
+        "options": [
+          "Inventory is selling faster than before",
+          "Average inventory has grown relative to sales, so more cash is sitting in stock that moves more slowly",
+          "The retailer needs no further investigation, because turns do not measure anything real",
+          "Safety stock has been eliminated"
+        ]
+      },
+      {
+        "id": "final-q15",
+        "type": "Data",
+        "video": 6,
+        "prompt": "A distribution center receives 1,200 cases in a day. Of those, 900 cases are cross-docked straight to outbound store trucks and 300 cases go into storage. What percentage of the day's volume was cross-docked?",
+        "options": [
+          "25 percent",
+          "50 percent",
+          "75 percent",
+          "90 percent"
+        ]
+      },
+      {
+        "id": "final-q16",
+        "type": "Scenario",
+        "video": 6,
+        "prompt": "A furniture company sells bulky, low value items that are expensive to ship long distances. Customers also expect delivery within two days. Which network design direction fits best?",
+        "options": [
+          "One central warehouse, because a single site is always cheapest overall",
+          "Several regional warehouses closer to customers, because outbound transport cost and delivery time dominate for bulky goods",
+          "No warehouses at all, shipping each item from the factory overseas",
+          "Air freight hubs in every state"
+        ]
+      },
+      {
+        "id": "final-q17",
+        "type": "Applied Concept",
+        "video": 6,
+        "prompt": "What is the main role of a distribution center, as distinct from a long term storage warehouse?",
+        "options": [
+          "To hold product for years until prices rise",
+          "To receive, sort, and move product through quickly toward stores or customers, coordinating flow rather than storing for long periods",
+          "To manufacture products close to customers",
+          "To set retail prices for the products it handles"
+        ]
+      },
+      {
+        "id": "final-q18",
+        "type": "Data",
+        "video": 7,
+        "prompt": "A shipment has a product cost of 10,000 dollars, freight of 1,200 dollars, insurance of 200 dollars, and import duty of 5 percent of the product cost. What is the total landed cost?",
+        "options": [
+          "11,400 dollars",
+          "11,700 dollars",
+          "11,900 dollars",
+          "12,500 dollars"
+        ]
+      },
+      {
+        "id": "final-q19",
+        "type": "Scenario",
+        "video": 7,
+        "prompt": "A company is launching a high value electronics product. A stockout during launch week would cost far more in lost sales than the extra cost of air freight, and ocean freight would arrive two weeks after launch. Choosing air freight here is best described as:",
+        "options": [
+          "A mistake, because the cheapest mode is always the right mode",
+          "A deliberate cost versus speed tradeoff, where speed is worth paying for because the cost of being late is higher than the freight saving",
+          "An example of the bullwhip effect",
+          "A violation of Incoterms"
+        ]
+      },
+      {
+        "id": "final-q20",
+        "type": "Applied Concept",
+        "video": 7,
+        "prompt": "Under the Incoterm DDP (Delivered Duty Paid), who carries the most responsibility for transport, import clearance, and duties?",
+        "options": [
+          "The buyer, for everything from the seller's gate",
+          "The seller, who delivers the goods to the buyer's destination with duties paid",
+          "The shipping line, which absorbs all costs",
+          "Responsibility is split exactly 50/50 by law"
+        ]
+      },
+      {
+        "id": "final-q21",
+        "type": "Data",
+        "video": 8,
+        "prompt": "Out of 200 customer orders, 180 arrived on time. Of those on time orders, 170 were also complete and in full. What is the on time in full (OTIF) rate?",
+        "options": [
+          "90 percent",
+          "85 percent",
+          "94 percent",
+          "170 percent"
+        ]
+      },
+      {
+        "id": "final-q22",
+        "type": "Data",
+        "video": 8,
+        "prompt": "Last year a company had cost of goods sold of 900,000 dollars and average inventory of 150,000 dollars. This year cost of goods sold is the same, but average inventory is 300,000 dollars. What happened to inventory turns and days of inventory?",
+        "options": [
+          "Turns rose from 6 to 12, and days fell from 61 to 30",
+          "Turns fell from 6 to 3, and days rose from about 61 to about 122",
+          "Nothing changed, because cost of goods sold stayed the same",
+          "Turns fell from 6 to 3, and days also fell to about 30"
+        ]
+      },
+      {
+        "id": "final-q23",
+        "type": "Scenario",
+        "video": 8,
+        "prompt": "A company buys a new dashboard tool, but every plant still defines \"on time\" differently, enters data late, and uses different product codes for the same item. The dashboards disagree with each other. What should be fixed first?",
+        "options": [
+          "The dashboard colors and chart types",
+          "The underlying data habits: shared definitions, consistent codes, and timely, accurate entry, because a dashboard only displays the quality of the data behind it",
+          "The number of KPIs, raised from 10 to 50",
+          "Nothing, because the tool will clean the data automatically"
+        ]
+      },
+      {
+        "id": "final-q24",
+        "type": "Applied Concept",
+        "video": 8,
+        "prompt": "Which KPI set best measures whether a supplier is reliable, rather than just cheap?",
+        "options": [
+          "Unit price alone, reviewed once a year",
+          "On time delivery rate, defect rate, and lead time consistency, tracked over time",
+          "The supplier's revenue and number of employees",
+          "How quickly the supplier answers marketing emails"
+        ]
+      },
+      {
+        "id": "final-q25",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A retailer imports most of its seasonal goods through one port. Labor trouble is forecast at that port two months before peak season. Which response best reflects resilience planning from the course?",
+        "options": [
+          "Wait and see, because forecasts are often wrong",
+          "Act early: reroute part of the volume through an alternate port, pull some shipments forward, and line up extra capacity before the disruption hits",
+          "Cancel the season's orders entirely",
+          "Sue the port in advance"
+        ]
+      },
+      {
+        "id": "final-q26",
+        "type": "Data",
+        "video": 9,
+        "prompt": "A disruption has a 10 percent chance of occurring this year and would cost 500,000 dollars if it did. A mitigation plan costs 30,000 dollars and cuts the chance to 2 percent. Using expected cost (probability times impact, plus any mitigation cost), is the mitigation worth it, and what are the two expected costs?",
+        "options": [
+          "No. Expected cost without mitigation is 50,000 dollars, and with mitigation it is 80,000 dollars",
+          "Yes. Expected cost without mitigation is 50,000 dollars, and with mitigation it is 10,000 plus 30,000, which is 40,000 dollars",
+          "No. Disruptions under 50 percent probability should always be ignored",
+          "Yes. Expected cost without mitigation is 500,000 dollars, and with mitigation it is 30,000 dollars"
+        ]
+      },
+      {
+        "id": "final-q27",
+        "type": "Applied Concept",
+        "video": 9,
+        "prompt": "A company advertises a product as \"climate neutral\" but cannot produce any measurement, audit, or offset record when asked. Under the course material, what is this?",
+        "options": [
+          "A strong sustainability program",
+          "Greenwashing: an environmental claim without evidence, which creates legal, regulatory, and trust risk",
+          "A resilience strategy",
+          "A leading indicator"
+        ]
+      },
+      {
+        "id": "final-q28",
+        "type": "Applied Concept",
+        "video": 2,
+        "prompt": "A forecaster reports that over the last year, total forecast error sums to nearly zero, but month by month the forecasts missed by 20 to 30 percent in alternating directions. What does the near zero total hide?",
+        "options": [
+          "Nothing, because a zero total means the forecasts were accurate",
+          "Large month to month errors that cancel out: low bias but high error, which still causes stockouts and excess stock in individual months",
+          "Proof that the forecasting method should never be changed",
+          "Proof that demand was perfectly stable"
+        ]
+      },
+      {
+        "id": "final-q29",
+        "type": "Data",
+        "video": 1,
+        "prompt": "For one product line in a year: product cost 200,000 dollars, transportation 30,000 dollars, warehousing 15,000 dollars, and inventory carrying cost 10,000 dollars. What is the total supply chain cost for the line, as defined in Video 1?",
+        "options": [
+          "200,000 dollars",
+          "230,000 dollars",
+          "245,000 dollars",
+          "255,000 dollars"
+        ]
+      },
+      {
+        "id": "final-q30",
+        "type": "Scenario",
+        "video": 9,
+        "prompt": "A buyer can choose Supplier P at 10 dollars per unit with no independent labor or environmental audits, or Supplier Q at 10.60 dollars per unit with current third party audits, published emissions data, and a record of fixing problems found. Leadership asks for the course based recommendation. What is it?",
+        "options": [
+          "Always choose P, because sustainability is not a supply chain topic",
+          "Q is the defensible choice for a company that claims sustainability and ethics standards: the small premium buys verified performance and lower disruption and reputation risk, and total cost includes those risks",
+          "Choose P and copy Q's audit claims into the marketing",
+          "Stop buying the product category altogether"
+        ]
+      }
+    ]
+  }
+];
+
+export function getAssessment(id: string) {
+  return FOUNDATIONS_ASSESSMENTS.find((a) => a.id === id);
+}
