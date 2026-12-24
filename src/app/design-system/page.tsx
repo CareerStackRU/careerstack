@@ -67,13 +67,13 @@ export default function DesignSystemPage() {
       <Section title="Logo">
         <div className="flex flex-wrap items-start gap-10">
           <div>
-            <p className="mb-2 text-sm font-semibold text-cs-gray-dark/60">
+            <p className="mb-2 text-sm font-semibold text-cs-gray-dark/70">
               Wordmark
             </p>
             <Logo href={null} />
           </div>
           <div>
-            <p className="mb-2 text-sm font-semibold text-cs-gray-dark/60">
+            <p className="mb-2 text-sm font-semibold text-cs-gray-dark/70">
               With tagline
             </p>
             <Logo href={null} withTagline />
@@ -91,10 +91,10 @@ export default function DesignSystemPage() {
               <div className={`h-20 ${bgClass[c.token]}`} />
               <div className="bg-white p-3">
                 <p className="text-sm font-bold text-cs-navy">{c.name}</p>
-                <p className="text-sm text-cs-gray-dark/60">
+                <p className="text-sm text-cs-gray-dark/70">
                   {c.hex} · <code>{c.token}</code>
                 </p>
-                <p className="mt-1 text-xs text-cs-gray-dark/50">{c.usage}</p>
+                <p className="mt-1 text-xs text-cs-gray-dark/70">{c.usage}</p>
               </div>
             </div>
           ))}
@@ -115,7 +115,7 @@ export default function DesignSystemPage() {
             helps business students turn coursework into real projects,
             portfolios, and verifiable certificates.
           </p>
-          <p className="text-sm text-cs-gray-dark/60">
+          <p className="text-sm text-cs-gray-dark/70">
             Small / secondary text for captions, labels, and metadata.
           </p>
         </div>
@@ -137,7 +137,7 @@ export default function DesignSystemPage() {
           {[0, 1, 2, 3, 4, 5].map((v) => (
             <div key={v} className="flex flex-col items-center gap-1">
               <DifficultyStars value={v} showLabel={false} />
-              <span className="text-xs text-cs-gray-dark/50">{v}/5</span>
+              <span className="text-xs text-cs-gray-dark/70">{v}/5</span>
             </div>
           ))}
         </div>
@@ -152,7 +152,7 @@ export default function DesignSystemPage() {
           <CatalogCard item={certifications[0]} />
           <CatalogCard item={projects[0]} />
         </div>
-        <p className="mt-3 text-sm text-cs-gray-dark/60">
+        <p className="mt-3 text-sm text-cs-gray-dark/70">
           Same card for both catalogs; project cards carry a “Real dataset”
           badge.
         </p>

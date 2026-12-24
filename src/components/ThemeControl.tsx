@@ -81,7 +81,7 @@ export default function ThemeControl() {
                 }`}
               />
             </span>
-            <span className="mt-1 block text-sm text-cs-gray-dark/60">
+            <span className="mt-1 block text-sm text-cs-gray-dark/70">
               {option.hint}
             </span>
           </button>

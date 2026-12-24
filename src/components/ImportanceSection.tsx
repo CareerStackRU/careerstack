@@ -51,7 +51,7 @@ export default function ImportanceSection() {
                 <span className="block font-bold text-cs-navy">
                   Chike Aguh
                 </span>
-                <span className="block text-sm text-cs-gray-dark/60">
+                <span className="block text-sm text-cs-gray-dark/70">
                   Former Chief Innovation Officer, U.S. Department of Labor
                 </span>
               </span>

@@ -56,7 +56,7 @@ export function CertHomeHeader({
           </h1>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             {item.levelLabel && (
-              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
+              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/70">
                 Level
                 <span className="rounded-full bg-cs-gold/15 px-3 py-1 text-sm font-bold text-cs-navy">
                   {item.levelLabel}

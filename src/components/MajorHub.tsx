@@ -44,6 +44,11 @@ export default function MajorHub({ catalog }: { catalog: MajorCatalog }) {
 
   return (
     <section id="catalog" className="mx-auto w-full max-w-4xl px-4 py-16 sm:px-6">
+      {/* Deep-link targets for /<major>#projects and /<major>#certifications
+          (detail page back links). The hash also sets the toggle mode in
+          the effect above; these spans give the browser a scroll target. */}
+      <span id="projects" aria-hidden className="block scroll-mt-24" />
+      <span id="certifications" aria-hidden className="block scroll-mt-24" />
       <div className="flex flex-col items-center text-center">
         <h2 className="text-4xl font-extrabold tracking-tight text-cs-navy">
           {catalog.name}

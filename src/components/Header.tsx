@@ -95,13 +95,13 @@ function MajorRow({
         <span className="block text-[15px] font-bold text-cs-navy">
           {item.name}
         </span>
-        <span className="block text-sm text-cs-gray-dark/60">{item.line}</span>
+        <span className="block text-sm text-cs-gray-dark/70">{item.line}</span>
       </span>
       <span
         className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
           item.live
             ? "bg-cs-blue text-white"
-            : "bg-cs-gray-light text-cs-gray-dark/60"
+            : "bg-cs-gray-light text-cs-gray-dark/70"
         }`}
       >
         {item.live ? "Live now" : "Coming soon"}

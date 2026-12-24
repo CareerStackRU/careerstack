@@ -166,7 +166,7 @@ export default function AssessmentPlayer({
             if (!r) return null;
             return (
               <Card key={q.id} className="p-5">
-                <p className="text-sm font-bold text-cs-gray-dark/60">
+                <p className="text-sm font-bold text-cs-gray-dark/70">
                   Question {i + 1} · {q.type} · Video {q.video}
                 </p>
                 <p className="mt-1.5 text-[15px] leading-relaxed font-medium text-cs-gray-dark/90">
@@ -239,7 +239,7 @@ export default function AssessmentPlayer({
       <div className="mt-6 flex flex-col gap-4">
         {assessment.questions.map((q, i) => (
           <Card key={q.id} className="p-5">
-            <p className="text-sm font-bold text-cs-gray-dark/60">
+            <p className="text-sm font-bold text-cs-gray-dark/70">
               Question {i + 1} · {q.type} · Video {q.video}
             </p>
             <p className="mt-1.5 text-[15px] leading-relaxed font-medium text-cs-gray-dark/90">
@@ -287,7 +287,7 @@ export default function AssessmentPlayer({
         >
           {submitting ? "Grading..." : "Submit for grading"}
         </button>
-        <p className="text-sm text-cs-gray-dark/60">
+        <p className="text-sm text-cs-gray-dark/70">
           {answeredCount} of {assessment.questions.length} answered. Unanswered
           questions count as wrong. The timer submits automatically at zero.
         </p>

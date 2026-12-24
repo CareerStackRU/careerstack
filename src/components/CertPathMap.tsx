@@ -47,7 +47,7 @@ function StepBox({
     : current
       ? "border-cs-gold bg-white text-cs-navy ring-4 ring-cs-gold/40"
       : locked
-        ? "border-cs-gray-light bg-cs-gray-light/50 text-cs-gray-dark/50"
+        ? "border-cs-gray-light bg-cs-gray-light/50 text-cs-gray-dark/70"
         : "border-cs-blue/40 bg-white text-cs-navy hover:border-cs-blue";
 
   const inner = (
@@ -94,7 +94,7 @@ function StepBox({
         {step.title}
       </span>
       <span
-        className={`mt-1 text-xs ${done ? "text-white/75" : "text-cs-gray-dark/60"}`}
+        className={`mt-1 text-xs ${done ? "text-white/75" : "text-cs-gray-dark/70"}`}
       >
         Step {position} of 13
         {step.kind !== "video" && step.bestScore !== null

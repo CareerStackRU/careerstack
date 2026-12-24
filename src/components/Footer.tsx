@@ -53,9 +53,9 @@ export default function Footer() {
         </div>
 
         <nav aria-label="Quick links">
-          <h3 className="text-sm font-bold tracking-wide text-cs-navy">
+          <h2 className="text-sm font-bold tracking-wide text-cs-navy">
             Quick Links
-          </h3>
+          </h2>
           <ul className="mt-3 space-y-2">
             {quickLinks.map((item) => (
               <li key={item.label}>
@@ -71,9 +71,9 @@ export default function Footer() {
         </nav>
 
         <nav aria-label="Legal">
-          <h3 className="text-sm font-bold tracking-wide text-cs-navy">
+          <h2 className="text-sm font-bold tracking-wide text-cs-navy">
             Legal
-          </h3>
+          </h2>
           <ul className="mt-3 space-y-2">
             {legal.map((item) => (
               <li key={item.label}>
@@ -89,9 +89,9 @@ export default function Footer() {
         </nav>
 
         <div>
-          <h3 className="text-sm font-bold tracking-wide text-cs-navy">
+          <h2 className="text-sm font-bold tracking-wide text-cs-navy">
             Connect With Us
-          </h3>
+          </h2>
           <ul className="mt-3 flex flex-wrap gap-2">
             {socials.map((item) => (
               <li key={item.label}>

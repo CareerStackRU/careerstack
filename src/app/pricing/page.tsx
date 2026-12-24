@@ -85,7 +85,7 @@ export default function PricingPage() {
             >
               After Founding Access
             </h2>
-            <span className="rounded-full bg-cs-gray-light px-3 py-1 text-xs font-bold text-cs-gray-dark/60">
+            <span className="rounded-full bg-cs-gray-light px-3 py-1 text-xs font-bold text-cs-gray-dark/70">
               Planned · not final
             </span>
           </div>

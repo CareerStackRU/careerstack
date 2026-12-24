@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const inputClasses =
-  "w-full rounded-lg border border-cs-gray-light bg-white px-3.5 py-2.5 text-[15px] text-cs-gray-dark placeholder:text-cs-gray-dark/40";
+  "w-full rounded-lg border border-cs-gray-light bg-white px-3.5 py-2.5 text-[15px] text-cs-gray-dark placeholder:text-cs-gray-dark/70";
 
 /**
  * Log In. Two states, one page:

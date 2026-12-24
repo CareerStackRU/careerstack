@@ -77,14 +77,14 @@ export default function CatalogDetail({
               </span>
             )}
             {item.levelLabel ? (
-              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
+              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/70">
                 Level
                 <span className="rounded-full bg-cs-gold/15 px-3 py-1 text-sm font-bold text-cs-navy">
                   {item.levelLabel}
                 </span>
               </span>
             ) : (
-              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/60">
+              <span className="inline-flex items-center gap-2 text-sm text-cs-gray-dark/70">
                 Difficulty
                 <DifficultyStars value={item.difficulty} />
               </span>
@@ -208,7 +208,7 @@ export default function CatalogDetail({
             <p className="text-[15px] leading-relaxed font-medium text-cs-gray-dark/90">
               “{item.resumeLine}”
             </p>
-            <p className="mt-2 text-sm text-cs-gray-dark/60">
+            <p className="mt-2 text-sm text-cs-gray-dark/70">
               That&apos;s the line this project earns you, backed by a
               finished dashboard or analysis in your portfolio, not just a
               claim.

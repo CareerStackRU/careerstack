@@ -95,7 +95,7 @@ function Toggle({
 }
 
 const inputClasses =
-  "w-full rounded-lg border border-cs-gray-light bg-white px-3 py-2 text-[15px] text-cs-navy placeholder:text-cs-gray-dark/40";
+  "w-full rounded-lg border border-cs-gray-light bg-white px-3 py-2 text-[15px] text-cs-navy placeholder:text-cs-gray-dark/70";
 
 export default function SettingsSections() {
   const demo = useDemoMode();

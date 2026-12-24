@@ -104,7 +104,7 @@ export default function LessonView({
           <p className="text-[15px] leading-relaxed text-cs-gray-dark/85">
             {lesson.anchorExample}
           </p>
-          <p className="mt-2 text-sm text-cs-gray-dark/60">
+          <p className="mt-2 text-sm text-cs-gray-dark/70">
             Classroom numbers, worked for the arithmetic, not any
             company&apos;s data.
           </p>

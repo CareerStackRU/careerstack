@@ -38,12 +38,12 @@ function Section({
           {title}
         </h2>
         {badge && (
-          <span className="rounded-full bg-cs-gray-light px-2.5 py-0.5 text-xs font-bold text-cs-gray-dark/60">
+          <span className="rounded-full bg-cs-gray-light px-2.5 py-0.5 text-xs font-bold text-cs-gray-dark/70">
             {badge}
           </span>
         )}
       </div>
-      <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/60">
+      <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/70">
         {description}
       </p>
       <div className="mt-5">{children}</div>
@@ -96,7 +96,7 @@ export default function SettingsPage() {
             <p className="text-sm font-bold tracking-wide text-cs-navy">
               Accent color
             </p>
-            <p className="mt-1 mb-3 text-sm text-cs-gray-dark/60">
+            <p className="mt-1 mb-3 text-sm text-cs-gray-dark/70">
               Recolors buttons, links, and highlights across the whole site.
               Navy headings and certification gold stay as they are.
             </p>

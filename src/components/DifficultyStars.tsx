@@ -28,7 +28,7 @@ export default function DifficultyStars({
         ))}
       </span>
       {showLabel && (
-        <span className="text-xs font-medium text-cs-gray-dark/60">
+        <span className="text-xs font-medium text-cs-gray-dark/70">
           {clamped}/5
         </span>
       )}

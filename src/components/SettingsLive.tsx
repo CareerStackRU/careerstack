@@ -39,7 +39,7 @@ function Section({
           </span>
         )}
       </div>
-      <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/60">
+      <p className="mt-1 text-sm leading-relaxed text-cs-gray-dark/70">
         {description}
       </p>
       <div className="mt-5">{children}</div>
@@ -62,7 +62,7 @@ function Toggle({
     <div className="flex items-start justify-between gap-4">
       <div>
         <p className="text-[15px] font-bold text-cs-navy">{label}</p>
-        <p className="mt-0.5 text-sm text-cs-gray-dark/60">{description}</p>
+        <p className="mt-0.5 text-sm text-cs-gray-dark/70">{description}</p>
       </div>
       <button
         type="button"
@@ -81,7 +81,7 @@ function Toggle({
 }
 
 const inputClasses =
-  "w-full rounded-lg border border-cs-gray-light bg-white px-3.5 py-2.5 text-[15px] text-cs-gray-dark placeholder:text-cs-gray-dark/40";
+  "w-full rounded-lg border border-cs-gray-light bg-white px-3.5 py-2.5 text-[15px] text-cs-gray-dark placeholder:text-cs-gray-dark/70";
 
 export default function SettingsLive() {
   const router = useRouter();
@@ -210,7 +210,7 @@ export default function SettingsLive() {
           <label className="block">
             <span className="mb-1 block text-sm font-semibold text-cs-navy">Email</span>
             <input className={inputClasses} value={profile.email} disabled />
-            <span className="mt-1 block text-xs text-cs-gray-dark/60">
+            <span className="mt-1 block text-xs text-cs-gray-dark/70">
               Sign-in codes and notifications go here.
             </span>
           </label>
@@ -278,7 +278,7 @@ export default function SettingsLive() {
               <p className="text-[15px] font-bold text-cs-navy">
                 Two-factor authentication (email code)
               </p>
-              <p className="mt-0.5 text-sm text-cs-gray-dark/60">
+              <p className="mt-0.5 text-sm text-cs-gray-dark/70">
                 {profile.twofa_enabled
                   ? "On. Signing in takes a password plus a code from your email."
                   : "Off. Turn it on and signing in also needs a code from your email."}

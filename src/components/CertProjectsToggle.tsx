@@ -53,7 +53,7 @@ export default function CertProjectsToggle({
             className={`inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-[15px] font-semibold transition-colors ${
               active
                 ? activeClasses
-                : "text-cs-gray-dark/60 hover:bg-cs-gray-light"
+                : "text-cs-gray-dark/70 hover:bg-cs-gray-light"
             }`}
           >
             <Icon className="h-5 w-5" />
