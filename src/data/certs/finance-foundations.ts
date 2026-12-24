@@ -270,7 +270,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Primary markets are where companies raise new money by issuing stocks and bonds. Secondary markets (the stock exchanges) are where investors trade existing securities with each other. The company gets no money from secondary trades.",
-      "A market order executes immediately at the best available price. A limit order sets a maximum buy price or minimum sell price and executes only if the market reaches it, so it may never fill.",
+      "Extra reading beyond the video: a market order executes immediately at the best available price. A limit order sets a maximum buy price or minimum sell price and executes only if the market reaches it, so it may never fill. The video itself teaches bids, asks, and the spread, not order types.",
       "An index tracks a basket of securities as one number. Most major indexes, including the S&P 500, are weighted by market capitalization, so big companies move the index more than small ones.",
       "Market capitalization is share price times shares outstanding. It measures the market's total value for a company, not the price of one share.",
       "An ETF is a fund that trades on an exchange like a stock and usually tracks an index. It gives instant diversification in one purchase.",
@@ -288,11 +288,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Market order",
-        "definition": "an order to buy or sell immediately at the best available price."
+        "definition": "an order to buy or sell immediately at the best available price. (Extra reading beyond the video.)"
       },
       {
         "term": "Limit order",
-        "definition": "an order that executes only at a specified price or better."
+        "definition": "an order that executes only at a specified price or better. (Extra reading beyond the video.)"
       },
       {
         "term": "Index",
@@ -315,7 +315,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the gap between the highest price a buyer offers and the lowest price a seller accepts."
       }
     ],
-    "anchorExample": "A two stock index, weighted by market capitalization: Stock A: price $50, 10 million shares, market cap $500 million. Stock B: price $25, 30 million shares, market cap $750 million. Total index value: $1,250 million. A's weight: 40 percent. B's weight: 60 percent. A rises 10 percent to $55: its cap becomes $550 million, the total becomes $1,300 million, and the index rises (1,300 / 1,250) minus 1 = 4 percent. A 10 percent move in the smaller company moved the index only 4 percent because weight, not price, rules a cap weighted index. Why fees matter: $10,000 growing at 7 percent for 30 years becomes about $76,123. Paying a 0.50 percent annual fee cuts the growth rate to 6.5 percent and the result to about $66,144. The fee cost roughly $9,980, about a quarter of the gain, without ever appearing on a statement as a charge.",
+    "anchorExample": "A two stock index, weighted by market capitalization (extra reading beyond the video: the video teaches indexes qualitatively and works no index numbers): Stock A: price $50, 10 million shares, market cap $500 million. Stock B: price $25, 30 million shares, market cap $750 million. Total index value: $1,250 million. A's weight: 40 percent. B's weight: 60 percent. A rises 10 percent to $55: its cap becomes $550 million, the total becomes $1,300 million, and the index rises (1,300 / 1,250) minus 1 = 4 percent. A 10 percent move in the smaller company moved the index only 4 percent because weight, not price, rules a cap weighted index. Why fees matter: invest $10,000 growing at 7 percent a year for 30 years. In a fund charging almost nothing, 0.03 percent, you end with roughly $75,500. In a fund charging 0.75 percent a year for the same basket, you end with roughly $61,700. Same market, same thirty years. The fee quietly ate about $13,800, more than the original $10,000 investment, without ever appearing on a statement as a charge.",
     "walkAway": [
       "In the secondary market your money goes to another investor, not to the company.",
       "Market cap, not share price, tells you how big a company is and how much it moves a cap weighted index.",
