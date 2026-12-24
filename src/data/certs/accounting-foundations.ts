@@ -368,43 +368,68 @@ export const LESSONS: Lesson[] = [
     "title": "Internal Controls and Fraud Basics",
     "youtubeId": null,
     "coreConcepts": [
-      "Internal controls are the policies and habits that keep records reliable and assets safe: approvals, reconciliations, physical safeguards, and separated duties.",
-      "Segregation of duties is the highest value control: no one person should authorize a transaction, hold the asset, and record it. Splitting those three jobs makes most simple fraud require collusion.",
+      "An internal control is any rule, check, or habit a company builds so that errors get caught and theft gets hard.",
+      "Controls come in two flavors. Preventive controls stop the problem before it happens: approval required before payment, a system that refuses a duplicate invoice. Detective controls find the problem after: reconciliations that compare the books to the bank, surprise counts of inventory. A serious company layers both, because prevention fails silently, and detection is what tells you it failed.",
+      "The everyday toolkit has four more staples. Authorization limits mean payments above a set amount need a second signature, so size itself triggers review. Physical controls are literal locks: inventory cages, blank checks in a safe. Access controls live in the software: each person can open only the screens their job needs, and the system remembers who touched what. And reconciliations, the workhorse, force two independent records of the same thing to agree on a schedule, the books against the bank, the count against the shelf.",
+      "Segregation of duties is the single most powerful control: split every money process so no one person controls all of it. The person who approves a purchase should not be the person who receives the goods, and neither of them should be the person who pays the bill or records it in the books. One person alone can steal and erase the evidence. Two people must collude, and collusion is rarer, riskier, and far easier to catch.",
+      "Fraud follows a pattern investigators call the fraud triangle: pressure, opportunity, and rationalization. Pressure is the motive: debts, targets, a lifestyle to maintain. Opportunity is the open door: weak controls, unchecked access, a manager who can override everything. Rationalization is the story the person tells themselves: I am underpaid, I will pay it back, everyone does it. Companies cannot do much about an employee's pressure or self talk. Opportunity is the leg of the triangle they fully control, which is why controls are the whole strategy.",
       "Reconciliations compare two independent records, such as the bank statement against the cash account, and force differences into the open.",
-      "Red flags: a bookkeeper who never takes vacation, lifestyle well beyond salary, missing documents, frequent \"adjustments,\" reluctance to share records, and pressure to hit numbers at period end.",
-      "Famous failures at a high level: Enron hid debt in off balance sheet entities while its auditor, Arthur Andersen, failed to stop it; both collapsed in 2001. WorldCom capitalized ordinary operating expenses, inflating assets and profit by billions, exposed in 2002. Both cases drove the Sarbanes Oxley Act, which made executives personally certify the statements and required public companies to report on their internal controls."
+      "Red flags: a finance employee who never takes vacation, because their scheme needs daily maintenance; lifestyle spending that visibly outruns a salary; missing or recreated documents; journal entries posted at odd hours, at period end, or by senior managers who normally post none; and a boss who treats questions about numbers as disloyalty. Controls can be designed around almost anything except a leader who punishes people for using them.",
+      "Extra reading (not covered in this video): a wider watchlist also names frequent \"adjustments,\" reluctance to share records, and pressure to hit numbers at period end. The video's flag wall carries the five flags above.",
+      "Extra reading (not covered in this video): the famous failures behind this lesson. Enron hid debt in off balance sheet entities while its auditor, Arthur Andersen, failed to stop it; both collapsed in 2001. WorldCom capitalized ordinary operating expenses, inflating assets and profit by billions, exposed in 2002. Both cases drove the Sarbanes Oxley Act, which made executives personally certify the statements and required public companies to report on their internal controls. The video gestures at these collapses without naming any of them."
     ],
     "keyTerms": [
       {
         "term": "Internal control",
-        "definition": "any policy or procedure designed to protect assets, ensure reliable records, and enforce policy."
+        "definition": "any rule, check, or habit a company builds so that errors get caught and theft gets hard."
+      },
+      {
+        "term": "Preventive control",
+        "definition": "a control that stops a problem before it happens, such as approval required before payment."
+      },
+      {
+        "term": "Detective control",
+        "definition": "a control that finds a problem after it happens, such as a reconciliation or a surprise count."
+      },
+      {
+        "term": "Authorization limits",
+        "definition": "a rule that payments above a set amount need a second signature, so size itself triggers review."
+      },
+      {
+        "term": "Access controls",
+        "definition": "software limits that let each person open only the screens their job needs, while the system remembers who touched what."
       },
       {
         "term": "Segregation of duties",
-        "definition": "dividing authorization, custody, and record keeping among different people."
+        "definition": "splitting a money process among different people, so no one person approves a purchase, receives the goods, and pays the bill or records it."
+      },
+      {
+        "term": "Fraud triangle",
+        "definition": "the three conditions behind most fraud: pressure, opportunity, and rationalization. Opportunity is the leg a company fully controls."
       },
       {
         "term": "Reconciliation",
         "definition": "comparing two records of the same thing and explaining every difference."
       },
       {
-        "term": "Bank reconciliation",
-        "definition": "matching the bank statement to the cash account using deposits in transit, outstanding checks, and bank charges."
+        "term": "Bank reconciliation (extra reading, not covered in this video)",
+        "definition": "matching the bank statement to the cash account using deposits in transit, outstanding checks, and bank charges. The video teaches reconciliations as a concept and never names this one."
       },
       {
         "term": "Red flag",
         "definition": "a circumstance that does not prove fraud but demands a closer look."
       },
       {
-        "term": "Sarbanes Oxley Act (SOX)",
+        "term": "Sarbanes Oxley Act (SOX) (extra reading, not covered in this video)",
         "definition": "the 2002 US law, passed after Enron and WorldCom, requiring executive certification of financial statements and reporting on internal control effectiveness."
       }
     ],
-    "anchorExample": "Prepare a bank reconciliation. The bank statement shows $11,900. The company's cash account shows $12,400. Investigation finds: a deposit of $2,300 recorded by the company has not reached the bank (deposit in transit); checks totaling $1,850 written by the company have not cleared (outstanding checks); the bank charged a $50 service fee the company has not recorded. Bank side: $11,900 + $2,300 − $1,850 = $12,350. Book side: $12,400 − $50 = $12,350. Both sides agree at $12,350, the true cash balance. The company records one entry for the $50 fee. Nothing else needs an entry: the deposit and the checks are already in the books and are simply timing differences on the bank's side.",
+    "anchorExample": "Teaching example, made-up numbers. A small parts warehouse keeps failing its counts. The records say 1,000 units of a component should be on the shelf. The physical count finds 950. Fifty units, at a cost of 40 dollars each, is 2,000 dollars missing in one quarter. Records: 1,000 units. Physical count: 950 units. Missing: 50 units. Missing value: 50 x $40 = $2,000. The design flaw: the same employee receives shipments, records them in the system, and performs the monthly count, alone, and has been quietly writing off units as damaged. Three duties, one person, zero chance of detection. The fix: receiving goes to the warehouse lead, recording goes to the office clerk, and the monthly count rotates between two people who compare results before anyone adjusts the records. Write offs above a small limit need the owner's signature. The result: one quarter later the count matches the records to within two units, normal handling damage. Nothing about the people changed. The opportunity closed, and the behavior closed with it. Second practice example (separate from the warehouse example used in the video; it works a bank reconciliation computation, which the video teaches only as a concept): Prepare a bank reconciliation. The bank statement shows $11,900. The company's cash account shows $12,400. Investigation finds: a deposit of $2,300 recorded by the company has not reached the bank (deposit in transit); checks totaling $1,850 written by the company have not cleared (outstanding checks); the bank charged a $50 service fee the company has not recorded. Bank side: $11,900 + $2,300 − $1,850 = $12,350. Book side: $12,400 − $50 = $12,350. Both sides agree at $12,350, the true cash balance. The company records one entry for the $50 fee. Nothing else needs an entry: the deposit and the checks are already in the books and are simply timing differences on the bank's side.",
     "walkAway": [
       "Segregation of duties is the control that prevents the most fraud for the least cost.",
       "A reconciliation is only finished when both sides meet at one number and every difference has a name.",
-      "Red flags are prompts to verify, not proof. Enron and WorldCom both showed flags for years before they fell."
+      "Companies win against fraud by removing opportunity, the one leg of the fraud triangle they fully control.",
+      "Red flags are prompts to verify, not proof."
     ]
   },
   {
