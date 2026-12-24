@@ -13,9 +13,9 @@ export default function TermsPage() {
       <LegalSection heading="Agreement">
         <p>
           By using the CareerStack website, you agree to these terms. If you
-          do not agree, please do not use the site. CareerStack is currently
-          pre-launch: accounts, projects, and certifications become available
-          at launch, and these terms will be updated at that time.
+          do not agree, please do not use the site. Accounts, projects, and
+          certificates are available now, and these terms will be updated as
+          the platform grows.
         </p>
       </LegalSection>
 

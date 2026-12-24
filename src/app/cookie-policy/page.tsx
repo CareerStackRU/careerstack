@@ -4,7 +4,7 @@ import LegalPage, { LegalSection } from "@/components/LegalPage";
 export const metadata: Metadata = {
   title: "Cookie Policy",
   description:
-    "CareerStack's cookie policy, no tracking cookies, no advertising cookies; only on-device display preferences.",
+    "CareerStack's cookie policy, no tracking cookies and no advertising cookies; sign-in cookies plus on-device display preferences.",
 };
 
 export default function CookiePolicyPage() {
@@ -44,6 +44,28 @@ export default function CookiePolicyPage() {
         </p>
       </LegalSection>
 
+      <LegalSection heading="Cookies used for sign-in">
+        <p>
+          Two cookies exist only so signing in works:
+        </p>
+        <ul className="list-disc space-y-1 pl-6">
+          <li>
+            <strong>Sign-in session</strong>, keeps you signed in between
+            visits, so you do not have to enter your password on every page.
+          </li>
+          <li>
+            <strong>Two-factor pass</strong>, if you turn on two-factor
+            authentication, this remembers that you entered a code for up
+            to twelve hours on that browser, so you are not asked for a
+            code on every visit.
+          </li>
+        </ul>
+        <p>
+          Signing out, or letting the pass expire, ends them. Neither
+          cookie is used to track you across other sites.
+        </p>
+      </LegalSection>
+
       <LegalSection heading="Hosting">
         <p>
           The site is hosted by Vercel, which may process standard technical
@@ -55,10 +77,10 @@ export default function CookiePolicyPage() {
 
       <LegalSection heading="If this changes">
         <p>
-          If a future feature genuinely needs cookies, staying signed in is
-          the obvious example, this page and the Privacy Policy will be
-          updated, and the site will ask for your consent, before that
-          feature launches.
+          If a future feature genuinely needs cookies beyond the sign-in
+          cookies above, this page and the Privacy Policy will be updated,
+          and the site will ask for your consent, before that feature
+          launches.
         </p>
       </LegalSection>
     </LegalPage>

@@ -12,14 +12,40 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy Policy">
       <LegalSection heading="Where CareerStack stands">
         <p>
-          CareerStack is pre-launch. This website is informational: it has no
-          user accounts, no sign-up forms, no payment processing, and no
-          advertising trackers. Simply browsing this site collects as little
-          information as possible.
+          CareerStack is a working learning platform. Students create
+          accounts, work through projects and certificates, take timed
+          quizzes and final exams, and track their progress in a portfolio.
+          This policy describes, in plain language, what information that
+          involves and how it is used.
         </p>
       </LegalSection>
 
       <LegalSection heading="Information we collect">
+        <p>
+          <strong>Account information.</strong> When you sign up, we store
+          your email address. Your password is handled by our sign-in
+          provider and stored only as a scrambled hash; CareerStack never
+          sees or stores your actual password.
+        </p>
+        <p>
+          <strong>Profile details you choose to add.</strong> Your name,
+          school, major, and graduation year, an optional phone number,
+          your notification preferences, and whether you make your
+          portfolio public. You can change these in Settings.
+        </p>
+        <p>
+          <strong>Learning records.</strong> The projects and certificates
+          you start, your step by step progress through each certificate,
+          and your quiz and final exam attempts and scores. These records
+          are what power your progress map and your portfolio.
+        </p>
+        <p>
+          <strong>Two-factor sign-in.</strong> If you turn on two-factor
+          authentication, we email you a six digit code when you sign in.
+          Only a scrambled hash of each code is stored, never the digits
+          themselves, and each code expires after ten minutes and works
+          once.
+        </p>
         <p>
           <strong>When you contact us.</strong> If you email CareerStack or
           message us on social media, we receive the contact details and
@@ -28,49 +54,66 @@ export default function PrivacyPage() {
         </p>
         <p>
           <strong>Basic technical logs.</strong> Our hosting provider may
-          record standard technical information (such as IP address, browser
-          type, and pages visited) to keep the site secure and working.
-        </p>
-        <p>
-          <strong>When accounts launch.</strong> Account registration,
-          progress tracking, and payments will collect additional information
-          (such as name, email address, and learning progress). This policy
-          will be updated to describe that collection in detail before
-          accounts open, and no account data will be collected under this
-          draft.
+          record standard technical information (such as IP address,
+          browser type, and pages visited) to keep the site secure and
+          working.
         </p>
       </LegalSection>
 
-      <LegalSection heading="We collect as little as possible">
+      <LegalSection heading="What we do not collect">
         <p>
-          CareerStack is built to not need your data. There are no accounts,
-          no sign-up forms, and no analytics on this site today, so there is
-          almost nothing to collect. When a feature would need information,
-          we will ask only for what that feature requires, and this policy
-          will name it before the feature launches.
+          CareerStack sells nothing today, so we collect no payment
+          information of any kind. There are no advertising trackers and no
+          analytics trackers on this site. When a feature would need
+          information, we ask only for what that feature requires, and this
+          policy names it.
         </p>
       </LegalSection>
 
       <LegalSection heading="How we use information">
         <p>
-          We use information to operate and secure the website, respond to
-          messages, and, after launch, to provide the learning features you
-          use. We do not sell personal information, and we do not share it
-          with advertisers.
+          We use information to run your account, save your progress, grade
+          your assessments, send account email, respond to messages, and
+          keep the site secure. We do not sell personal information, and we
+          do not share it with advertisers.
         </p>
       </LegalSection>
 
-      <LegalSection heading="Cookies">
+      <LegalSection heading="Cookies and local storage">
         <p>
-          This site does not set advertising or cross-site tracking cookies.
-          Your theme and accent choices are stored only on your own device
-          (in local storage) so the site looks the way you left it, they
-          never leave your browser. The full details are in our{" "}
+          Staying signed in uses a cookie, and if two-factor authentication
+          is on, a second cookie remembers that you verified for up to
+          twelve hours on that browser. These cookies exist only so sign-in
+          works; this site sets no advertising or cross-site tracking
+          cookies. Your theme and accent choices are stored only on your
+          own device, in local storage, so the site looks the way you left
+          it; they never leave your browser. The full details are in our{" "}
           <a href="/cookie-policy" className="font-semibold text-cs-blue hover:text-cs-navy">
             Cookie Policy
           </a>
-          . If a future feature needs cookies to work (for example, staying
-          signed in), this policy will say so before that feature launches.
+          .
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="Email">
+        <p>
+          Account email, such as signup confirmations, two-factor codes,
+          and password resets, is sent from max@careerstack.us. Optional
+          notifications follow the preferences you set in Settings. If you
+          email us, replying to your message is not marketing and is not
+          affected by notification preferences.
+        </p>
+      </LegalSection>
+
+      <LegalSection heading="Third-party services">
+        <p>
+          A few services process information on our behalf. Supabase runs
+          our database and sign-in system. Vercel hosts the website.
+          Google Workspace sends our email. Each of these services handles
+          information under its own privacy policy. Links from this site
+          (for example, to Instagram) lead to services with their own
+          privacy policies, and we are not responsible for the privacy
+          practices of third-party sites.
         </p>
       </LegalSection>
 
@@ -83,48 +126,31 @@ export default function PrivacyPage() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="Email and unsubscribe">
-        <p>
-          CareerStack sends no marketing email today. When launch emails
-          begin, every one will carry a working unsubscribe link, and
-          unsubscribing will stop future launch emails, no questions, no
-          dark patterns. Replying to a message you sent us is not marketing
-          and is not affected.
-        </p>
-      </LegalSection>
-
-      <LegalSection heading="Third-party services">
-        <p>
-          The site is hosted by Vercel, and links from this site (for
-          example, to Instagram) lead to services with their own privacy
-          policies. We are not responsible for the privacy practices of
-          third-party sites.
-        </p>
-      </LegalSection>
-
       <LegalSection heading="Your choices">
         <p>
           You can ask what information we hold about you, ask us to correct
-          it, or ask us to delete it, by emailing max@careerstack.us. We will
-          respond within a reasonable time.
+          it, or ask us to delete it, by emailing max@careerstack.us. We
+          will respond within a reasonable time.
         </p>
       </LegalSection>
 
       <LegalSection heading="Deleting your data">
         <p>
-          To have your information deleted, email{" "}
+          You can delete your account in Settings. Deleting your account
+          removes your profile and your progress, including your learning
+          records. If two-factor authentication is on, deletion asks for a
+          current verification first, so an unlocked laptop left open cannot
+          delete an account. You can also email{" "}
           <strong>max@careerstack.us</strong> with the subject line{" "}
-          <strong>&ldquo;Delete my data.&rdquo;</strong> We will delete what
-          we hold about you, today that means any email thread or message
-          history with us, and confirm by reply when it is done. When
-          accounts launch, deletion will also be available inside Settings,
-          and this section will be updated.
+          <strong>&ldquo;Delete my data.&rdquo;</strong> and we will delete
+          what we hold about you, including any email thread or message
+          history with us, and confirm by reply when it is done.
         </p>
       </LegalSection>
 
       <LegalSection heading="Changes to this policy">
         <p>
-          This draft will change as CareerStack launches. Material changes
+          This draft will change as CareerStack grows. Material changes
           will be posted on this page with a new date before they take
           effect.
         </p>
