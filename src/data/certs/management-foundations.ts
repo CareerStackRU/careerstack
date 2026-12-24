@@ -86,11 +86,11 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Maslow's hierarchy (physiological, safety, social, esteem, self-actualization) is a useful vocabulary, but the strict ladder is weakly supported: people pursue several needs at once, and order varies. Use it to ask what need is unmet, not as a law.",
-      "Herzberg's two-factor theory: hygiene factors (pay, conditions, tools, scheduling fairness, job security) cause dissatisfaction when bad but do not motivate when good. Motivators (achievement, recognition, responsibility, growth, the work itself) drive effort and satisfaction. Fixing hygiene stops complaints; it does not create energy.",
-      "Expectancy theory (Vroom): motivation is multiplicative. Effort leads to performance (expectancy), performance leads to rewards (instrumentality), and the reward is valued (valence). If any one of the three is near zero, the product is near zero.",
-      "Goal-setting theory (Locke and Latham): specific, challenging goals with feedback outperform \"do your best,\" provided the person accepts the goal and has the ability and resources.",
+      "Herzberg's two-factor theory: hygiene factors (pay, conditions, policies, job security) cause dissatisfaction when bad but do not motivate when good. Motivators (achievement, recognition, responsibility, growth) drive effort and satisfaction. Fixing hygiene stops complaints; it does not create energy. (Extra reading: many textbooks also count tools and scheduling fairness as hygiene and \"the work itself\" as a motivator. The video works with the four of each above, though its warehouse example turns on broken tools and an unfair schedule.)",
+      "Expectancy theory: motivation is a chain of three beliefs. If I try, will my performance actually improve? If I perform, will anything actually follow? And do I actually want the thing that follows? Break any link and motivation collapses, and each break has a different repair, so the manager's job is finding which link is broken. (Extra reading: textbooks name the three links expectancy, instrumentality, and valence, credit the theory to Vroom, and sometimes write the chain as a multiplication. The video teaches the chain in words and never multiplies.)",
+      "Goal-setting theory: specific, difficult goals that a person accepts produce higher performance than easy goals or a vague \"do your best.\" Miss any of the three conditions (specific, difficult, accepted) and the goal is decoration. (Extra reading: the theory is associated with researchers Locke and Latham, and many treatments add feedback as a further condition. The video teaches the three conditions above.)",
       "Self-determination theory: autonomy, competence, and relatedness are the three nutrients of intrinsic motivation. Job design that starves any of them costs engagement.",
-      "McGregor's Theory X and Theory Y: a manager's assumptions about workers become self-fulfilling. Design for control and you get minimal compliance; design for trust with clear standards and you usually get more."
+      "McGregor's Theory X and Theory Y (extra reading beyond the video): a manager's assumptions about workers become self-fulfilling. Design for control and you get minimal compliance; design for trust with clear standards and you usually get more."
     ],
     "keyTerms": [
       {
@@ -99,22 +99,22 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Motivator",
-        "definition": "a feature of the work itself (achievement, recognition, growth) that drives effort and satisfaction."
+        "definition": "a feature of the work itself (achievement, recognition, responsibility, growth) that drives effort and satisfaction."
       },
       {
         "term": "Instrumentality",
-        "definition": "the belief that performing well will actually lead to the promised reward."
+        "definition": "Extra reading; the video does not use this term: the textbook name for the chain's second belief, that performing well will actually lead to the promised reward."
       },
       {
         "term": "Valence",
-        "definition": "how much a person values a given reward."
+        "definition": "Extra reading; the video does not use this term: the textbook name for the chain's third belief, how much a person values a given reward."
       }
     ],
-    "anchorExample": "A sales rep rates her situation: expectancy 0.9 (effort probably produces results), instrumentality 0.3 (bonuses are often late, cut, or quietly capped), valence 0.8 (she wants the money). Motivation index: 0.9 x 0.3 x 0.8 = 0.216. The weakest link is instrumentality, so the highest-value fix is paying the bonus exactly as promised, not a pep talk and not a bigger bonus she does not believe will arrive.",
+    "anchorExample": "Denise leads a packing team of eight, and output has sagged for a month. Her first instinct is a motivational push, a pizza Friday and a speech about pride. Instead, she audits the basics first, and look what she finds. The team's handheld scanners fail constantly, so workers lose time on every order, and the weekend schedule has quietly landed on the same three people for six weeks. Both are hygiene factors, and both are broken: no speech fixes a broken scanner, and pizza on top of an unfair schedule reads as a bribe, not recognition. So Denise fixes hygiene first. She gets the scanners replaced, which takes two weeks of pushing, and she rebuilds the weekend rotation so it is visibly fair. Output recovers partway, because dissatisfaction was dragging it down, but recovered is not motivated: the team is no longer annoyed, and not yet engaged. Then she works the motivator list. She posts the team's orders per hour where everyone can see it, so achievement is visible instead of invisible. She names specific wins in the Monday huddle, who caught the error, who beat the rush, so recognition is real. And she gives her most reliable packer responsibility for training new hires, which is growth. Three months in, output is up, and two people have asked to learn the inventory system: competence and autonomy waking up. Read: Denise did not motivate her team with a speech. She removed what was demotivating them, then built what motivates anyone. Separate practice example (extra reading: the expectancy formula, which the video does not use): A sales rep rates her situation: expectancy 0.9 (effort probably produces results), instrumentality 0.3 (bonuses are often late, cut, or quietly capped), valence 0.8 (she wants the money). Motivation index: 0.9 x 0.3 x 0.8 = 0.216. The weakest link is instrumentality, the chain's second link, so the highest-value fix is paying the bonus exactly as promised, not a pep talk and not a bigger bonus she does not believe will arrive.",
     "walkAway": [
       "Pay and conditions are hygiene: fix them so they stop hurting, but do not expect them to motivate.",
-      "Motivation multiplies. Find the near-zero link (belief, follow-through, or value) before spending on incentives.",
-      "Specific hard goals with feedback beat vague encouragement almost every time."
+      "Motivation is a chain of three beliefs. Find the broken link (effort to performance, performance to reward, or a reward nobody wants) before spending on incentives.",
+      "Specific, difficult goals that people accept beat vague encouragement almost every time."
     ]
   },
   {
