@@ -129,8 +129,8 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Sourcing is choosing who to buy from; procurement is the day to day act of buying: purchase orders, receiving, payment. Sourcing decisions lock in most of the cost and risk before procurement touches anything.",
-      "Supplier selection scores more than price: quality, capacity, delivery reliability, financial stability, and risk exposure all belong on the scorecard, weighted by what the item is. Critical and high spend items get the deepest review.",
-      "Total cost of ownership (TCO) counts every cost a supplier causes: unit price, freight, duties, defect and rework cost, expediting from late deliveries, inventory carried against long lead times, and the admin cost of managing the relationship.",
+      "Supplier selection scores more than price: quality, delivery reliability, lead time, financial health, risk and resilience, and service and communication all belong on the scorecard, weighted by what the item is, and price is judged last, inside total cost of ownership, not as a lone number. Critical and high spend items get the deepest review.",
+      "Total cost of ownership (TCO) counts every cost a supplier causes: unit price, freight, inspection, defect and rework cost, the inventory you must hold against late deliveries, administrative time, and the cost of failures that reach your customer.",
       "The cheapest unit price is often the most expensive supplier once defects, lateness, and freight are counted. TCO is how that gets proven instead of argued.",
       "Make or buy: make in house when the capability is core, volume justifies the fixed cost, and control matters; buy when a supplier's scale or expertise beats internal cost, or when demand is too uncertain to own the capacity. The decision is revisited when volume or strategy changes, not made once forever.",
       "Buyers negotiate more than price: lead time, payment terms, minimum order quantities, and flexibility when demand moves are all negotiable and all worth money."
@@ -161,7 +161,7 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
         "definition": "a weighted rating of supplier performance on cost, quality, delivery, and risk."
       }
     ],
-    "anchorExample": "Supplier A: price 10.00, freight 0.80, expected defect cost 1.00, expected lateness cost 0.60. TCO 12.40. Supplier B: price 11.00, freight 0.40, expected defect cost 0.20, expected lateness cost 0.10. TCO 11.70. B charges 10 percent more per unit and costs 0.70 less per unit to own. Unit price picked A; TCO picks B, and TCO is right.",
+    "anchorExample": "You need 10,000 units. Supplier A quotes 10 dollars a unit; Supplier B quotes 11 dollars a unit. On price alone, A wins by 10,000 dollars: 100,000 against 110,000. Keep going. Freight: A ships from far away at 8,000 dollars for the order; B is nearby at 3,000. Running totals: 108,000 and 113,000. Defects: 5 percent of A's units need rework at 2 dollars each, 500 units times 2 dollars is 1,000 dollars; B runs at 1 percent defects, 100 units times 2 dollars is 200 dollars. Running totals: 109,000 and 113,200. Late deliveries: A's record forces extra safety stock and one emergency rush shipment, 9,000 dollars all in; B is reliable, so that cost is zero. Running totals: 118,000 and 113,200, and the lead flips here. Administration: A's orders need constant chasing, inspections, and paperwork, costed at 4,000 dollars of staff time; B runs clean at 1,000. Final totals: A 122,000, B 114,200. B wins by 7,800 dollars. The supplier that was 10,000 dollars cheaper on price costs 7,800 dollars more in reality. Unit price picked A; TCO picks B, and TCO is right.",
     "walkAway": [
       "Never select a supplier on unit price alone; run the TCO.",
       "Sourcing is the decision, procurement is the execution; confusing them hides bad decisions.",
