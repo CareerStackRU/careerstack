@@ -128,7 +128,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
-      "A focused certificate on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Foundations, it goes deeper on the day-to-day decisions, how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
+      "A focused certificate on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. It goes deeper than Foundations on the day-to-day decisions, how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
     highlights: [
       "How inventory is tracked and counted in practice",
       "Control methods: reorder points, safety stock, and review cycles",
@@ -138,29 +138,76 @@ export const certifications: CatalogItem[] = [
     ],
     roadmap: [
       {
-        title: "Tracking & Counting Inventory",
+        title: "Why Inventory Exists and What It Costs",
         kind: "Video",
-        detail: "SKUs, stock records, and why the count on paper rarely matches the shelf.",
+        detail:
+          "The functions inventory performs, and carrying, ordering, and stockout cost priced in depth.",
       },
       {
-        title: "Inventory Control Methods",
+        title: "Demand Patterns and ABC Classification",
         kind: "Video",
-        detail: "Reorder points, safety stock, and review cycles explained with worked numbers.",
+        detail:
+          "Ranking SKUs by annual dollar usage, and matching control effort to class and demand pattern.",
+      },
+      {
+        title: "Forecasting for Inventory Decisions",
+        kind: "Video",
+        detail:
+          "Forecast methods through the inventory lens: bias, scatter, and how forecast error becomes safety stock.",
       },
       {
         title: "Quiz 1",
         kind: "Quiz",
-        detail: "10 questions on tracking and control methods.",
+        detail:
+          "10 questions on inventory costs, ABC classification, and forecasting for inventory. 15 minutes, timed.",
       },
       {
-        title: "The Cost of Holding Stock",
+        title: "Reorder Points and Safety Stock in Depth",
         kind: "Video",
-        detail: "Holding costs, stockouts, and the trade-off every inventory decision balances.",
+        detail:
+          "Service levels, the z value, and buffering demand and lead time variability together.",
       },
       {
-        title: "Optimization Strategies",
+        title: "Lot Sizing: EOQ, EPQ, and Quantity Discounts",
         kind: "Video",
-        detail: "Practical ways to cut excess stock and improve availability at the same time.",
+        detail:
+          "EOQ as a baseline, EPQ for in-house production, and total cost at quantity discount price breaks.",
+      },
+      {
+        title: "Periodic Review and Multi-Item Systems",
+        kind: "Video",
+        detail:
+          "Continuous versus periodic review, order-up-to levels, joint replenishment, and pooled stock.",
+      },
+      {
+        title: "Quiz 2",
+        kind: "Quiz",
+        detail:
+          "10 questions on reorder points and safety stock, lot sizing, and review systems. 15 minutes, timed.",
+      },
+      {
+        title: "Inventory Accuracy: Cycle Counting and Record Integrity",
+        kind: "Video",
+        detail:
+          "Why the count on paper rarely matches the shelf, and the counting discipline that keeps records true.",
+      },
+      {
+        title: "Slow, Excess, and Obsolete Inventory",
+        kind: "Video",
+        detail:
+          "Finding stock that will never sell through, pricing the wait, and exiting while recovery value exists.",
+      },
+      {
+        title: "Inventory KPIs and Continuous Improvement",
+        kind: "Video",
+        detail:
+          "The inventory scoreboard read as a set: GMROI, targets by class, and the improvement loop.",
+      },
+      {
+        title: "Quiz 3",
+        kind: "Quiz",
+        detail:
+          "10 questions on cycle counting, slow and excess stock, and inventory KPIs. 15 minutes, timed.",
       },
       {
         title: "Final Test",
@@ -191,29 +238,76 @@ export const certifications: CatalogItem[] = [
     ],
     roadmap: [
       {
-        title: "Transportation Modes",
+        title: "Distribution Network Design in Depth",
         kind: "Video",
-        detail: "Truck, rail, air, and ocean, cost, speed, and capacity trade-offs.",
+        detail:
+          "How facility count, location, and the square root law trade cost against service.",
       },
       {
-        title: "Warehouses & Distribution Centers",
+        title: "Warehouse Operations in Depth",
         kind: "Video",
-        detail: "Storage, cross-docking, and the role each facility plays in the network.",
+        detail:
+          "How warehouses actually run: receiving, storage, picking, and cross-docking at working depth.",
+      },
+      {
+        title: "Warehouse Technology and Automation",
+        kind: "Video",
+        detail:
+          "WMS, scanning, and the automation tiers, from conveyors to goods-to-person systems.",
       },
       {
         title: "Quiz 1",
         kind: "Quiz",
-        detail: "10 questions on transportation and facilities.",
+        detail:
+          "10 questions on network design, warehouse operations, and warehouse technology. 15 minutes, timed.",
       },
       {
-        title: "Distribution Strategy",
+        title: "Transportation Procurement and Carrier Management",
         kind: "Video",
-        detail: "How companies decide where stock sits and how orders get fulfilled.",
+        detail:
+          "How freight gets bought: bids, contracts, and managing the carriers who move it.",
       },
       {
-        title: "Network Design Trade-offs",
+        title: "Freight Cost, Rates, and Accessorials",
         kind: "Video",
-        detail: "Evaluating a network on total cost and service level, not just distance.",
+        detail:
+          "How a freight bill is built: linehaul, fuel surcharges, and the accessorials that surprise budgets.",
+      },
+      {
+        title: "Last-Mile and Delivery Models",
+        kind: "Video",
+        detail:
+          "The last mile, where delivery promises meet their cost, and the models companies use to serve it.",
+      },
+      {
+        title: "Quiz 2",
+        kind: "Quiz",
+        detail:
+          "10 questions on transportation procurement, freight rates, and last-mile models. 15 minutes, timed.",
+      },
+      {
+        title: "Cold Chain and Special Handling",
+        kind: "Video",
+        detail:
+          "Temperature controlled freight: how the cold chain holds, where it breaks, and what a break costs.",
+      },
+      {
+        title: "Reverse Logistics and Returns",
+        kind: "Video",
+        detail:
+          "Returns flowing backward: grading, restocking, resale, and recovering value from what comes back.",
+      },
+      {
+        title: "Logistics KPIs, Audits, and Improvement",
+        kind: "Video",
+        detail:
+          "The logistics scoreboard, auditing an operation against it, and running the improvement loop.",
+      },
+      {
+        title: "Quiz 3",
+        kind: "Quiz",
+        detail:
+          "10 questions on cold chain, reverse logistics, and logistics KPIs. 15 minutes, timed.",
       },
       {
         title: "Final Test",
