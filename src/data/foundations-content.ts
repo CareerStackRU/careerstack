@@ -348,12 +348,15 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Transportation and Logistics",
     "youtubeId": null,
     "coreConcepts": [
-      "The five modes: truck (flexible, door to door, mid cost), rail (cheap for heavy bulk over land, slow, fixed routes), air (fastest, most expensive, light high value goods), ocean (cheapest per unit over distance, slowest), and pipeline (continuous flow for liquids and gas). Intermodal combines modes in one shipment, usually container by ship or rail then truck.",
-      "Mode choice is cost versus speed versus reliability versus capacity, matched to the product: value density, perishability, and how much a day of delay costs decide the mode more than habit does.",
-      "Time in transit is inventory: goods on a slow mode are pipeline stock the company has paid for and cannot sell, so the freight rate is not the whole cost of the mode.",
-      "Freight cost drivers: distance, weight and volume, fuel, backhaul availability, and how much handling the shipment needs. Consolidating shipments is the standard lever: fuller trucks cost less per unit.",
+      "The five modes: ocean (the cheapest way to move large volumes across continents, and the slowest), air (the fastest mode and the most expensive per kilogram, for products that are light, valuable, urgent, or quick to lose value), rail (heavy freight over land at a cost below trucking for long distances, with better capacity than a single truck, but limited by fixed routes and terminals, so the first and last stretch usually still need a truck), truck (the most flexible mode, picking up and delivering almost anywhere, the backbone of short and medium distance delivery), and pipeline (the specialist: liquids and gases moved continuously at low cost once built, serving fixed points and almost nothing else). Intermodal combines modes, most often container by ship or rail for the long stretch and truck at both ends; the container stays sealed while the transport changes, which cuts handling, damage, and delay.",
+      "Mode choice is cost versus speed versus reliability versus capacity, matched to the product: value density, perishability, and how much a day of delay costs decide the mode more than habit does. On cost per unit, ocean and pipeline sit at the bottom, rail comes next, trucking sits in the middle, and air sits far above the rest. On speed, air wins by days, trucking wins on flexible short routes, rail is steady, and ocean is measured in weeks.",
+      "On reliability, every mode fails differently: ocean faces port congestion, rail faces network bottlenecks, trucking faces driver shortages and traffic, and air faces tight capacity when everyone wants speed at once. There is no best mode; there is only the mode whose strengths match this shipment and whose weaknesses you can survive.",
+      "Time in transit is inventory: goods in transit are cash sitting still, stock the company has paid for and cannot sell, so the freight rate is not the whole cost of the mode. Count the holding cost of the wait and the sales the wait can destroy. (Extra reading beyond the video: the term pipeline stock names goods in transit; the video teaches the idea without the term.)",
+      "Freight cost drivers: distance, weight and volume, fuel, backhaul availability, and how much handling the shipment needs. Consolidating shipments is the standard lever: fuller trucks cost less per unit. (Extra reading beyond the video.)",
       "Incoterms are the standard three letter rules (set by the International Chamber of Commerce) that state, for a shipment, who arranges and pays for transport at each stage and the exact point where risk passes from seller to buyer.",
-      "The two ends of the Incoterms range teach the idea: under EXW (Ex Works) the buyer takes nearly everything from the seller's door; under DDP (Delivered Duty Paid) the seller carries cost and risk to the buyer's destination, taxes included. FOB, common for ocean freight, splits cost and risk at the ship's rail at the origin port."
+      "Two terms show the whole range. Under FOB (Free On Board), common for ocean freight, the seller pays to get the goods loaded onto the ship at the origin port; once the goods are on board, risk passes to the buyer, and from that moment the buyer pays the main freight and insurance, so damage on the ocean leg is the buyer's problem. Under DDP (Delivered Duty Paid) the seller carries almost everything: transport, insurance, export and import clearance, and the import duties and taxes, keeping the risk until the goods arrive at the named destination ready for unloading. FOB gives the buyer control of shipping and usually a clearer view of freight cost; DDP gives the buyer simplicity and gives the seller the customs headache.",
+      "EXW (Ex Works) sits beyond FOB at the buyer heavy end of the range: the buyer takes nearly everything from the seller's door. (Extra reading beyond the video: the video teaches FOB and DDP only.)",
+      "Neither FOB nor DDP is better. What matters is that both sides price the same term, because comparing one quote on FOB with another on DDP compares two different jobs."
     ],
     "keyTerms": [
       {
@@ -362,30 +365,35 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       },
       {
         "term": "Intermodal",
-        "definition": "one shipment moved by two or more modes under one contract."
+        "definition": "one shipment moved by two or more modes, the container staying sealed while the transport changes."
       },
       {
         "term": "Lead time variability",
-        "definition": "how much arrival times swing around their average."
+        "definition": "how much arrival times swing around their average. (Extra reading beyond the video.)"
       },
       {
         "term": "Freight consolidation",
-        "definition": "combining shipments to fill capacity and cut per unit cost."
+        "definition": "combining shipments to fill capacity and cut per unit cost. (Extra reading beyond the video.)"
       },
       {
         "term": "Incoterms",
         "definition": "standard rules defining buyer and seller duties, costs, and risk in a shipment."
       },
       {
-        "term": "EXW / FOB / DDP",
-        "definition": "Incoterms placing nearly all duty on the buyer / splitting at the origin port / placing nearly all duty on the seller."
+        "term": "FOB / DDP",
+        "definition": "the two Incoterms the video teaches: FOB splits cost and risk at the point the goods are on board at the origin port; DDP places nearly all duty on the seller through delivery at the named destination, taxes included."
+      },
+      {
+        "term": "EXW",
+        "definition": "the buyer takes nearly all cost and risk from the seller's premises. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "A shipment worth 100,000 dollars is in transit. At a 20 percent annual holding cost rate, each day in transit costs about 100,000 x 0.20 / 365, roughly 55 dollars. Choosing a mode that takes 28 days longer costs about 1,534 dollars in holding cost alone, before stockout risk. Slow freight is only cheaper if the rate saving beats that number.",
+    "anchorExample": "A company is launching smart sensors: a shipment of 1,000 units, each unit earning 70 dollars of margin after product cost. Ocean freight costs 1,800 dollars and takes 33 days. Air freight costs 8,400 dollars and takes 3 days. The freight buyer stops there and picks the ship, but the time difference is 30 days. Demand during the launch is 6 units a day, so 30 extra days in transit puts 180 sales at risk: 180 times 70 dollars equals 12,600 dollars of margin the company may never recover, because a launch customer who finds an empty shelf often buys a rival product instead. Now count the cash sitting still: the shipment cost 120,000 dollars to make, and at a 24 percent annual holding cost, 30 extra days of waiting costs 120,000 times 0.24 times 30 divided by 365, about 2,367 dollars. Ocean totals 1,800 in freight, plus 2,367 in holding cost, plus 12,600 in lost margin: 16,767 dollars. Air totals 8,400 in freight, plus about 237 dollars of holding cost for its 3 days, about 8,637 dollars, and the shelves stay stocked. Air wins this shipment by roughly 8,130 dollars, even though its freight bill was more than four times higher. Change the product and the answer flips: ship heavy furniture with steady demand and ocean wins easily, because waiting costs little and air freight would be enormous. The lesson is total cost, never freight cost alone. Extra reading (beyond the video): a practice example on holding cost alone. A shipment worth 100,000 dollars is in transit. At a 20 percent annual holding cost rate, each day in transit costs about 100,000 x 0.20 / 365, roughly 55 dollars. Choosing a mode that takes 28 days longer costs about 1,534 dollars in holding cost alone, before stockout risk. Slow freight is only cheaper if the rate saving beats that number. (This example counts holding cost only; the video's anchor example counts lost margin as well.)",
     "walkAway": [
       "Pick the mode by the product and the cost of a day of delay, not by the freight rate alone.",
-      "Transit time is inventory, and inventory has a daily price.",
-      "An Incoterm is a contract about cost and risk at each handoff; quote one in every international deal."
+      "Transit time is inventory, and inventory has a daily price: count holding cost and lost sales before you choose.",
+      "An Incoterm is a contract about cost and risk at each handoff; quote one in every international deal.",
+      "Both sides must price the same Incoterm: an FOB quote and a DDP quote are two different jobs, not two prices for one job."
     ]
   },
   {
