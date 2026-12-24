@@ -21,7 +21,7 @@ export const DATASET_NOTE =
 /** Supply Chain certifications from the founder's hub sketch. */
 export const certifications: CatalogItem[] = [
   {
-    title: "Supply Chain Fundamentals",
+    title: "CareerStack Certificate in Supply Chain Foundations",
     slug: "supply-chain-fundamentals",
     description: [
       "Learn the core principles of supply chain management,",
@@ -31,7 +31,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <TruckIcon className={iconClass} />,
     overview:
-      "The starting point for the Supply Chain track. Supply Chain Fundamentals walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Supply Chain track. The CareerStack Certificate in Supply Chain Foundations walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "How supply chains are structured, from suppliers to end customers",
       "The core ideas behind planning and demand forecasting",
@@ -42,61 +42,83 @@ export const certifications: CatalogItem[] = [
     ],
     roadmap: [
       {
-        title: "What Is a Supply Chain?",
+        title: "What a Supply Chain Actually Is",
         kind: "Video",
         detail:
-          "The end-to-end flow of goods, information, and money, and the roles that keep it moving.",
+          "The flows of goods, money, and information, the tiers of suppliers, and the bullwhip effect.",
       },
       {
-        title: "Planning & Demand Forecasting",
+        title: "Demand Planning and Forecasting",
         kind: "Video",
         detail:
-          "Why planning comes first, and how companies form a first estimate of future demand.",
+          "Forecast methods, forecast error, and why forecasts are always wrong and still necessary.",
+      },
+      {
+        title: "Sourcing and Procurement",
+        kind: "Video",
+        detail:
+          "Supplier selection, total cost of ownership, and the make or buy decision.",
       },
       {
         title: "Quiz 1",
         kind: "Quiz",
-        detail: "10 questions on supply chain structure and planning.",
+        detail:
+          "10 questions on supply chain structure, forecasting, and sourcing. 15 minutes, timed.",
       },
       {
-        title: "Sourcing & Procurement",
+        title: "Production and Operations",
         kind: "Video",
-        detail:
-          "How companies choose suppliers, negotiate, and manage what they buy.",
+        detail: "Capacity, bottlenecks, lean basics, and quality at the source.",
       },
       {
-        title: "Inventory Fundamentals",
+        title: "Inventory Management",
         kind: "Video",
         detail:
-          "Stock levels, reorder points, safety stock, and what it costs to hold inventory.",
+          "Why inventory exists, economic order quantity, safety stock, and inventory turns.",
+      },
+      {
+        title: "Warehousing and Distribution",
+        kind: "Video",
+        detail: "What warehouses actually do, cross-docking, and network design basics.",
       },
       {
         title: "Quiz 2",
         kind: "Quiz",
-        detail: "10 questions on sourcing and inventory.",
+        detail:
+          "10 questions on production, inventory, and warehousing. 15 minutes, timed.",
       },
       {
-        title: "Logistics & Delivery",
+        title: "Transportation and Logistics",
         kind: "Video",
-        detail:
-          "Transportation, warehousing, and getting the product to the customer on time.",
+        detail: "The modes, the cost versus speed trade-offs, and Incoterms basics.",
       },
       {
-        title: "Supply Chain Metrics",
+        title: "Supply Chain Data and KPIs",
+        kind: "Video",
+        detail: "The core metrics, what a useful dashboard shows, and good data habits.",
+      },
+      {
+        title: "Risk, Resilience, and Sustainability",
         kind: "Video",
         detail:
-          "The numbers that show whether a supply chain is healthy, cost, speed, and service level.",
+          "Disruption types, resilience strategies, and how ethics failures become supply chain failures.",
+      },
+      {
+        title: "Quiz 3",
+        kind: "Quiz",
+        detail:
+          "10 questions on transportation, data, and risk. 15 minutes, timed.",
       },
       {
         title: "Final Test",
         kind: "Final test",
         detail:
-          "25 questions covering the full roadmap, 60 minutes. Pass it to earn the Supply Chain Fundamentals certificate.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Supply Chain Foundations.",
       },
     ],
   },
   {
-    title: "Inventory Management",
+    title: "CareerStack Certificate in Inventory Planning and Control",
     slug: "inventory-management",
     description: [
       "Master inventory tracking, control methods,",
@@ -106,7 +128,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardCheckIcon className={iconClass} />,
     overview:
-      "A focused certification on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Fundamentals, it goes deeper on the day-to-day decisions, how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
+      "A focused certificate on the discipline behind the J&J vs. Pfizer inventory project: how inventory is tracked, controlled, and improved. Shorter than Foundations, it goes deeper on the day-to-day decisions, how much to hold, when to reorder, and how to spot stock that is quietly costing money.",
     highlights: [
       "How inventory is tracked and counted in practice",
       "Control methods: reorder points, safety stock, and review cycles",
@@ -144,12 +166,12 @@ export const certifications: CatalogItem[] = [
         title: "Final Test",
         kind: "Final test",
         detail:
-          "25 questions covering the full roadmap, 60 minutes. Pass it to earn the Inventory Management certificate.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Inventory Planning and Control.",
       },
     ],
   },
   {
-    title: "Logistics & Distribution",
+    title: "CareerStack Certificate in Logistics and Distribution Management",
     slug: "logistics-and-distribution",
     description: [
       "Understand logistics networks, transportation,",
@@ -159,7 +181,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Advanced",
     icon: <GlobeIcon className={iconClass} />,
     overview:
-      "The most advanced certification in the Supply Chain track. Logistics & Distribution covers how products physically move, transportation modes, warehouse and distribution center roles, and the network design choices that trade cost against speed and service. Best taken after Supply Chain Fundamentals.",
+      "The most advanced certificate in the Supply Chain track. This certificate covers how products physically move, transportation modes, warehouse and distribution center roles, and the network design choices that trade cost against speed and service. Best taken after the Supply Chain Foundations certificate.",
     highlights: [
       "Transportation modes and when each one makes sense",
       "What warehouses and distribution centers actually do",
@@ -197,7 +219,7 @@ export const certifications: CatalogItem[] = [
         title: "Final Test",
         kind: "Final test",
         detail:
-          "25 questions covering the full roadmap, 60 minutes. Pass it to earn the Logistics & Distribution certificate.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Logistics and Distribution Management.",
       },
     ],
   },
