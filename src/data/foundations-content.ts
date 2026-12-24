@@ -240,18 +240,18 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
     "title": "Inventory Management",
     "youtubeId": null,
     "coreConcepts": [
-      "Inventory exists for three reasons: to decouple steps that run at different speeds, to cover the gap between ordering and arrival, and to protect against demand and lead time variability. Stock is a buffer against a real problem, not a mistake by default.",
-      "The three stock types: cycle stock (the working quantity used up between replenishments), safety stock (the reserve held against variability), and pipeline stock (goods ordered and in transit).",
-      "Holding inventory costs money: capital tied up, storage, insurance, handling, shrinkage, and obsolescence. Ordering also costs money: each order carries a fixed administrative and delivery cost. Inventory policy is the balance of those two costs against the cost of a stockout.",
+      "Inventory exists for four reasons, in the order the video names them. First, uncertainty: demand surprises you and suppliers run late, so stock absorbs the shock. Second, decoupling: inventory between two steps lets each step keep working when the other one stops, so one breakdown does not freeze the whole chain. Third, batching economics: ordering and shipping are cheaper in larger lots, so some stock exists because buying one at a time would cost more. Fourth, seasonality: a swimsuit maker builds stock in winter because the factory cannot triple its speed in June. Stock is a buffer against a real problem, not a mistake by default, and every unit should be able to answer which of the four reasons it is there for.",
+      "Safety stock is the stock type the video names: a deliberate buffer held for demand spikes and late deliveries during the time you are waiting for the next order to arrive. Cycle stock (the working quantity used up between replenishments) and pipeline stock (goods ordered and in transit) are extra reading beyond the video.",
+      "Holding inventory costs money: the warehouse space, the insurance, the spoilage and obsolescence, and the interest on the cash trapped in the boxes, often estimated at 20 to 30 percent of the inventory value per year. (Handling and shrinkage are extra reading beyond the video.) Ordering also costs money: each order carries a fixed cost in the paperwork, the receiving, the setup, and the delivery fee. Inventory policy is the balance of those two costs against the cost of a stockout.",
       "EOQ, the economic order quantity, is the order size that minimizes ordering cost plus holding cost. Order too often and ordering cost dominates; order too much at once and holding cost dominates.",
-      "Safety stock is sized from variability and the service level the company chooses: more protection costs more stock. It is insurance with a stated price, not a guess.",
-      "The reorder point is when to order: expected demand during lead time, plus safety stock. Reorder point answers when; EOQ answers how much.",
-      "Inventory turns measure how many times stock is sold and replaced in a year. Higher turns mean less cash sitting in stock for the same sales, if service holds."
+      "Safety stock is the buffer you choose on purpose for spikes and late deliveries. How much is enough depends on two things: how variable your demand and lead time are, and how painful a stockout is. More safety stock means fewer stockouts and happier customers, and more cash parked on the shelf. There is no universal right answer, only a service level you choose on purpose instead of by accident.",
+      "The reorder point is when to order: expected demand during lead time, plus safety stock. (Extra reading beyond the video: the video answers when to reorder with the safety stock logic above and never uses the reorder point term or formula.)",
+      "Inventory turns measure how many times a year you sell through your entire inventory: cost of goods sold divided by average inventory. Higher turns mean less cash sitting in stock for the same sales, if service holds."
     ],
     "keyTerms": [
       {
         "term": "Cycle stock",
-        "definition": "inventory consumed between one replenishment and the next."
+        "definition": "inventory consumed between one replenishment and the next. (Extra reading beyond the video.)"
       },
       {
         "term": "Safety stock",
@@ -259,7 +259,7 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       },
       {
         "term": "Pipeline stock",
-        "definition": "inventory that has been ordered and is in transit."
+        "definition": "inventory that has been ordered and is in transit. (Extra reading beyond the video.)"
       },
       {
         "term": "Holding cost",
@@ -271,17 +271,21 @@ export const FOUNDATIONS_LESSONS: Lesson[] = [
       },
       {
         "term": "Reorder point",
-        "definition": "the inventory level that triggers a new order."
+        "definition": "the inventory level that triggers a new order. (Extra reading beyond the video.)"
       },
       {
         "term": "Service level",
-        "definition": "the probability of meeting demand from stock during a replenishment cycle."
+        "definition": "the level of protection you choose on purpose: how reliably you intend to meet demand from stock instead of stocking out. (The precise probability definition is extra reading beyond the video.)"
+      },
+      {
+        "term": "Inventory turns",
+        "definition": "cost of goods sold divided by average inventory, per year."
       }
     ],
-    "anchorExample": "Annual demand 12,000 units, ordering cost 50 per order, holding cost 2 per unit per year. EOQ = square root of (2 x 12,000 x 50 / 2) = square root of 600,000, about 775 units per order, roughly 15.5 orders a year. At that quantity the two costs meet: annual ordering cost is about 775 (15.5 orders x 50) and annual holding cost is about 775 (average inventory of about 388 units x 2), for a total near 1,550 a year. Order 200 at a time and ordering cost balloons; order 2,000 at a time and the warehouse is paying to hold stock for months.",
+    "anchorExample": "Annual demand 12,000 units, ordering cost 50 per order, holding cost 2 per unit per year. EOQ = square root of (2 x 12,000 x 50 / 2) = square root of 600,000, about 775 units per order, roughly 15.5 orders a year. At that quantity the two costs meet: annual ordering cost is about 775 (15.5 orders x 50) and annual holding cost is about 775 (average inventory of about 388 units x 2), for a total near 1,550 a year. Order 200 at a time and ordering cost balloons; order 2,000 at a time and the warehouse is paying to hold stock for months. Second worked example (from the video): inventory turns. A retailer has a cost of goods sold of 8 million dollars and holds average inventory worth 2 million dollars. 8 million divided by 2 million equals 4, so the inventory turns 4 times a year. In days: 365 divided by 4 is about 91 days, so the average item sits for roughly 3 months before it sells. Whether 4 turns is good depends on the business: a grocer might turn stock 12 or more times a year, while a furniture store turns far slower and survives. The point of the metric is the trend and the comparison.",
     "walkAway": [
       "Inventory is a priced buffer against variability and lead time, not waste by definition.",
-      "EOQ answers how much, reorder point answers when, safety stock answers how much risk.",
+      "When to reorder is answered with safety stock logic: hold a deliberate buffer for demand spikes and late deliveries during the wait for the next order, sized by how variable demand and lead time are and by how painful a stockout is.",
       "Every service level is bought with stock; state the price when you choose the level."
     ]
   },
