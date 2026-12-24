@@ -270,7 +270,12 @@ export const LESSONS: Lesson[] = [
       "The indirect method starts from net income and adjusts it back to cash.",
       "Add back noncash expenses such as depreciation.",
       "Growth in receivables subtracts cash: revenue was counted, cash was not collected. Growth in payables adds cash: expenses were counted, cash was not yet paid.",
-      "A profitable business can still run out of cash. Fast growth is the classic cause."
+      "Two ways to build the operating section: the direct method lists the raw cash (collected from customers, paid to suppliers and employees); the indirect method starts from net income and adjusts it. Both arrive at the same operating total. Real filings usually use the indirect method and add a supplemental note listing the cash actually paid for interest and taxes.",
+      "The three sections read like a life story: a young company often shows negative operating cash flow, heavy investing outflows, and strong financing inflows; a mature company flips the pattern, with operations pouring cash in and financing running negative as it repays lenders and pays dividends. The danger sign is a company that claims maturity while its sections still look like a startup's, surviving on fresh borrowing.",
+      "The fraud alarm: healthy growing companies usually show operating cash flow at or above net income over time. When profit climbs year after year while operating cash flow falls, the earnings are living on paper, in receivables and estimates. That widening gap is one of the oldest fraud alarms in accounting.",
+      "The tie out test: the statement's net change in cash must exactly equal the difference between the cash on this year's balance sheet and last year's. Two documents, prepared from the same records, forced to agree to the dollar. It is a ten second test you can run on any filing.",
+      "A profitable business can still run out of cash.",
+      "Extra reading (not covered in this video): fast growth is often named as the classic cause of a profitable business running out of cash. The video makes the profit versus cash point without naming a cause."
     ],
     "keyTerms": [
       {
@@ -291,18 +296,19 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Free cash flow",
-        "definition": "operating cash flow minus spending on long term assets (capital expenditures)."
+        "definition": "operating cash flow minus the spending needed to maintain equipment. It estimates the cash a business truly generates after staying in business. (Extra reading: a broader definition subtracts all capital expenditures, not only maintenance spending; the two scopes can give different answers on the same company.)"
       },
       {
         "term": "Working capital changes",
-        "definition": "shifts in receivables, inventory, and payables that move cash without moving profit."
+        "definition": "shifts in receivables and payables that move cash without moving profit. (Extra reading: inventory shifts move cash the same way, but the video names only receivables and payables.)"
       }
     ],
-    "anchorExample": "A retailer reports net income of $50,000. During the year: depreciation was $12,000; accounts receivable increased by $8,000; accounts payable decreased by $3,000. Start: $50,000. Add back depreciation (noncash): + $12,000 → $62,000. Subtract the receivable increase (sales counted, cash not collected): − $8,000 → $54,000. Subtract the payable decrease (bills paid down faster than new expenses): − $3,000 → $51,000. Cash flow from operations is $51,000, slightly above profit here, but note how close the two adjustments came to dragging it below. If receivables had grown by $30,000 instead of $8,000, operating cash flow would have been $29,000 on the same $50,000 profit.",
+    "anchorExample": "A small manufacturer reports net income of $40,000. Depreciation for the year was $10,000. During the year, accounts receivable increased by $12,000 and accounts payable increased by $5,000. Start: $40,000. Add back depreciation (noncash): + $10,000 → $50,000. Subtract the receivable increase (revenue counted, cash not yet received): − $12,000 → $38,000. Add the payable increase (expenses counted, cash still in hand): + $5,000 → $43,000. Cash flow from operations is $43,000. Profit said $40,000; the business actually generated $43,000. The other two sections complete the statement: Investing: the company bought new equipment for $25,000 in cash → − $25,000. Financing: it borrowed $15,000 from the bank and paid the owners an $8,000 dividend → + $7,000. Net change in cash: $43,000 − $25,000 + $7,000 = + $25,000. The company began the year with $10,000 in the bank and ends with $35,000, and that change ties exactly to the change in the balance sheet cash line. Second practice example (separate from the manufacturer example used in the video; it works the operating section only): A retailer reports net income of $50,000. During the year: depreciation was $12,000; accounts receivable increased by $8,000; accounts payable decreased by $3,000. Start: $50,000. Add back depreciation (noncash): + $12,000 → $62,000. Subtract the receivable increase (sales counted, cash not collected): − $8,000 → $54,000. Subtract the payable decrease (bills paid down faster than new expenses): − $3,000 → $51,000. Cash flow from operations is $51,000, slightly above profit here, but note how close the two adjustments came to dragging it below. If receivables had grown by $30,000 instead of $8,000, operating cash flow would have been $29,000 on the same $50,000 profit. Watch the payables line across the two examples: in the video's example payables grew, so the line is added; here payables shrank, so the line is subtracted. The direction of the change sets the sign, not the account.",
     "walkAway": [
       "Profit is an opinion built on accrual rules; cash is a fact. This statement reconciles the two.",
       "Depreciation is always added back in the indirect method. It never used cash this period.",
-      "Rising receivables and inventory consume cash; rising payables release it."
+      "Rising receivables consume cash; rising payables release it. (Extra reading: rising inventory consumes cash the same way receivables do, but the video names only receivables and payables.)",
+      "The statement's net change in cash must tie exactly to the change in the balance sheet cash line. Run that ten second tie out test on any filing."
     ]
   },
   {
