@@ -54,7 +54,7 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Segmentation divides a market into groups with shared needs, behaviors, or characteristics that change how they buy.",
-      "A segment is only useful if it is measurable, substantial, reachable, and reacts differently to an offer. \"Everyone\" fails all four tests.",
+      "A segment is only useful if it passes three tests: it is measurable (you can estimate how many people are in it), reachable (a channel can actually put your message in front of them), and meaningful (the shared trait changes what they buy). \"Everyone\" fails all three tests.",
       "Targeting is choosing which segments to serve first. Saying no to the rest is the point.",
       "Positioning is the place you want to own in the target customer's mind, stated against the alternatives they actually consider.",
       "A persona is a summary of research about a real customer group. A persona invented from stereotypes is fiction and produces fiction-grade decisions."
@@ -78,10 +78,10 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Frame of reference",
-        "definition": "the category or set of alternatives the customer compares you against."
+        "definition": "extra reading: not used in this video; it appears in Video 3's positioning statement. The category or set of alternatives the customer compares you against."
       }
     ],
-    "anchorExample": "A meal-prep startup launches in a city with 850,000 adults. Its realistic segment (busy professionals within delivery range who already buy prepared food) is 22 percent: 850,000 x 0.22 = 187,000 people. Its channels can realistically reach 40 percent of them in year one: 187,000 x 0.40 = 74,800 people. A 3 percent first-year capture of the reachable group: 74,800 x 0.03 = 2,244 customers. Lesson: 2,244 named, reachable customers is a plan. \"850,000 potential customers\" is a fantasy.",
+    "anchorExample": "You sell a study snack box to college students and have two segments to choose between. Segment A is students on your own campus: 8,000 people. Testing says about 5 percent would buy in a semester: 8,000 x 0.05 = 400 buyers. At 30 dollars per box, Segment A is worth 400 x 30 = 12,000 dollars. Reaching Segment A costs 1,500 dollars through campus channels, so it leaves 12,000 - 1,500 = 10,500 dollars. Segment B is students across the whole city: 60,000 people. Testing says about 1 percent would buy: 60,000 x 0.01 = 600 buyers. At 30 dollars per box, Segment B is worth 600 x 30 = 18,000 dollars. Reaching Segment B costs 9,000 dollars in ads across the city, so it leaves 18,000 - 9,000 = 9,000 dollars. Lesson: Segment A wins by 10,500 - 9,000 = 1,500 dollars. The smaller segment wins, because targeting is about profit and fit, not raw size.",
     "walkAway": [
       "Segmentation without targeting is trivia. The work is choosing who you serve first and who you skip.",
       "Positioning is written from the customer's seat: for whom, against what, offering what benefit.",
