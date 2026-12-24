@@ -50,20 +50,20 @@ const majorItems = [
     line: "Projects & certifications",
     icon: <ChartIcon className="h-6 w-6" />,
     live: false,
-    href: null as string | null,
+    href: "/finance" as string | null,
   },
   {
     name: "Accounting",
     line: "Projects & certifications",
     icon: <CalculatorIcon className="h-6 w-6" />,
     live: false,
-    href: null as string | null,
+    href: "/accounting" as string | null,
   },
   {
-    // Marketing and Management have in-development pages, so they link
-    // like Supply Chain does; the chip still says "Coming soon" because
-    // neither track has projects or certifications yet. Finance and
-    // Accounting have no pages yet, so they stay unlinked rows.
+    // All four newer majors have in-development pages with previewable
+    // catalogs, so they link like Supply Chain does; the chip still
+    // says "Coming soon" because none of those tracks can be started
+    // yet. Only Supply Chain is live.
     name: "Marketing",
     line: "Projects & certifications",
     icon: <MegaphoneIcon className="h-6 w-6" />,

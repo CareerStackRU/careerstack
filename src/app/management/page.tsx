@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Button from "@/components/Button";
-import MajorComingSoon from "@/components/MajorComingSoon";
+import MajorHub from "@/components/MajorHub";
+import { majorCatalogs } from "@/data/majors";
 
 export const metadata: Metadata = {
   title: "Management Hub",
   description:
-    "The CareerStack Management track is in development: projects built on real company data and certifications for management students, following the same format as the live Supply Chain track.",
+    "The CareerStack Management track is in development: projects built on real company data and certifications for management students, following the same format as the live Supply Chain track. Preview the full catalog here.",
 };
 
 export default function ManagementPage() {
@@ -21,17 +22,13 @@ export default function ManagementPage() {
             Management, learned by doing.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cs-gray-dark/75">
-            The Management track is being built. It will work the way
-            Supply Chain does today: projects come first, hands-on work
-            built on real company data drawn from public filings and
-            published reports, with certifications that support them.
-            Nothing in this track is available yet.
+            The Management track is being built. It works the way Supply Chain does today: projects come first, hands-on work built on real company data drawn from public filings and published reports, with certifications that support them. Preview everything below; nothing in this track can be started yet.
           </p>
         </div>
       </section>
 
-      {/* Toggle + in-development catalog */}
-      <MajorComingSoon major="Management" />
+      {/* Toggle + full catalog preview (cards link to detail pages) */}
+      <MajorHub catalog={majorCatalogs.management} />
 
       {/* Founding Access CTA */}
       <section className="bg-cs-navy">

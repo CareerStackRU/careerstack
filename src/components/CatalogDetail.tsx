@@ -14,9 +14,24 @@ import DifficultyStars from "./DifficultyStars";
 export default function CatalogDetail({
   item,
   kind,
+  backHref,
+  backLabel,
+  notice,
 }: {
   item: CatalogItem;
   kind: "project" | "certification";
+  /**
+   * Breadcrumb back link. Defaults to the Supply Chain hub; the
+   * in-development majors pass their own hub so the shared detail page
+   * works for every major (Dec 23, 2026 parity build).
+   */
+  backHref?: string;
+  backLabel?: string;
+  /**
+   * Optional honest-framing banner shown under the heading. The
+   * in-development majors pass one; Supply Chain passes nothing.
+   */
+  notice?: string;
 }) {
   const isProject = kind === "project";
 
@@ -24,10 +39,13 @@ export default function CatalogDetail({
     <div className="mx-auto w-full max-w-4xl px-4 py-14 sm:px-6">
       <nav aria-label="Breadcrumb">
         <Link
-          href={isProject ? "/supply-chain#projects" : "/supply-chain#certifications"}
+          href={
+            backHref ??
+            (isProject ? "/supply-chain#projects" : "/supply-chain#certifications")
+          }
           className="text-sm font-semibold text-cs-blue hover:text-cs-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cs-blue"
         >
-          ← Back to the Supply Chain hub
+          ← {backLabel ?? "Back to the Supply Chain hub"}
         </Link>
       </nav>
 
@@ -74,6 +92,18 @@ export default function CatalogDetail({
           </div>
         </div>
       </div>
+
+      {/* In-development notice (in-development majors only) */}
+      {notice && (
+        <div className="mt-8 rounded-2xl border-2 border-dashed border-cs-blue/30 bg-white px-6 py-5">
+          <span className="inline-block rounded-full bg-cs-gray-light px-3 py-1 text-xs font-bold text-cs-gray-dark/70">
+            In development
+          </span>
+          <p className="mt-3 text-[15px] leading-relaxed text-cs-gray-dark/80">
+            {notice}
+          </p>
+        </div>
+      )}
 
       {/* Overview */}
       <section aria-labelledby="overview-heading" className="mt-10">
