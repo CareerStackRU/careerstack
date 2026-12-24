@@ -69,7 +69,8 @@ export const LESSONS: Lesson[] = [
       "Reliability hierarchy, strongest first: the auditor's own direct knowledge (reperformance, recalculation, observation), then external evidence received directly from an independent third party, then external evidence that passed through the client's hands, then internal evidence produced under strong controls, then internal evidence under weak controls, then oral representations, which are weakest.",
       "The standard procedures: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Inquiry alone never provides sufficient evidence for anything important.",
       "Direction of testing decides what a test proves. Vouching goes from the records back to source documents and tests existence or occurrence. Tracing goes from source documents forward into the records and tests completeness.",
-      "External confirmation only counts if the auditor controls the process: selecting the items, sending the requests, and receiving the replies directly."
+      "External confirmation only counts if the auditor controls the process: selecting the items, sending the requests, and receiving the replies directly.",
+      "Relevance is a separate test from reliability. Evidence can be impeccably reliable and still prove nothing if it speaks to the wrong assertion: a bank confirmation proves a balance exists and says nothing about whether every balance was recorded. Aim first, then gather: choose the assertion before collecting anything, because evidence gathered first tends to flatter the client's story instead of testing it."
     ],
     "keyTerms": [
       {
@@ -119,8 +120,10 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Sampling risk is the risk that the sample's conclusion differs from the conclusion a full examination would give. Nonsampling risk is human error: wrong procedure, wrong judgment, missed red flag.",
       "Attribute sampling tests controls. It estimates a deviation rate, the percentage of items where a control was not followed, and compares the computed upper deviation limit to the tolerable deviation rate.",
-      "Monetary unit sampling (also called probability proportional to size) tests balances. Every dollar is a sampling unit, so large items are automatically more likely to be selected, and a balance of zero or a credit balance can never be picked.",
+      "Monetary unit sampling tests balances. Every dollar is a sampling unit, so large items are automatically more likely to be selected, and a balance of zero or a credit balance can never be picked.",
+      "Extra reading (not covered in this video): monetary unit sampling is also known as probability proportional to size. The video uses only the name monetary unit sampling.",
       "Sample size drivers: the sample grows as tolerable misstatement shrinks, as expected misstatement grows, and as the required confidence rises.",
+      "Selection must be genuinely random. Haphazard selection, pointing at items that look representative, is not random: human pointing has patterns (we skip the messy files, favor the top of the stack, and avoid the items that look like trouble). A random number generator gives every unit in the population its mathematically defined chance, and that indifference is what licenses projecting the sample result to the population. The selection method is documented in the working papers; if the choice of items cannot be defended as unbiased, the conclusion built on it cannot be defended either.",
       "The sampling interval in monetary unit sampling is the population book value divided by the sample size. Items larger than the interval are selected automatically and tested in full.",
       "A misstatement found in a sampled item below the interval is projected using its tainting percentage: the percentage the item is misstated, multiplied by the interval.",
       "Evaluation compares projected misstatement, plus an allowance for sampling risk, against tolerable misstatement. If the total exceeds tolerable, the balance is not accepted as fairly stated without adjustment or more work."
@@ -137,6 +140,14 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Sampling interval",
         "definition": "population book value divided by sample size in monetary unit sampling."
+      },
+      {
+        "term": "Random selection",
+        "definition": "choosing sample items so that every unit in the population has a mathematically defined chance of being picked, typically with a random number generator."
+      },
+      {
+        "term": "Haphazard selection",
+        "definition": "choosing items by pointing at ones that look representative; not random, because human pointing follows patterns."
       },
       {
         "term": "Tolerable misstatement",
@@ -171,6 +182,7 @@ export const LESSONS: Lesson[] = [
       "A walkthrough follows one transaction through the entire process, start to finish, confirming the auditor's understanding and that the documented controls are actually implemented.",
       "The four test methods, weakest to strongest: inquiry (asking), observation (watching, valid only for the moment observed), inspection (looking for evidence the control was performed, such as initials and dates), and reperformance (redoing the control independently).",
       "A deviation is one instance where the control did not operate as designed. The deviation rate from the sample is compared to the tolerable rate the plan set in advance, not to zero.",
+      "A deviation is a question before it is a conclusion, and the auditor asks why it happened. The cause is usually one of three: an isolated slip (a trained backup ran the process for one day and genuinely forgot), a training gap (new staff were never taught the step, so deviations will keep coming), or a systemic bypass (the control is skipped whenever the office is busy, so a calm sample understates the rate in a brutal month). The cause decides the response, from absorbing an isolated slip in the sampling math to expanding testing or abandoning reliance for a systemic bypass. A deviation is never fixed by asking the client to sign the document late: a signature added in March proves nothing about a control that was supposed to operate in October.",
       "Deficiencies are graded by severity. A control deficiency is a flaw in design or operation. A significant deficiency is severe enough to merit the attention of those charged with governance. A material weakness means there is a reasonable possibility that a material misstatement would not be prevented, or detected and corrected, on a timely basis.",
       "Severity depends on what could go wrong, the maximum exposure and the likelihood, not only on whether a misstatement actually happened this period.",
       "A compensating control can reduce the severity of a deficiency if it genuinely addresses the same risk and itself operates effectively.",
@@ -210,7 +222,7 @@ export const LESSONS: Lesson[] = [
         "definition": "controls over access, program change, and computer operations that support all automated controls."
       }
     ],
-    "anchorExample": "The control: every disbursement above $1,000 requires a second approval signature. The auditor tests a sample of 50 disbursements and finds 4 with no second approval anywhere in the file. Sample deviation rate = 4 ÷ 50 = 8 percent. The plan set the tolerable deviation rate at 5 percent. Because 8 percent exceeds 5 percent, the auditor cannot rely on this control at the planned level, even though no wrong payment was found in the sample. Consequence: control risk for disbursements is raised, detection risk must fall, and substantive testing of payments expands. The finding is also evaluated for the deficiency ladder: a control that is skipped 8 percent of the time, over the cash account, is at minimum a control deficiency, and its severity turns on the size of payments it guards.",
+    "anchorExample": "The control: every disbursement above $1,000 requires a second approval signature. The auditor tests a sample of 50 disbursements and finds 4 with no second approval anywhere in the file. Sample deviation rate = 4 ÷ 50 = 8 percent. The plan set the tolerable deviation rate at 5 percent. Because 8 percent exceeds 5 percent, the auditor cannot rely on this control at the planned level, even though no wrong payment was found in the sample. Consequence: control risk for disbursements is raised, detection risk must fall, and substantive testing of payments expands. (Extra reading, not covered in this video: grading this finding on the deficiency ladder, a control that is skipped 8 percent of the time, over the cash account, is at minimum a control deficiency, and its severity turns on the size of payments it guards.)",
     "walkAway": [
       "A control that exists on paper but is skipped in practice is a failed control.",
       "Deviation rates are judged against the tolerable rate set in planning, never against a standard of perfection.",
@@ -224,7 +236,8 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "The fraud triangle explains why fraud happens: incentive or pressure (a reason to commit it), opportunity (a way to commit and conceal it), and rationalization (a story that makes it acceptable to the person doing it).",
       "Controls attack mainly one leg: opportunity. Pressure comes from targets, debt, and compensation design. Rationalization comes from culture and tone at the top.",
-      "Fraud risk assessment is a required, structured part of every audit: the engagement team holds a brainstorming discussion about how and where the statements could be manipulated, before fieldwork begins.",
+      "Fraud risk assessment is a required, structured part of every audit: the engagement team holds a brainstorming discussion about how and where the statements could be manipulated, before fieldwork begins. Brainstorming is where the team says its observations out loud, on the record, before loyalty to the client or comfort with last year's audit can soften them.",
+      "The assessment gets concrete through red flags, the observable risk factors that show where the fraud triangle is already assembled. Situational flags: a company missing its targets by a hair, quarter after quarter; a loan covenant with no room left; one dominant executive whose decisions nobody challenges; a complex structure nobody can fully explain. Behavioral flags: an employee living far beyond a visible salary; a bookkeeper who never takes a vacation and refuses help with their accounts; unusual defensiveness when auditors ask ordinary questions. No single flag proves anything: honest people miss targets, and plenty of loyal employees skip vacations. Flags cluster where fraud lives, and the assessment points the team's skepticism, and its hours, at the clusters instead of spreading both evenly over a company that is not evenly risky.",
       "Auditing standards presume a fraud risk in revenue recognition on every audit, because revenue is the most commonly manipulated line. If the team concludes the presumption does not apply, they must document why.",
       "Management override of controls is a standing fraud risk on every engagement, because the people who run the controls can also bypass them. It cannot be assessed away.",
       "The required responses to override are specific: test journal entries and other adjustments, review accounting estimates retrospectively for bias, and evaluate the business rationale of significant unusual transactions.",
@@ -252,6 +265,10 @@ export const LESSONS: Lesson[] = [
         "definition": "the engagement team's structured discussion of how the statements could be materially misstated by fraud."
       },
       {
+        "term": "Red flag",
+        "definition": "an observable risk factor, situational or behavioral, that suggests the conditions for fraud may be present; a pointer for skepticism, never proof by itself."
+      },
+      {
         "term": "Management override of controls",
         "definition": "management's ability to bypass or direct around the controls it is supposed to operate within."
       },
@@ -261,7 +278,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Journal entry testing",
-        "definition": "examining entries and adjustments, especially those made late, by senior staff, or with unusual account pairings, as a response to override risk."
+        "definition": "examining entries and adjustments, especially the late, the senior, and the strange, as a response to override risk."
       }
     ],
     "anchorExample": "An auditor downloads the client's full journal entry population for the year: 48,000 entries. Instead of sampling blindly, she filters for override fingerprints and removes overlaps between filters: Posted on weekends: 620 entries. Round dollar amounts: 1,150 entries. Initiated by executive level users: 85 entries. Amounts just below the $25,000 dual approval threshold: 240 entries. The four filters sum to 2,095 hits, but after removing entries caught by more than one filter, the unique flagged set is 1,870 entries. Flagged share = 1,870 ÷ 48,000 = 3.9 percent of all entries. This small, high risk set gets examined in depth, which is a far better use of hours than a random sample of the same size.",
@@ -283,6 +300,7 @@ export const LESSONS: Lesson[] = [
       "Capitalizing ordinary expenses moves a cost from the income statement to the balance sheet, inflating both profit and assets. This was the core mechanic at WorldCom.",
       "Cash theft has a timeline. Skimming steals cash before it is ever recorded, so the books are clean and the shortage is invisible in the records. Cash larceny steals cash after it is recorded, so the records disagree with reality and must be falsified. Lapping covers a theft of one customer's payment by applying a later customer's payment to the first account, rolling the shortage forward indefinitely.",
       "Billing schemes: an employee causes the company to pay for goods or services it never received, most often through a shell company the employee controls, or by passing personal purchases through a real vendor.",
+      "Corruption hides between companies instead of inside one ledger. In a kickback scheme, a vendor wins business not by being cheapest or best, but by paying the buyer's employee a cut of the contract, a cost quietly rebuilt into the price the company pays. Bid rigging coordinates the illusion of competition: friendly vendors submit cover bids designed to lose, so the chosen vendor wins at an inflated price while the file shows three quotes and a fair process. A conflict of interest completes the family: the purchasing manager who steers contracts to a company he secretly owns is running a billing scheme and a corruption scheme in the same transaction. The company's own records can look perfectly regular, because the distortion lives in the price, not the paperwork, which is why pricing comparisons and vendor ownership checks catch what document inspection cannot.",
       "Payroll schemes: ghost employees (fictitious or terminated workers kept on payroll whose pay is diverted), falsified hours, and inflated pay rates. Expense reimbursement schemes submit fictitious, inflated, or duplicate receipts."
     ],
     "keyTerms": [
@@ -327,7 +345,7 @@ export const LESSONS: Lesson[] = [
     "walkAway": [
       "Skimming happens before the books, lapping hides inside the books. The timeline of the theft tells you where to look.",
       "Financial statement fraud usually inflates revenue or hides expenses; the receivables and reserve accounts are where the strain shows.",
-      "Nearly every scheme in this video needs one enabler: the same person controlling two of authorization, custody, and recording."
+      "Nearly every scheme in this video needs one enabler: the same person controlling two of authorization, recording, and custody."
     ]
   },
   {
@@ -340,8 +358,9 @@ export const LESSONS: Lesson[] = [
       "Original devices are never worked on directly. Investigators make a forensic image, a bit for bit copy, verify it with a hash value, and analyze the copy.",
       "Document examination looks for alterations, inconsistent fonts and metadata, missing sequence numbers, and documents created after their supposed date.",
       "Interviews are sequenced: information gathering interviews first, while the investigator is still learning, and admission seeking interviews last, when the evidence is assembled and the subject is confronted with it. Accusing early teaches the subject what you know and what you do not.",
+      "Lifestyle analysis often starts the investigation, before any method is applied: comparing what a subject visibly spends and owns against what they legitimately earn. A purchasing manager on a known salary who acquires a boat, a second house, and a watch collection in two years is displaying a gap, and gaps demand explanations. Innocent ones exist: an inheritance, a spouse's income, a lucky investment, old savings finally spent. The investigator hunts those explanations down and documents them fairly, because a gap that survives honest checking becomes the reason to deploy the heavier tools. Lifestyle analysis also protects the innocent: when the gap closes under scrutiny, the suspicion ends in the file, instead of following a person into interviews they never deserved.",
       "The net worth method proves unreported income indirectly: if a person's net worth grew by more than their known income can explain, after adding back living expenses, the difference is inferred income from unknown sources.",
-      "The source and application of funds method is the same logic organized as a schedule: total funds applied (spending, asset purchases, loan repayments) minus total known sources equals funds from unknown sources.",
+      "The source and application of funds method is the same logic organized as a schedule: everything spent or acquired, minus every known source, equals funds from unknown sources.",
       "Forensic accountants often work at the direction of legal counsel, which can protect the work under privilege, and their reports must separate observed fact, calculation, and opinion so each can be tested in court."
     ],
     "keyTerms": [
@@ -388,11 +407,11 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "Computer assisted audit techniques (CAATs) let the auditor test entire populations instead of samples. When 100 percent of a population is tested for a defined attribute, sampling risk for that test is zero, though the test can still be badly designed.",
       "Journal entry analytics apply the override fingerprints at scale: weekend and holiday postings, round amounts, entries just below approval thresholds, entries by users who rarely post, entries to seldom used accounts, and postings made long after period end.",
-      "Benford's law predicts the first digit distribution of naturally occurring numbers that span several orders of magnitude: 1 leads about 30.1 percent of the time, 9 only about 4.6 percent. Large deviations flag data worth a closer look.",
+      "Benford's law predicts the first digit distribution of naturally occurring numbers that span several orders of magnitude: 1 leads about 30.1 percent of the time, 9 only about 4.6 percent. The intuition is simple: numbers in the wild grow by percentages, not by steps, so they spend more time in the low digits before rolling over. Large deviations flag data worth a closer look.",
       "Benford's law does not apply to assigned numbers (check numbers, invoice numbers), prices set by policy, or data confined to a narrow range. Running it there produces meaningless alarms.",
       "Duplicate testing finds the same invoice, amount, or payment recorded or paid twice. Gap testing finds missing items in a sequence, such as skipped check or invoice numbers, which can indicate unrecorded transactions.",
-      "Master file matching joins data the fraudster expects to stay separate: vendor bank accounts matched against employee bank accounts, vendor addresses against employee addresses, and payments analyzed just below approval limits.",
-      "Analytics produce exceptions, not conclusions. Every exception has innocent explanations (a legitimate weekend close entry, a genuine duplicate that was recovered), and the audit value comes from disciplined follow up, not from the size of the exception report."
+      "Master file matching joins data the fraudster expects to stay separate: vendor bank accounts matched against employee bank accounts, vendor addresses against employee addresses, and payments clustered just below approval limits.",
+      "Analytics produce exceptions, not conclusions. Every exception has innocent explanations (a legitimate weekend close entry, a genuine duplicate that was recovered), and the audit value comes from disciplined follow up, not from the size of the exception report. Every exception gets a disposition, in one of three bins: cleared with evidence (the file shows the innocent explanation), explained and documented (unusual, legitimate, and now on the record so next year's team does not chase it again), or escalated (the explanation does not hold, the documents do not match the story, or the same name keeps appearing across unrelated exceptions; one stubborn row keeps bouncing out of the first two bins until it lands in the third). Patterns across exceptions are often the real finding: one odd entry is noise, but forty odd entries touching one approver is a signal. An exception report with a thousand rows and no dispositions is not an audit procedure; it is a screensaver."
     ],
     "keyTerms": [
       {
@@ -421,7 +440,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "False positive",
-        "definition": "a flagged item that turns out to have a legitimate explanation."
+        "definition": "extra reading, not covered in this video: a flagged item that turns out to have a legitimate explanation. The video teaches the idea through its cleared and explained dispositions without using this term."
       }
     ],
     "anchorExample": "An auditor runs a first digit analysis over 2,500 vendor invoices for the year. Expected count of invoices starting with 1 = 30.1 percent × 2,500 = about 753. Observed: 480, which is 19.2 percent. Expected count starting with 9 = 4.6 percent × 2,500 = about 115. Observed: 260, which is 10.4 percent. The pattern, too few 1s and more than double the expected 9s, is consistent with numbers being invented or steered (for example, amounts kept under a $10,000 approval threshold start with 9). It is a reason to pull the underlying invoices and look. It is not, by itself, evidence that any specific payment was fraudulent.",
@@ -441,7 +460,7 @@ export const LESSONS: Lesson[] = [
       "Wirecard reported large cash balances supposedly held by trustee accounts in Asia. Journalist Dan McCrum and others questioned the company's accounts for years. The end came when the auditor could not obtain independent confirmation that the cash existed, refused to sign off on the 2019 results, and the company admitted the balances likely did not exist. It filed for insolvency in 2020.",
       "Luckin Coffee fabricated a large share of its reported sales. The break came from an anonymous report, later publicized by short sellers, whose investigators physically counted customers and collected thousands of receipts at hundreds of stores, showing transaction counts far below what the reported sales implied. The company later confirmed an internal investigation finding and settled with regulators.",
       "Bernard Madoff ran a Ponzi scheme whose reported returns were implausibly smooth, with no down periods of any size across decades. Analyst Harry Markopolos repeatedly demonstrated to regulators, with calculations, that the claimed options strategy could not produce those returns at that scale. He was ignored for years. The scheme collapsed in 2008 when redemption requests in the financial crisis exceeded the cash available, and Madoff confessed to his sons, who reported him.",
-      "The shared pattern: in every case the numbers themselves contained the contradiction (growth without cash, profit without taxable reality, returns without variance, cash that no independent party ever confirmed). The catch came when someone verified against a source the fraudster did not control: a bank, a receipt, a store count, a mathematical bound."
+      "The shared pattern: in every case the numbers themselves contained the contradiction (growth without cash, profit without economic reality, returns without variance, cash no independent party ever confirmed). The catch came when someone verified against a source the fraudster did not control: a bank, a receipt, a store count, a mathematical bound."
     ],
     "keyTerms": [
       {
