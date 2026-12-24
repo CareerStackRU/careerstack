@@ -77,11 +77,11 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "ABC classification ranks SKUs by annual dollar usage: annual unit demand multiplied by unit cost. Money, not movement, sets the rank, because money is what is sitting on the shelf.",
       "The typical shape follows the Pareto pattern: A items are roughly 10 to 20 percent of SKUs carrying roughly 70 to 80 percent of the value; B items are roughly 30 percent of SKUs carrying 15 to 25 percent; C items are the remaining half or more of SKUs carrying 5 to 10 percent. The exact cutoffs are a policy choice; the shape is the point.",
-      "Control follows class. A items get frequent review, careful forecasts, tight records, and deliberate service targets. C items get simple, cheap rules: two bin systems, generous reorder points, infrequent review. B items sit between. Equal treatment of all SKUs is not fairness; it is a budget spent in the wrong places.",
+      "Control follows class. A items get frequent review, careful forecasts, tight records, and deliberate service targets. C items get simple, cheap rules: two bin systems. (Extra reading beyond the video: generous reorder points and infrequent review for C items; the video keeps C treatment to simple rules and the two bin system and never mentions reorder points or review frequency.) B items sit between. Equal treatment of all SKUs is not fairness; it is a budget spent in the wrong places.",
       "Class is only half the picture. Demand pattern decides the method: stable demand suits averages and standard formulas; trend and seasonal demand need adjusted forecasts; lumpy or intermittent demand (zero in many periods, then a burst) breaks standard methods and needs its own treatment, especially for spare parts.",
       "The XYZ overlay refines the grid: X items have steady demand, Y items variable, Z items erratic. An A-X item and an A-Z item are both valuable, but the first can run on tight formulas while the second needs judgment and buffer thinking. Nine cells, nine treatments.",
       "Classification expires. Demand shifts, prices change, products launch and die. Reclassify on a cycle, annually at least, or the control system is steering by last year's map.",
-      "Unit volume alone misleads: a SKU moving 10,000 cheap units can tie up less cash than one moving 100 expensive units, and it is the cash and the stockout consequence that control should follow."
+      "Unit volume alone misleads: a SKU moving 10,000 units at 0.80 dollars (8,000 dollars a year) can tie up less cash than one moving 100 units at 900 dollars (90,000 dollars a year), and it is the cash and the stockout consequence that control should follow."
     ],
     "keyTerms": [
       {
@@ -93,7 +93,7 @@ export const LESSONS: Lesson[] = [
         "definition": "grouping SKUs into A, B, and C classes by annual dollar usage."
       },
       {
-        "term": "Pareto principle",
+        "term": "Pareto pattern",
         "definition": "the pattern where a small share of items accounts for most of the value."
       },
       {
