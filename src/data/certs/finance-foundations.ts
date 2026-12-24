@@ -329,11 +329,13 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "A portfolio is judged as a whole, not asset by asset. What matters is the combined return and the combined risk.",
       "Diversification means holding assets that do not all move together, so a bad year for one holding is cushioned by the others. It reduces risk without necessarily reducing expected return.",
-      "Risk splits in two. Unsystematic risk is specific to one company or industry (a recall, a lost lawsuit) and diversification can largely remove it. Systematic risk hits the whole market (recessions, interest rates) and diversification cannot remove it.",
+      "Risk splits in two. The swing of one company or one industry (a recall, a lost lawsuit, a bankruptcy) can be diversified to nearly zero, so the market pays you nothing extra for carrying it. Market wide risk (recessions, interest rates, the whole economy falling) cannot be diversified away, and it is precisely the risk investors get paid to bear, through higher expected returns on stocks. (Extra reading beyond the video: the formal names for these two families are unsystematic risk and systematic risk. The video teaches the split in plain words and uses neither term.)",
       "Correlation measures how two assets move together, from plus 1 (identical) to minus 1 (opposite). The lower the correlation, the stronger the diversification benefit.",
       "Asset allocation, the split among stocks, bonds, and cash, drives most of a portfolio's behavior over time, more than picking individual winners.",
-      "A portfolio's expected return is the weighted average of its holdings' expected returns. Its risk is not a simple average, which is exactly why diversification works.",
-      "The Sharpe ratio measures return earned per unit of risk: (portfolio return minus risk free rate) / portfolio standard deviation. Higher is better."
+      "Each holding contributes its return in proportion to its share: half of one stock's return plus half of another's is the combined return, as the worked example shows. The combined risk is not a simple average of the two risks, which is exactly why diversification works.",
+      "Portfolios drift. Say you choose 60 percent stocks and 40 percent bonds, and stocks rally hard: a year later the same portfolio might sit at 75 percent stocks and 25 percent bonds, quietly riskier than the plan you chose. Rebalancing means trimming the winner and topping up the laggard until the target split is restored, which forces you to sell high and buy low on a schedule and keeps your risk where your plan put it.",
+      "Match the portfolio to its horizon. Money needed next year has no business riding stock market swings; money not needed for thirty years can endure storms that would be reckless for short-term money. Target-date funds automate this, gliding from bold to cautious as the goal approaches. The closer the goal, the less swing you can afford.",
+      "Extra reading beyond the video: the Sharpe ratio measures return earned per unit of risk: (portfolio return minus risk free rate) / portfolio standard deviation. Higher is better. The video never names it; it is worked in the extra reading examples below."
     ],
     "keyTerms": [
       {
@@ -346,11 +348,11 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Systematic risk",
-        "definition": "market wide risk that affects nearly all assets at once."
+        "definition": "market wide risk that affects nearly all assets at once. (Extra reading beyond the video.)"
       },
       {
         "term": "Unsystematic risk",
-        "definition": "risk specific to a single company or industry."
+        "definition": "risk specific to a single company or industry. (Extra reading beyond the video.)"
       },
       {
         "term": "Correlation",
@@ -361,15 +363,27 @@ export const LESSONS: Lesson[] = [
         "definition": "how a portfolio is divided among asset classes such as stocks, bonds, and cash."
       },
       {
+        "term": "Rebalancing",
+        "definition": "trimming the winner and topping up the laggard to restore the target split you chose."
+      },
+      {
+        "term": "Horizon matching",
+        "definition": "matching the portfolio to when the money is needed, so short-term money takes little swing and long-term money can endure storms."
+      },
+      {
+        "term": "Target-date fund",
+        "definition": "a fund that automates horizon matching, gliding from bold to cautious as the goal approaches."
+      },
+      {
         "term": "Standard deviation",
-        "definition": "a measure of how widely returns vary around their average; the standard measure of total risk."
+        "definition": "a measure of how widely returns vary around their average; the standard measure of total risk. (Extra reading beyond the video: the video calls this swing volatility and defines it in plain words.)"
       },
       {
         "term": "Sharpe ratio",
-        "definition": "excess return over the risk free rate, divided by standard deviation."
+        "definition": "excess return over the risk free rate, divided by standard deviation. (Extra reading beyond the video.)"
       }
     ],
-    "anchorExample": "Expected return: a portfolio holds 60 percent in a stock fund expecting 8 percent and 40 percent in a bond fund expecting 4 percent. Expected return = 0.60 x 8% + 0.40 x 4% = 4.8% + 1.6% = 6.4 percent. Diversification math: two stocks each have a standard deviation of 20 percent and a correlation of 0.3, held in equal weights. Portfolio variance = 0.25 x 0.04 + 0.25 x 0.04 + 2 x 0.5 x 0.5 x 0.3 x 0.2 x 0.2 = 0.010 + 0.010 + 0.006 = 0.026. Portfolio standard deviation = the square root of 0.026 = 16.1 percent, well below the 20 percent of either stock alone, even though both are risky. Imperfect correlation did that. Sharpe ratio: a portfolio returns 9 percent, the risk free rate is 3 percent, standard deviation is 12 percent. Sharpe = (9 minus 3) / 12 = 0.50.",
+    "anchorExample": "Stock A has two equally likely years: up 20 percent, or down 10 percent. Stock B is its mirror: down 5 percent when A is up, up 15 percent when A is down. Stock A alone averages (20% + (minus 10%)) / 2 = plus 5 percent, swinging 15 points to either side. Stock B alone averages ((minus 5%) + 15%) / 2 = plus 5 percent, swinging 10 points to either side. Hold half A and half B. First scenario: 0.5 x 20% + 0.5 x (minus 5%) = 10% minus 2.5% = plus 7.5 percent. Second scenario: 0.5 x (minus 10%) + 0.5 x 15% = minus 5% + 7.5% = plus 2.5 percent. The half and half portfolio averages the same plus 5 percent, but it swings only 2.5 points, and both outcomes are positive. The average return barely moved; the disaster scenario vanished. (Extra reading beyond the video: three formula examples using two terms the video never names, standard deviation and the Sharpe ratio. Expected return: a portfolio holds 60 percent in a stock fund expecting 8 percent and 40 percent in a bond fund expecting 4 percent. Expected return = 0.60 x 8% + 0.40 x 4% = 4.8% + 1.6% = 6.4 percent. Diversification math: two stocks each have a standard deviation of 20 percent and a correlation of 0.3, held in equal weights. Portfolio variance = 0.25 x 0.04 + 0.25 x 0.04 + 2 x 0.5 x 0.5 x 0.3 x 0.2 x 0.2 = 0.010 + 0.010 + 0.006 = 0.026. Portfolio standard deviation = the square root of 0.026 = 16.1 percent, well below the 20 percent of either stock alone, even though both are risky. Imperfect correlation did that. Sharpe ratio: a portfolio returns 9 percent, the risk free rate is 3 percent, standard deviation is 12 percent. Sharpe = (9 minus 3) / 12 = 0.50.)",
     "walkAway": [
       "Diversification is the one free lunch in finance: less risk for roughly the same expected return.",
       "You can diversify away company specific risk, never market risk. Know which one you are being paid to bear.",
