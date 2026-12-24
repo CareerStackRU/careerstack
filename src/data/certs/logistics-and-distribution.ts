@@ -17,7 +17,7 @@ export const LESSONS: Lesson[] = [
       "The total cost curve is U shaped. As facility count rises, outbound transport cost falls because the last leg to the customer gets shorter. But facility fixed cost rises with every site, inventory cost rises because stock splits across sites, and inbound transport can rise because full truckloads into one site become part loads into several. The design goal is the bottom of that curve at the service level the company has promised.",
       "The delivery promise designs the network. A two day ground promise can be met from a small number of well placed facilities; a next day promise forces stock physically close to customers. Start from the promise and find the fewest facilities that keep it, not from a map and a hope.",
       "Facility count drivers: the delivery promise, demand density (orders per square mile), product value density (bulky cheap goods cannot afford long hauls), and transport rates. Change any one and the right number of facilities changes.",
-      "The center of gravity method finds the weighted average location of demand: each market's coordinates weighted by its volume. It is a starting point for the search, not an answer, because it knows nothing about highways, transport rates, borders, labor markets, or disaster exposure, all of which move the real answer.",
+      "The center of gravity method finds the weighted average location of demand: each market's coordinates weighted by its volume. It is a starting point for the search, not an answer, because it knows nothing about highways, transport rates, the labor market, or the flood plain, all of which move the real answer.",
       "Splitting stock has a price Foundations named: the square root law. Split the same demand across n stocking locations and total safety stock rises by roughly the square root of n, because each site must protect itself against its own demand swings.",
       "Not every node does every job. A national distribution center holds the full assortment, a regional center holds the fast movers for its region, a cross-dock holds nothing overnight, and a forward stocking location is a small site near customers holding only the items that must arrive fastest. Facility mission is a design choice, not an accident.",
       "The evaluation is never transport math alone. Labor availability and cost, taxes and incentives, capacity to expand, and exposure to flood, storm, and strike risk at each candidate site all belong in the decision, because the network has to survive its bad years, not just price its good ones."
@@ -33,7 +33,7 @@ export const LESSONS: Lesson[] = [
       },
       {
         "term": "Service level",
-        "definition": "the delivery performance promised to customers, such as two day delivery to a stated share of demand."
+        "definition": "the delivery performance promised to customers, such as two day ground or next day delivery."
       },
       {
         "term": "Square root law",
@@ -52,7 +52,7 @@ export const LESSONS: Lesson[] = [
         "definition": "facility, transport (inbound and outbound), and inventory cost counted together for a network design."
       }
     ],
-    "anchorExample": "A teaching example with made-up numbers. Three markets: A at coordinates (10, 20) shipping 500 units, B at (30, 40) shipping 300 units, C at (50, 10) shipping 200 units. Total volume is 1,000 units. Center of gravity X = (500 x 10 + 300 x 30 + 200 x 50) / 1,000 = (5,000 + 9,000 + 10,000) / 1,000 = 24. Center of gravity Y = (500 x 20 + 300 x 40 + 200 x 10) / 1,000 = (10,000 + 12,000 + 2,000) / 1,000 = 24. The gravity point is (24, 24): a place to start looking, before roads, rates, and labor move the answer. Now the facility count decision for the same company, annual figures: One distribution center: fixed cost $800,000; inbound transport $1,100,000; outbound transport $1,900,000; inventory carrying cost $600,000. Total $4,400,000. Average delivery time 2.8 days. Two distribution centers: fixed cost $1,300,000; inbound transport $1,250,000; outbound transport $1,250,000; inventory carrying cost $850,000. Total $4,650,000. Average delivery time 1.4 days. Read the trade honestly: the second facility saves $650,000 of outbound transport, but adds $500,000 of fixed cost, $150,000 of inbound cost (split shipments), and about $250,000 of inventory cost, which is the square root law at work (600,000 x the square root of 2 is about 848,000). Net, the second facility costs $250,000 more per year and buys 1.4 days of delivery speed. Whether that is a good buy depends entirely on what the faster promise earns, and that is a commercial question the logistics team must price, not assume.",
+    "anchorExample": "A teaching example with made-up numbers. Three markets: A at coordinates (10, 20) shipping 500 units, B at (30, 40) shipping 300 units, C at (50, 10) shipping 200 units. Total volume is 1,000 units. Center of gravity X = (500 x 10 + 300 x 30 + 200 x 50) / 1,000 = (5,000 + 9,000 + 10,000) / 1,000 = 24. Center of gravity Y = (500 x 20 + 300 x 40 + 200 x 10) / 1,000 = (10,000 + 12,000 + 2,000) / 1,000 = 24. The gravity point is (24, 24): a place to start looking, before roads, rates, and labor move the answer. Now the facility count decision for the same company, annual figures: One distribution center: fixed cost $800,000; inbound transport $1,100,000; outbound transport $1,900,000; inventory carrying cost $600,000. Total $4,400,000. Average delivery time 2.8 days. Two distribution centers: fixed cost $1,300,000; inbound transport $1,250,000; outbound transport $1,250,000; inventory carrying cost $850,000. Total $4,650,000. Average delivery time 1.4 days. Read the trade honestly: the second facility saves $650,000 of outbound transport, but adds $500,000 of fixed cost, $150,000 of inbound cost (split shipments), and about $250,000 of inventory cost, which is the square root law at work. (Extra reading, not shown in the video: 600,000 x the square root of 2 is about 848,000.) Net, the second facility costs $250,000 more per year and buys 1.4 days of delivery speed. Whether that is a good buy depends entirely on what the faster promise earns, and that is a commercial question the logistics team must price, not assume.",
     "walkAway": [
       "Judge every network on total cost at a stated service level. A design that wins on one cost line and loses on three is a bad design wearing a good chart.",
       "Center of gravity starts the search; roads, rates, labor, and risk finish it.",
@@ -68,9 +68,10 @@ export const LESSONS: Lesson[] = [
       "Most of a picker's shift is not picking. It is travel: walking between locations. Any layout or slotting decision that shortens travel is a direct labor saving, and any that lengthens it is a raise given to the building.",
       "Slotting is the assignment of each SKU to a storage location, decided by velocity (how often it is picked), physical handling (heavy and bulky items low and near the floor), and affinity (items usually ordered together stored near each other). The fastest movers belong in the golden zone: waist height, close to packing and dispatch, where a pick costs the fewest steps and the least strain.",
       "Slotting decays. Demand shifts with seasons, promotions, and product life cycles, so last year's perfect slot plan is this year's walking tour. Re-slotting on a rhythm is maintenance, not a project.",
-      "Picking methods match the order profile. Piece picking handles individual units for e-commerce orders; case picking moves full cases to stores; batch picking lets one picker collect for many orders in a single trip and sorts afterward; zone picking gives each picker one area and passes the order along; wave picking releases work in timed groups matched to carrier departures. No method is best in general; each is best for a shape of demand.",
+      "Picking methods match the order profile. Piece picking handles individual units for online orders; case picking moves full cases to stores; batch picking lets one picker collect for many orders in a single trip and sorts afterward; zone picking gives each picker one area and passes the order along; wave picking releases work in timed groups matched to truck departures. No method is best in general; each is best for a shape of demand.",
       "Accuracy is an operations output, not a hope. A pick error discovered by the customer costs the reshipment, the return, the refund handling, and some trust. Scan verification at pick and pack is cheap insurance against all four.",
-      "Two clocks judge the building: dock-to-stock time (arrival to available for picking) and order cycle time inside the walls (release to loaded truck). Product sitting on a dock is inventory the system cannot sell."
+      "Two clocks judge the building: dock-to-stock time (arrival to available for picking) and order cycle time inside the walls (release to loaded truck). Product sitting on a dock is inventory the system cannot sell.",
+      "Receiving sets the quality of everything after it. A delivery checked carelessly, counted wrong, or put away in the wrong location poisons the inventory record, and every pick that trusts that record inherits the error and ships it to a customer. Inspect at the door, count at the door, fix it at the door, and the rest of the building gets to start the day honest."
     ],
     "keyTerms": [
       {
@@ -84,6 +85,14 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Travel",
         "definition": "the walking portion of picking work, usually the largest time cost in a manual warehouse."
+      },
+      {
+        "term": "Piece picking",
+        "definition": "picking individual units for online orders."
+      },
+      {
+        "term": "Case picking",
+        "definition": "picking full cases, typically bound for stores."
       },
       {
         "term": "Batch picking",
@@ -102,11 +111,11 @@ export const LESSONS: Lesson[] = [
         "definition": "elapsed time from a delivery arriving to its stock being available to pick."
       }
     ],
-    "anchorExample": "A teaching example with made-up numbers. A distribution center picks 6,000 order lines per day. In the current layout, pickers average 60 lines per labor hour, so picking consumes 6,000 / 60 = 100 labor hours per day. A slotting pass moves the fastest movers into the golden zone near dispatch and re-slots by current velocity. The pick rate rises to 80 lines per labor hour, so the same 6,000 lines take 6,000 / 80 = 75 labor hours per day. Labor saved: 25 hours per day. At a fully loaded labor cost of $22 per hour, that is 25 x 22 = $550 per day. Over 250 operating days a year: 550 x 250 = $137,500 per year, from moving product to better shelves. No new building, no new system, no new headcount. This is why slotting is the highest return work in most warehouses.",
+    "anchorExample": "A teaching example with made-up numbers. A distribution center picks 6,000 order lines per day. In the current layout, pickers average 60 lines per labor hour, so picking consumes 6,000 / 60 = 100 labor hours per day. A slotting pass moves the fastest movers into the golden zone near dispatch and re-slots by current velocity. The pick rate rises to 80 lines per labor hour, so the same 6,000 lines take 6,000 / 80 = 75 labor hours per day. Labor saved: 25 hours per day. At a fully loaded labor cost of $22 per hour, that is 25 x 22 = $550 per day. Over 250 operating days a year: 550 x 250 = $137,500 per year, from moving product to better shelves. No new building, no new system, no new headcount. This is the best money story in this course: the saving comes from moving product to better shelves.",
     "walkAway": [
       "Picking is where the labor money is, and travel is where the picking time goes. Attack travel first.",
       "Slotting is a decision with an expiry date. Demand moves, so the slot plan must move on a schedule.",
-      "Layout follows flow: the building should move product toward the outbound dock, not store it beautifully."
+      "Judge the building by flow: the best warehouses are not the ones that store the most, they are the ones product moves through fastest."
     ]
   },
   {
@@ -114,13 +123,14 @@ export const LESSONS: Lesson[] = [
     "title": "Warehouse Technology and Automation",
     "youtubeId": null,
     "coreConcepts": [
-      "The warehouse management system (WMS) is the system of record inside the four walls. It directs putaway to chosen locations, tracks every unit by location, generates and sequences pick tasks, and records who did what and how long it took. Every other technology in this video takes its orders from the WMS or feeds data back into it.",
+      "The warehouse management system (WMS) is the brain inside the four walls. It directs putaway to chosen locations, tracks every unit by location, generates and sequences pick tasks, and records who did what and how long it took. Every other technology in this video takes its orders from the WMS or feeds data back into it.",
       "Identification technology is a fork in the road. Barcodes are nearly free per label but need line of sight and one at a time scanning. RFID tags cost more per unit but read without line of sight and in bulk, so a sealed pallet can be counted passing through a portal. The choice turns on item value, read environment (metal and liquid fight radio signals), and how many reads each unit must survive.",
       "Automation comes in tiers. Mechanization moves product: conveyors and sorters. Goods-to-person systems (shuttle based storage, automated storage and retrieval, mobile robots carrying shelves) bring product to a stationary picker and delete travel, the waste Video 2 priced. Full automation lights out operation exists but fits very few real order profiles.",
       "The business case counts three returns together: labor saved, errors avoided, and capacity gained (throughput the building could not otherwise reach). Counting labor alone undersells good projects and oversells bad ones, because the other two are often worth more.",
       "Automation locks in the process and volume profile it was designed for. It is the right answer for stable, high volume, predictable work and a punishing answer for volatile, seasonal, fast changing operations, where flexible labor and simple technology absorb the swings instead.",
       "Master data is the unglamorous prerequisite: every SKU needs accurate dimensions, weight, and barcode identity before any machine or algorithm can handle it. The most common cause of automation failure is not the machine; it is dirty data and an unmeasured manual process automated on top of itself.",
-      "Voice picking and pick-to-light sit between manual and automated: they direct the picker hands free or by light, cut errors and training time, and need a fraction of the capital of goods-to-person systems."
+      "Voice picking and pick-to-light sit between manual and automated: they direct the picker hands free or by light, cut errors and training time, and need a fraction of the capital of goods-to-person systems.",
+      "New systems change jobs, and the people side decides whether they work. A workforce that hears about automation only as a threat will quietly route around the system until it fails. The operations that succeed bring experienced pickers into the design early, train before go live rather than after, and judge the new process with the same scorecards as the old one, so the improvement shows up as a fact instead of a press release."
     ],
     "keyTerms": [
       {
@@ -167,10 +177,11 @@ export const LESSONS: Lesson[] = [
       "Transportation is bought, not just used. Procurement runs a structured bid: lanes and volumes are packaged, carriers quote against the same specification, awards are made lane by lane, and performance is managed after the ink dries. Spot buying, taking whatever truck is available today, is the exception tool for genuine surprises, not the plan.",
       "A bid is only comparable when every quote is normalized to the same shape: linehaul rate, the fuel surcharge table each carrier will apply, and the accessorial schedule (Video 5 takes the invoice apart). A low linehaul with a rich surcharge table and aggressive accessorials is not a low bid.",
       "The routing guide turns the award into daily practice: for each lane, the primary carrier, then named backups in order. When the primary rejects a load, the team tenders to the next carrier in the guide instead of improvising, and the cost of each step down the guide is known in advance.",
-      "Tender acceptance rate, the share of offered loads a carrier actually accepts, is the earliest warning on a scorecard. Falling acceptance precedes service failure by weeks, because carriers reject first and explain later.",
+      "Tender acceptance rate, the share of offered loads a carrier actually accepts, is the earliest warning on a scorecard. Falling acceptance precedes service failure by weeks, because carriers ration scarce capacity by rejecting tenders weeks before their delivered loads start arriving late.",
       "Carrier scorecards grade what the shipper actually buys: on-time pickup and delivery, tender acceptance, claims ratio, and invoice accuracy, reviewed on a fixed rhythm. A scorecard without consequences is a newsletter. The consequence that works is volume: freight follows performance at the next award and in quiet shifts between reviews.",
-      "Failure has a price and it belongs in every comparison. A late load can trigger expediting, retail chargebacks, production downtime, and service recovery work. The cheapest rate with weak on-time performance is routinely the most expensive carrier once failure is priced, as the worked example shows.",
-      "Capacity runs in cycles. In a tight market carriers choose their freight and rates climb; in a soft market shippers hold the power. Contract length and committed volume are how a shipper buys protection against the cycle, and predictable volume, fast loading, and clean data make a shipper a shipper of choice whose loads get accepted when capacity is scarce."
+      "Failure has a price and it belongs in every comparison. A late load can trigger expediting, retail chargebacks, and service recovery work. The cheapest rate with weak on-time performance is routinely the most expensive carrier once failure is priced, as the worked example shows.",
+      "Capacity runs in cycles. In a tight market carriers choose their freight and rates climb; in a soft market shippers hold the power. Contract length and committed volume are how a shipper buys protection against the cycle, and predictable volume, fast loading, and clean data make a shipper a shipper of choice whose loads get accepted when capacity is scarce.",
+      "Procurement is a calendar, not an event. Bids are not weddings: rebid lanes on a cycle, annually or when the market turns hard, because rates, capacity, and your own volumes all drift away from the day the contract was signed. Between bids, the quarterly scorecard review is where the relationship actually gets managed: one meeting, the same numbers every time, and volume consequences both sides can predict. That predictability is what turns a scorecard from a threat into a planning tool."
     ],
     "keyTerms": [
       {
@@ -202,7 +213,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the share of shipments that result in a loss or damage claim."
       },
       {
-        "term": "Spot market",
+        "term": "Spot buying",
         "definition": "buying transport load by load at current market prices instead of under contract."
       },
       {
@@ -228,7 +239,7 @@ export const LESSONS: Lesson[] = [
       "Parcel pricing runs on dimensional weight: length x width x height divided by the carrier's divisor. The billable weight is whichever is greater, actual weight or dimensional weight. Light, bulky goods pay for the space they consume in the truck, not for what they weigh on a scale.",
       "Accessorials are priced services and priced behaviors: detention (the carrier's driver and equipment held beyond free time at a dock), liftgate service, residential delivery, inside delivery, redelivery after a failed attempt, address correction, oversize handling. Read the list as a menu of things the carrier wishes you would stop doing; most accessorials fall when the behavior that triggers them is fixed at the dock or in the data.",
       "Freight audit is the control that keeps the other three honest: every invoice is checked against the contracted rate, the correct class and weight, and the contracted accessorial schedule before payment, and overcharges are recovered. Billing errors are common enough that audit is a standard function, not an accusation.",
-      "The cost control levers, in the order they usually pay: packaging density, shipment consolidation (fuller trucks cost less per unit), service level discipline (not every order needs the fast option), and accessorial prevention."
+      "The cost control levers, in the order they usually pay: packaging density, shipment consolidation, service level discipline (not every order needs the fast option), and accessorial prevention. Consolidation is the quietest lever: ten small shipments to the same city on the same day pay ten minimum charges and ten fuel surcharges, while combined into one fuller shipment the freight per unit falls, sometimes by a third. The obstacle is rarely the arithmetic; it is that three departments ship on three schedules and three systems, and nobody owns the combining."
     ],
     "keyTerms": [
       {
@@ -256,7 +267,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the greater of actual weight and dimensional weight, the weight the carrier charges for."
       },
       {
-        "term": "Tariff",
+        "term": "Tariff (extra reading, not covered in this video)",
         "definition": "the published or contracted schedule of rates, surcharges, and accessorial charges."
       },
       {
@@ -279,9 +290,10 @@ export const LESSONS: Lesson[] = [
       "The last mile, the final leg from the last facility to the customer's door, is the most expensive mile in logistics. It is commonly estimated at around half of a parcel's total delivery cost, because the vehicle that carried a thousand parcels efficiently between cities now stops every few hundred meters to hand over one.",
       "The governing number is cost per stop: total route cost divided by stops. Two levers move it. Route cost itself (driver, vehicle, fuel) and route density, stops per mile. Dense routes are cheap routes, because the expensive minutes are the driving minutes between stops, and density deletes them.",
       "A failed delivery is not a small miss. The parcel rides out, rides back, gets handled again, and rides out a second day, while the customer generates contacts and sometimes a refund. Cost per successful delivery, route cost divided by deliveries actually completed, is the honest version of cost per stop, and the gap between the two numbers is the price of failure.",
-      "Delivery models are answers to the density problem. Lockers and pickup points convert a hundred doorsteps into a handful of stops and delete failed deliveries entirely, at the price of asking the customer to travel the last few hundred meters. Ship-from-store uses store inventory and store locations to shorten the distance to the customer. Gig and crowdsourced delivery rents flexible capacity by the hour or the delivery, trading control for elasticity at peaks. Scheduled and subscription routes smooth demand into predictable density.",
+      "Delivery models are answers to the density problem. Lockers and pickup points convert a hundred doorsteps into a handful of stops and delete failed deliveries entirely, at the price of asking the customer to travel the last few hundred meters. Ship-from-store uses store inventory and store locations to shorten the distance to the customer. Gig and crowdsourced delivery rents flexible capacity by the hour, trading control for elasticity at peaks. Scheduled and subscription routes smooth demand into predictable density.",
       "The delivery promise is a network decision wearing a marketing costume. Same day and next day promises dictate how close stock must sit to customers (Video 1) and how much slack the operation must carry. Free shipping is a pricing decision that hides a real and rising cost, and someone in the business should be able to state that cost per order.",
-      "The delivery experience is part of the product: an accurate window and honest tracking are worth money, because a cheap delivery that misses its window costs more in contacts, refunds, and churn than it saved in freight."
+      "The delivery experience is part of the product: an accurate window and honest tracking are worth money, because a cheap delivery that misses its window costs more in contacts, refunds, and churn than it saved in freight.",
+      "The delivery window is a cost decision. A four hour window lets a route breathe: stops can be sequenced by geography, and density survives. A one hour window forces the van to chase the clock across town in the order customers happened to choose, and density, the thing that pays for everything, evaporates. Every tightening of the promise is a cost decision, whether or not the person making it has ever seen a route map. The companies that offer tight windows profitably are the ones whose logistics team priced the window before marketing sold it."
     ],
     "keyTerms": [
       {
@@ -329,13 +341,14 @@ export const LESSONS: Lesson[] = [
     "title": "Cold Chain and Special Handling",
     "youtubeId": null,
     "coreConcepts": [
-      "A cold chain is an unbroken temperature controlled path from production to the customer: refrigerated production areas, cold storage, refrigerated transport, and disciplined handoffs between them. The chain is judged by its weakest link, and the weakest link is almost never the highway. It is the dock, where product sits unrefrigerated during loading, staging, and cross-docking while everyone assumes the truck will fix it.",
+      "A cold chain is an unbroken temperature controlled path from production to the customer: cold rooms, refrigerated trucks, and disciplined handoffs between them. The chain is judged by its weakest link, and the weakest link is almost never the highway. It is the dock, where product sits unrefrigerated during loading, staging, and cross-docking while everyone assumes the truck will fix it.",
       "Every product carries a specified temperature range: frozen, chilled, or controlled room temperature. The range is the standard, not the truck's thermostat setting and not the average for the trip. A load that averages in range while spiking out of it has still broken its specification.",
       "An excursion is time spent outside the range, and its damage depends on duration and on the product's sensitivity. Shelf life is consumed faster at higher temperatures, so a few warm hours can quietly eat days of saleable life from food and degrade medicines that still look perfect. The damage is often invisible at delivery and shows up later, in spoilage, returns, or worse.",
       "Monitoring turns temperature from an opinion into evidence. Data loggers travel with loads and continuous sensors watch fixed sites, producing a time stamped record of what the product actually experienced. Without that record, a quality dispute is an argument; with it, the dispute is a reading. For food and pharmaceutical freight, the record is also a compliance document that regulators and customers can demand.",
       "The pack-out is engineered, not improvised: insulated shippers, gel packs or phase change materials, and a configuration validated to hold range for the lane's worst realistic duration, delays included, not its average day. A pack-out sized to the average trip fails on exactly the trips that matter.",
-      "Special handling is the wider family: fragile freight, high value freight (security escorts and a documented chain of custody at every handoff), live and perishable goods, oversized freight, and hazardous materials, which move under strict rules for classification, labeling, documentation, and trained handlers. Each category adds requirements that must be planned before the freight moves, because improvising them at a dock is how loads get refused, fined, or hurt someone.",
-      "Cold chain economics: the cost of control (monitoring, packaging, energy, discipline) is small next to the cost of the load it protects and the shelf life it preserves, as the worked example shows."
+      "Special handling is the wider family: fragile freight, high value freight (security and a documented chain of custody at every handoff), oversized freight, and hazardous materials, which move under strict rules for classification, labeling, documentation, and trained handlers. Each category adds requirements that must be planned before the freight moves, because improvising them at a dock is how loads get refused, fined, or hurt someone.",
+      "Two habits separate the professionals, and both are nearly free. The first is pre-cooling: a refrigerated truck is built to hold temperature, not to pull a warm load down to it, so product loaded warm can ride for hours above range inside a truck whose air reads cold. The second is measuring the product's core temperature at loading, not the trailer's air display at arrival. Air temperature is what the equipment felt; core temperature is what the product lived through, and only one of those is evidence about the freight. Professionals measure the freight, not the furniture.",
+      "Cold chain economics (extra reading: the video makes this point through the worked example's numbers rather than stating it as a general rule): the cost of control (monitoring, packaging, energy, discipline) is small next to the cost of the load it protects and the shelf life it preserves, as the worked example shows."
     ],
     "keyTerms": [
       {
@@ -382,10 +395,12 @@ export const LESSONS: Lesson[] = [
       "Reverse logistics is the supply chain running backward: returns, repairs, recalls, and end of life product moving from customer back into the network. Online return rates are commonly estimated in the mid teens or higher, far above store return rates, so for an e-commerce operation the backward flow is a major operation, not an exception queue.",
       "The returns pipeline has four stages: authorization and label, transport back, receiving and inspection, and disposition. Speed matters at every stage because recovered value decays with time: a seasonal item returned in January and processed in March is worth a fraction of its December value, and fashion and electronics decay faster still.",
       "Disposition is the value decision, made unit by unit at inspection, in a rough value order: resell as new (unopened and verified), resell as open box, refurbish or repair, sell to a liquidator, recover parts or materials, and dispose as the last resort. The inspection exists to route each unit to the highest value option it honestly qualifies for, which is why grading accuracy is money.",
-      "The true cost of a return stacks up: the outbound freight already spent and gone, the return freight, inspection and repacking labor, the value lost between the original price and the disposition price, and the cost of fraud, including wardrobing (using an item and returning it) and empty box returns. Counted honestly, a return can consume the entire margin of the original sale, as the worked example shows.",
+      "The true cost of a return stacks up: the return freight, inspection and repacking labor, the product cost, and the value lost between the original price and the disposition price. Counted honestly, a return can consume the entire margin of the original sale, as the worked example shows. (Extra reading, not priced in this video: the outbound freight already spent on the original delivery, and the cost of returns fraud, including wardrobing (using an item and returning it) and empty box returns.)",
       "Return policy is a design decision with a price on both sides. Lenient policies (long windows, free return shipping, instant refunds) raise conversion and raise return cost; strict policies do the reverse. The net effect is a data question about a specific customer base, not a slogan about generosity or discipline.",
       "Returns are also information. Return reasons are product feedback at scale: sizing errors, misleading product pages, defect patterns, packaging failures. Read properly, the returns file is the cheapest product research a company owns, and fixing a cause upstream cuts the backward flow at its source.",
-      "The sustainability evidence cuts the same way as the economics: the disposition hierarchy keeps product in use at its highest value, while landfilling returned goods is the worst outcome on both ledgers at once."
+      "The sustainability evidence cuts the same way as the economics: the disposition hierarchy keeps product in use at its highest value, while landfilling returned goods is the worst outcome on both ledgers at once.",
+      "One model changes the geometry completely: buy online, return in store. The customer carries the last mile for free, the item is graded the same day by staff who can put it straight back on a shelf while it is still in season, and the store visit sometimes ends in a new purchase. The backward flow collapses from weeks to an afternoon. Not every retailer has stores, which is exactly why the ones that do guard this advantage.",
+      "Returns are also the rehearsal for a recall. The same channels, labels, inspection benches, and disposition decisions run a recall at emergency speed, so a company that has built its reverse flow properly discovers, on the worst week of its year, that it already owns the machine it needs."
     ],
     "keyTerms": [
       {
@@ -401,7 +416,7 @@ export const LESSONS: Lesson[] = [
         "definition": "inspecting a returned unit and classifying its condition to route its disposition."
       },
       {
-        "term": "Recovery rate",
+        "term": "Recovery rate (extra reading, not covered in this video)",
         "definition": "the share of a returned product's original value recovered through its disposition."
       },
       {
@@ -413,7 +428,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the percentage of sold units that come back."
       },
       {
-        "term": "Wardrobing",
+        "term": "Wardrobing (extra reading, not covered in this video)",
         "definition": "buying an item, using it, and returning it for a refund; a form of returns fraud."
       }
     ],
@@ -431,7 +446,7 @@ export const LESSONS: Lesson[] = [
     "coreConcepts": [
       "The logistics scoreboard extends the Foundations rule: a KPI is a metric tied to a decision. The working set for this certificate: cost per order (or per unit shipped), on-time in-full, perfect order rate, dock-to-stock time, order cycle time, load utilization, damage and claims rate, and returns processing time. Each exists because a specific decision changes when it moves.",
       "Averages hide the truth that cost-to-serve exposes. Assigning total logistics cost to orders, channels, and customers shows that some orders cost three times the average to serve: small, urgent, far away, heavily accessorial. Pricing, minimum order, and channel decisions made on the average are wrong for exactly the orders that lose money.",
-      "Audits check the operation against reality on three fronts. Freight audit checks invoices against the contract (Video 5). Records audits check that system inventory matches physical stock. Process audits check that the work as done matches the work as designed. Each audit exists because the unaudited version of all three drifts, quietly and always in the expensive direction.",
+      "Audits check the operation against reality on three fronts. Freight audit checks invoices against the contract (Video 5). Records audits check that system inventory matches physical stock. Process audits check that the work as done matches the work as designed. Each audit exists because the unaudited version of all three drifts, quietly and always in the expensive direction. And hold the mirror up honestly: an audit that finds nothing, quarter after quarter, is usually proof of a broken audit, not of a clean operation.",
       "Benchmarks give a KPI its meaning: against the operation's own trend first, and against comparable operations second. A cost per order is neither good nor bad until it is compared, and the honest comparison is with the same operation last year before it is with anyone else's brochure number.",
       "Read the scoreboard as a set, the Foundations lesson applied inside the fence. Cost per order falling while damage, lateness, and returns processing time rise is not improvement; it is cost pushed into other columns where customers eventually read it.",
       "Any KPI carrying a target will be gamed: ship partial orders to protect on-time numbers, rush receiving to protect dock-to-stock while errors climb. The defense is paired metrics that police each other, on-time paired with in-full, speed paired with accuracy, cost paired with damage.",
@@ -447,12 +462,32 @@ export const LESSONS: Lesson[] = [
         "definition": "logistics cost assigned to a specific order, channel, or customer rather than averaged."
       },
       {
+        "term": "On-time in-full",
+        "definition": "the share of orders delivered on time and complete, with nothing missing."
+      },
+      {
         "term": "Perfect order rate",
         "definition": "the share of orders delivered on time, complete, undamaged, and correctly documented."
       },
       {
+        "term": "Dock-to-stock time",
+        "definition": "elapsed time from a delivery arriving to its stock being available to pick."
+      },
+      {
+        "term": "Order cycle time",
+        "definition": "the elapsed time an order takes through the operation, from release to loaded truck."
+      },
+      {
         "term": "Load utilization",
         "definition": "the share of a vehicle's usable capacity actually filled."
+      },
+      {
+        "term": "Damage and claims rate",
+        "definition": "the share of shipments that arrive damaged or result in a loss or damage claim."
+      },
+      {
+        "term": "Returns processing time",
+        "definition": "the elapsed time a returned unit spends in the pipeline, from arrival to its disposition."
       },
       {
         "term": "Benchmark",
@@ -469,7 +504,7 @@ export const LESSONS: Lesson[] = [
     ],
     "anchorExample": "A teaching example with made-up numbers. A distribution operation ships 250,000 orders a year. Its total logistics cost is $3,750,000. Cost per order = 3,750,000 / 250,000 = $15.00 per order. Its on-time in-full rate is 92 percent. An improvement program built from the audit findings (a slotting pass from Video 2, tender discipline from Video 4, and dock scheduling from Video 5) cuts cost per order to $13.80 and lifts on-time in-full to 96 percent. Annual saving = (15.00 - 13.80) x 250,000 = 1.20 x 250,000 = $300,000 per year. Note the shape of the win: cost fell and service rose together, because the fixes removed waste (travel, failure, waiting) instead of squeezing a service input. When a proposal promises savings by making a service metric worse, it is not this kind of improvement, and the scoreboard read as a set will catch it.",
     "walkAway": [
-      "Every logistics KPI must point at a decision and a named owner, or it comes off the board.",
+      "Every logistics KPI must point at a decision, or it comes off the board.",
       "Audit the money lines on a rhythm: invoices against contracts, records against physical stock, process against standard.",
       "Improvement is a ranked backlog of fixes with measured savings, not a dashboard refresh. The best logistics operations are audit findings that got fixed."
     ]
