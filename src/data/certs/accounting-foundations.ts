@@ -106,8 +106,10 @@ export const LESSONS: Lesson[] = [
       "Debit means left side of an account, credit means right side. Neither word means increase or decrease on its own.",
       "Normal balances: assets and expenses increase with debits. Liabilities, equity, and revenue increase with credits.",
       "Double entry: every transaction touches at least two accounts, and total debits always equal total credits.",
-      "Accumulated depreciation is a contra asset: it carries a credit balance and reduces the asset it pairs with.",
-      "The most common beginner mistakes: reversing an entry, recording cash received as revenue when it is a loan or a customer prepayment, and putting depreciation straight against the asset account instead of the contra account."
+      "T accounts: accountants sketch an account as a T with the account name on top, debits on the left, credits on the right. Draw the accounts, place the amounts, and check that the debits and credits agree before recording anything.",
+      "Owner money moves through two entries of its own. A contribution (the owner puts personal money into the business) is debit Cash, credit Owner Capital, and equity grows. A draw (the owner takes money out for personal use) is debit Owner Drawings, credit Cash. Drawings is not an expense: a draw shrinks equity but never touches the income statement.",
+      "The three mistakes beginners make: recording only one side of an entry; flipping a side, such as debiting cash when money left; and a balanced entry into the wrong account, which keeps the totals equal while the reports stay quietly wrong. Balanced is necessary; it is not sufficient.",
+      "Extra reading (not covered in this video): accumulated depreciation is a contra asset: it carries a credit balance and reduces the asset it pairs with."
     ],
     "keyTerms": [
       {
@@ -123,23 +125,35 @@ export const LESSONS: Lesson[] = [
         "definition": "the side (debit or credit) that increases an account."
       },
       {
-        "term": "Contra account",
-        "definition": "an account that offsets a paired account, such as accumulated depreciation against equipment."
+        "term": "T account",
+        "definition": "a sketch of one account shaped like a T, with the account name on top, debits on the left, and credits on the right."
       },
       {
         "term": "Journal entry",
         "definition": "one complete recorded transaction with its debits, credits, and explanation."
       },
       {
+        "term": "Owner capital",
+        "definition": "the account that records money the owner puts into the business; contributions increase it with a credit."
+      },
+      {
+        "term": "Drawings",
+        "definition": "the account that records money the owner takes out of the business for personal use; it reduces equity and is not an expense."
+      },
+      {
+        "term": "Contra account",
+        "definition": "extra reading, not covered in this video: an account that offsets a paired account, such as accumulated depreciation against equipment."
+      },
+      {
         "term": "Compound entry",
-        "definition": "an entry with more than two lines, still requiring debits to equal credits."
+        "definition": "extra reading, not covered in this video: an entry with more than two lines, still requiring debits to equal credits."
       }
     ],
-    "anchorExample": "Three entries for one week at a bike shop: Buy parts for $5,000 on account. Debit Inventory $5,000, Credit Accounts Payable $5,000. Monthly depreciation on shop equipment, $400. Debit Depreciation Expense $400, Credit Accumulated Depreciation $400. Accrue wages earned by staff but not yet paid, $1,250. Debit Wages Expense $1,250, Credit Wages Payable $1,250. Check entry 2: after it posts, net income falls by $400 and the book value of equipment falls by $400, but cash does not move. Depreciation spreads a past cash cost across the periods that use the asset.",
+    "anchorExample": "A small design studio starts the week with $10,000 of equity and no debts, all of it sitting as cash and equipment (a teaching example with made-up numbers, the same one used in the video). Three entries happen: The studio pays $1,200 of rent. Debit Rent Expense $1,200, Credit Cash $1,200. A client pays $3,500 for finished work. Debit Cash $3,500, Credit Service Revenue $3,500. The studio buys a $900 computer on store credit. Debit Equipment $900, Credit Accounts Payable $900. Check the week: cash rose $2,300 net ($3,500 in minus $1,200 out) and equipment rose $900, so assets grew $3,200 in total. Liabilities grew $900. Equity grew $2,300 (revenue $3,500 minus rent expense $1,200). $900 + $2,300 = $3,200, so the equation holds. Ending position: Assets $13,200 = Liabilities $900 + Equity $12,300. A second practice example, separate from the design studio example used in the video: Three entries for one week at a bike shop: Buy parts for $5,000 on account. Debit Inventory $5,000, Credit Accounts Payable $5,000. Monthly depreciation on shop equipment, $400. Debit Depreciation Expense $400, Credit Accumulated Depreciation $400. Accrue wages earned by staff but not yet paid, $1,250. Debit Wages Expense $1,250, Credit Wages Payable $1,250. Check entry 2: after it posts, net income falls by $400 and the book value of equipment falls by $400, but cash does not move. Depreciation spreads a past cash cost across the periods that use the asset. Entry 2 uses the contra account from the extra reading above.",
     "walkAway": [
       "Memorize the normal balances; every entry is built from them.",
       "Debits must equal credits in every single entry, not just in total.",
-      "Depreciation is a noncash expense recorded through a contra asset, never by crediting the asset itself."
+      "Drawings is not an expense: an owner draw reduces equity and never appears on the income statement."
     ]
   },
   {
