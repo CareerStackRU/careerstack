@@ -220,7 +220,10 @@ export const LESSONS: Lesson[] = [
       "It must always satisfy Assets = Liabilities + Equity. That is where the name comes from.",
       "Current means expected to convert to cash, be used, or come due within one year. The current versus long term split is the most useful cut on the page.",
       "Assets are listed roughly in order of liquidity. Liabilities are listed roughly in order of due date.",
-      "Book values are historical costs adjusted by rules, not market values. A balance sheet is not a price tag for the business.",
+      "The funding mix on the claims side carries its own message: a business funded mostly by equity has owners who absorb the shocks, while a business funded mostly by liabilities has promised most of its future to lenders on a schedule it does not control. The proportion decides how much bad luck the business can survive.",
+      "The balance sheet records most things at historical cost, what was paid, not what they are worth today. A balance sheet is not a price tag for the business.",
+      "A famous brand built over many years may not appear on the sheet at all, because the company never bought it. Built, not bought: the camera only records what was purchased.",
+      "Retained earnings is the bridge between the two statements: each period's net income flows in and grows it, dividends paid to owners drain it back down, and a loss shrinks it.",
       "The current ratio (current assets divided by current liabilities) is a first pass liquidity check."
     ],
     "keyTerms": [
@@ -237,7 +240,7 @@ export const LESSONS: Lesson[] = [
         "definition": "accumulated profits kept in the business, not paid out as dividends."
       },
       {
-        "term": "Book value",
+        "term": "Book value (extra reading, not covered in this video)",
         "definition": "the recorded carrying amount of an asset after adjustments such as depreciation."
       },
       {
@@ -249,11 +252,12 @@ export const LESSONS: Lesson[] = [
         "definition": "current assets minus current liabilities."
       }
     ],
-    "anchorExample": "Assemble a balance sheet. Assets: Cash $20,000; Accounts Receivable $35,000; Inventory $45,000; Equipment $120,000 less Accumulated Depreciation $30,000, so equipment net $90,000. Total assets = $20,000 + $35,000 + $45,000 + $90,000 = $190,000. Liabilities: Accounts Payable $25,000; Notes Payable (long term) $60,000. Total liabilities = $85,000. Equity: Common Stock $70,000; Retained Earnings $35,000. Total equity = $105,000. Check: $85,000 + $105,000 = $190,000. The sheet balances. Current ratio: current assets are $20,000 + $35,000 + $45,000 = $100,000. Current liabilities are $25,000 (the note is long term). Ratio = $100,000 ÷ $25,000 = 4.0. Working capital = $100,000 − $25,000 = $75,000.",
+    "anchorExample": "A bakery that does not exist, on December 31, made-up numbers. Assets: Cash $8,000; Receivables $4,000; Inventory $6,000; Equipment $30,000. Total assets = $8,000 + $4,000 + $6,000 + $30,000 = $48,000. Liabilities: Supplier bills $5,000; a loan payment slice of $4,000 due this year; a long term loan of $15,000. Total liabilities = $5,000 + $4,000 + $15,000 = $24,000. Equity is the difference: $48,000 − $24,000 = $24,000. Check: $24,000 + $24,000 = $48,000. The sheet balances. Now read it like an analyst. Current assets are $8,000 + $4,000 + $6,000 = $18,000. Current liabilities are $5,000 + $4,000 = $9,000. Working capital = $18,000 − $9,000 = $9,000. Current ratio = $18,000 ÷ $9,000 = exactly 2 to 1: for every dollar this bakery must pay soon, it holds two dollars of resources arriving soon. Second practice example (separate from the bakery example used in the video; a larger company at a larger scale. Its equipment line is shown net of accumulated depreciation, a presentation the video does not use; that netting is extra reading beyond the video): Assemble a balance sheet. Assets: Cash $20,000; Accounts Receivable $35,000; Inventory $45,000; Equipment $120,000 less Accumulated Depreciation $30,000, so equipment net $90,000. Total assets = $20,000 + $35,000 + $45,000 + $90,000 = $190,000. Liabilities: Accounts Payable $25,000; Notes Payable (long term) $60,000. Total liabilities = $85,000. Equity: Common Stock $70,000; Retained Earnings $35,000. Total equity = $105,000. Check: $85,000 + $105,000 = $190,000. The sheet balances. Current ratio: current assets are $20,000 + $35,000 + $45,000 = $100,000. Current liabilities are $25,000 (the note is long term). Ratio = $100,000 ÷ $25,000 = 4.0. Working capital = $100,000 − $25,000 = $75,000.",
     "walkAway": [
       "Income statement covers a period; the balance sheet is a snapshot of one day.",
       "Always run the check: total assets must equal liabilities plus equity.",
-      "The current versus long term split tells you more than the totals do."
+      "The current versus long term split tells you more than the totals do.",
+      "Working capital shows whether the near future is covered: near term resources measured against near term bills."
     ]
   },
   {
