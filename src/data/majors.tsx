@@ -27,12 +27,13 @@ const iconClass = "h-7 w-7 sm:h-8 sm:w-8";
  * project or certification in these majors can be started or finished
  * today. The hubs and detail pages carry that framing.
  *
- * FOLLOW-UP SLOT (8 more certifications): each major currently lists one
- * Foundations certificate. The planned level 2 and level 3 certificates
- * (2 per major, 8 total) append to the END of that major's
- * `certifications` array below, nothing else changes: the hub cards,
- * the detail routes, and generateStaticParams all map over the array,
- * so appended certificates get cards and pages automatically.
+ * LEVEL 2 AND LEVEL 3 CERTIFICATES (appended Dec 23, 2026): each major
+ * now lists three certificates, its Foundations certificate plus the
+ * level 2 and level 3 certificates from the cert plans in
+ * ~/workspace/goals/career-stack-launch/files/cert-<major>-l2 and -l3.
+ * All three follow the same pathway (the roadmap helper below), and the
+ * hub cards, detail routes, and generateStaticParams map over the
+ * arrays, so every certificate gets a card and a page automatically.
  */
 
 export type MajorKey = "finance" | "accounting" | "marketing" | "management";
@@ -166,7 +167,158 @@ const financeCertifications: CatalogItem[] = [
       "CareerStack Certificate in Finance Foundations",
     ),
   },
-  // Level 2 and level 3 Finance certificates append here (see header note).
+  {
+    title: "CareerStack Certificate in Financial Statement Analysis and Modeling",
+    slug: "financial-statement-analysis-and-modeling",
+    description: [
+      "Go past reading statements to modeling them,",
+      "a linked three-statement model, forecasts, and scenarios.",
+    ],
+    difficulty: 3,
+    levelLabel: "Intermediate",
+    icon: <ClipboardListIcon className={iconClass} />,
+    overview:
+      "The intermediate step in the Finance track, taken after the CareerStack Certificate in Finance Foundations. This certificate goes from reading statements to working them: normalizing reported earnings, decomposing returns with DuPont, then building a real three-statement model in Excel, income statement, balance sheet, and cash flow statement linked so the model has to balance, and finishing with forecasting, scenarios, and a first valuation read off your own model. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This is a CareerStack course completion certificate; it is not the FMVA designation, and it does not prepare you for the FMVA, CFA, or CFP exams.",
+    highlights: [
+      "Normalizing earnings: removing one-time items, after tax, before you analyze anything",
+      "DuPont decomposition, common-size statements, and the cash conversion cycle",
+      "Excel modeling craft: separated inputs, consistent formulas, and balance checks that catch errors",
+      "Building the three linked statements: forecast, schedules, and the tie that makes it balance",
+      "Forecast error and bias, and base, bull, and bear scenarios with sensitivity tables",
+      "Reading a first DCF value off a finished model, cross-checked against a multiple",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Statements at Analyst Depth",
+          detail:
+            "Normalizing earnings and cleaning reported numbers, so you analyze the business that repeats.",
+        },
+        {
+          title: "Advanced Ratio and Trend Analysis",
+          detail:
+            "DuPont decomposition, common-size statements, and the cash conversion cycle.",
+        },
+        {
+          title: "Excel for Modeling",
+          detail:
+            "Model structure, formatting conventions, and the checks that flag a broken model.",
+        },
+        {
+          title: "Building the Income Statement Forecast",
+          detail:
+            "Forecasting from price and volume drivers through margins to gross profit.",
+        },
+        {
+          title: "Building the Balance Sheet",
+          detail:
+            "Working capital schedules, the PP&E roll-forward, depreciation, and debt.",
+        },
+        {
+          title: "Building the Cash Flow Statement and Making the Model Balance",
+          detail:
+            "Linking the three statements, handling circularity, and finding the break when they disagree.",
+        },
+        {
+          title: "Forecasting Under Uncertainty",
+          detail:
+            "Forecast error vs. bias, seasonality, and correcting a systematically biased forecast.",
+        },
+        {
+          title: "Scenario and Sensitivity Analysis",
+          detail:
+            "Base, bull, and bear cases, one-variable data tables, and operating leverage.",
+        },
+        {
+          title: "From Model to Decision",
+          detail:
+            "A first DCF read off your own model, a multiple cross-check, and the model's stated limits.",
+        },
+      ],
+      [
+        "statements at analyst depth, advanced ratios, and Excel modeling craft",
+        "building the three linked statements",
+        "forecasting, scenarios, and reading a decision off the model",
+      ],
+      "CareerStack Certificate in Financial Statement Analysis and Modeling",
+    ),
+  },
+  {
+    title: "CareerStack Certificate in Investment and Portfolio Analysis",
+    slug: "investment-and-portfolio-analysis",
+    description: [
+      "Analyze securities and build portfolios,",
+      "valuation, allocation, and a full capstone portfolio review.",
+    ],
+    difficulty: 4,
+    levelLabel: "Advanced",
+    icon: <GlobeIcon className={iconClass} />,
+    overview:
+      "The advanced capstone of the Finance track, taken after Finance Foundations. This certificate teaches how investment professionals analyze securities and review portfolios: fundamental analysis that ends in a stated view, DCF and multiples valuation, bond duration and credit, CAPM and the efficient frontier, asset allocation and rebalancing, hedging basics, the behavioral biases that make investors their own risk, and performance measurement, ending in a complete worked portfolio review. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. Be clear on what this is: a CareerStack course completion certificate. It is not investment advice, nothing in it recommends buying or selling any real security, every worked example uses invented teaching numbers, and it does not prepare you for the CFA, CIPM, or CAIA exams or qualify you to manage money or advise clients.",
+    highlights: [
+      "Security analysis in a fixed order: growth, profitability, cash quality, balance sheet, and the bear case",
+      "DCF valuation with terminal value, and multiples that hold up under a sensitivity check",
+      "Duration, yield, and credit spreads: what a bond's price is really telling you",
+      "CAPM, portfolio beta, and what diversification can and cannot do",
+      "Target allocations, rebalancing trades, and what a hedge costs and gives up",
+      "Sharpe, Treynor, and alpha, plus a full capstone portfolio review against a benchmark",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Security Analysis: From Statements to a View",
+          detail:
+            "The analyst's checklist, free cash flow and cash conversion, moats, and stating the bear case.",
+        },
+        {
+          title: "Equity Valuation in Depth: DCF and Multiples That Hold Up",
+          detail:
+            "Building a DCF with terminal value, and converting enterprise value to a per share value.",
+        },
+        {
+          title: "Fixed Income Analysis: Yield, Duration, and Credit",
+          detail:
+            "Macaulay and modified duration, price moves from yield moves, and what a credit spread pays for.",
+        },
+        {
+          title: "Portfolio Theory in Practice: CAPM and the Efficient Frontier",
+          detail:
+            "Expected return from beta, and the frontier that diversification actually reaches.",
+        },
+        {
+          title: "Asset Allocation and Portfolio Construction",
+          detail:
+            "Turning an investor profile into a target allocation, and computing the rebalancing trades.",
+        },
+        {
+          title: "Risk Management: Hedging and Derivatives Basics",
+          detail:
+            "How futures and options hedge a position, what the payoff looks like, and what hedging gives up.",
+        },
+        {
+          title: "Behavioral Finance: The Investor Is the Risk",
+          detail:
+            "Loss aversion, overconfidence, herding, and anchoring, and the return needed to recover from a loss.",
+        },
+        {
+          title: "Performance Measurement and Attribution",
+          detail:
+            "Sharpe, Treynor, and Jensen's alpha, fair benchmarks, and splitting returns into allocation and selection.",
+        },
+        {
+          title: "The Full Portfolio Review",
+          detail:
+            "The capstone: performance, risk, and drift on one model portfolio, ending in rebalancing trades and a written verdict.",
+        },
+      ],
+      [
+        "security analysis, valuation, and fixed income",
+        "portfolio theory, allocation, and hedging",
+        "behavioral finance, performance measurement, and the capstone review",
+      ],
+      "CareerStack Certificate in Investment and Portfolio Analysis",
+    ),
+  },
 ];
 
 const financeProjects: CatalogItem[] = [
@@ -373,7 +525,158 @@ const accountingCertifications: CatalogItem[] = [
       "CareerStack Certificate in Accounting Foundations",
     ),
   },
-  // Level 2 and level 3 Accounting certificates append here (see header note).
+  {
+    title: "CareerStack Certificate in Financial Reporting in Depth",
+    slug: "financial-reporting-in-depth",
+    description: [
+      "Learn the harder reporting rules, revenue, leases,",
+      "bonds, and EPS, and how to read behind the numbers.",
+    ],
+    difficulty: 3,
+    levelLabel: "Intermediate",
+    icon: <ClipboardListIcon className={iconClass} />,
+    overview:
+      "The intermediate step in the Accounting track, taken after the CareerStack Certificate in Accounting Foundations. Foundations taught the statements; this certificate teaches the harder rules that produce them: the five-step revenue recognition model and its judgment calls, inventory methods and their effects, depreciation and impairment choices, leases under ASC 842, bond premiums and discounts, earnings per share, and finally earnings quality, reading statements the way someone hunting for managed numbers reads them. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This certificate teaches intermediate reporting literacy; it does not prepare or qualify anyone for the CPA or CMA exams or any license.",
+    highlights: [
+      "The five-step revenue model run on a bundled contract, price allocated by standalone selling prices",
+      "The classic revenue judgment calls: gross vs. net, variable consideration, returns, bill-and-hold",
+      "FIFO, LIFO, and weighted average, and how the choice moves profit, taxes, and the balance sheet",
+      "Depreciation methods, impairment, and disposals, from acquisition to the gain or loss on sale",
+      "Lease classification under ASC 842, and bonds at a premium or discount, amortized properly",
+      "Basic EPS, and the earnings management patterns: channel stuffing, cookie jar reserves, big baths",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Revenue Recognition: The Five-Step Model",
+          detail:
+            "Identify the contract and its obligations, price it, allocate, and recognize as you perform.",
+        },
+        {
+          title: "Revenue Judgment Calls",
+          detail:
+            "Gross vs. net for agents, variable consideration, rights of return, and bill-and-hold arrangements.",
+        },
+        {
+          title: "Inventory Methods and Their Effects",
+          detail:
+            "FIFO, LIFO, and weighted average, the LIFO reserve, and what the choice does to profit and taxes.",
+        },
+        {
+          title: "Long-Lived Assets and Depreciation Choices",
+          detail:
+            "Capitalize the right costs, then straight line, double declining balance, and units of production.",
+        },
+        {
+          title: "Impairment, Disposals, and Write-Downs",
+          detail:
+            "Testing for impairment, and recording the disposal gain or loss when an asset leaves.",
+        },
+        {
+          title: "Leases at a Working Level",
+          detail:
+            "Finance vs. operating classification under ASC 842, the opening liability and right-of-use asset.",
+        },
+        {
+          title: "Debt Reporting: Bonds, Premiums, and Discounts",
+          detail:
+            "Issuing bonds above or below face, effective interest amortization, and early retirement of debt.",
+        },
+        {
+          title: "Equity Reporting and Earnings Per Share",
+          detail:
+            "Stock issuances, treasury stock, dividends, splits, and computing basic earnings per share.",
+        },
+        {
+          title: "Earnings Quality: Reading Behind the Numbers",
+          detail:
+            "Profit vs. operating cash flow, and the classic earnings management patterns and their red flags.",
+        },
+      ],
+      [
+        "the revenue model, revenue judgment calls, and inventory methods",
+        "long-lived assets, impairment, and leases",
+        "debt and equity reporting, EPS, and earnings quality",
+      ],
+      "CareerStack Certificate in Financial Reporting in Depth",
+    ),
+  },
+  {
+    title: "CareerStack Certificate in Audit, Controls, and Forensic Accounting",
+    slug: "audit-controls-and-forensic-accounting",
+    description: [
+      "Learn how audits actually work, evidence, sampling,",
+      "controls, fraud schemes, and how real cases were caught.",
+    ],
+    difficulty: 4,
+    levelLabel: "Advanced",
+    icon: <ClipboardCheckIcon className={iconClass} />,
+    overview:
+      "The advanced capstone of the Accounting track, taken after Accounting Foundations. This certificate teaches the working methods of audit and forensic accounting: the audit risk model and materiality, evidence and assertions, sampling, testing internal controls, the fraud triangle, the major fraud schemes scheme by scheme, forensic techniques, data analytics over full populations, and finally how Enron, WorldCom, Wirecard, Luckin Coffee, and Madoff were actually caught, told from the public record. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This is a CareerStack course completion certificate; it does not prepare or qualify anyone for the CFE, CIA, or CPA exams or any license, and signing audit opinions stays with licensed CPAs.",
+    highlights: [
+      "The audit risk model, and why detection risk is the only lever the auditor owns",
+      "Materiality in depth: overall, performance, and the small numbers that are material anyway",
+      "Evidence matched to assertions, and attribute and monetary unit sampling, worked end to end",
+      "Testing controls, and the deficiency ladder from control deficiency to material weakness",
+      "The fraud triangle, the major schemes, and journal entry tests aimed at management override",
+      "Forensic techniques and audit analytics: chain of custody, Benford's law, full population testing",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Audit Risk and Materiality in Depth",
+          detail:
+            "The audit risk model, and overall vs. performance materiality, including qualitative materiality.",
+        },
+        {
+          title: "Audit Evidence and Assertions",
+          detail:
+            "The assertion framework, the evidence reliability hierarchy, and why direction of testing matters.",
+        },
+        {
+          title: "Sampling for Auditors",
+          detail:
+            "Attribute sampling for controls, monetary unit sampling for balances, and projecting misstatements.",
+        },
+        {
+          title: "Testing Internal Controls",
+          detail:
+            "Design vs. operating effectiveness, walkthroughs, and the ladder from deficiency to material weakness.",
+        },
+        {
+          title: "The Fraud Triangle and Fraud Risk Assessment",
+          detail:
+            "Pressure, opportunity, rationalization, and management override as a standing risk on every audit.",
+        },
+        {
+          title: "Fraud Schemes in Depth",
+          detail:
+            "Fraudulent reporting, asset misappropriation, and corruption, scheme by scheme through the books.",
+        },
+        {
+          title: "Forensic Accounting Techniques",
+          detail:
+            "Chain of custody, interview sequencing, and the net worth and source and application methods.",
+        },
+        {
+          title: "Data Analytics in Audit",
+          detail:
+            "Full population testing, journal entry analytics, Benford's law and its limits, duplicate and gap tests.",
+        },
+        {
+          title: "How Real Cases Were Caught",
+          detail:
+            "Enron, WorldCom, Wirecard, Luckin Coffee, and Madoff, and the procedure that would have caught each earlier.",
+        },
+      ],
+      [
+        "audit risk and materiality, evidence and assertions, and sampling",
+        "testing controls, the fraud triangle, and fraud schemes",
+        "forensic techniques, audit analytics, and how real cases were caught",
+      ],
+      "CareerStack Certificate in Audit, Controls, and Forensic Accounting",
+    ),
+  },
 ];
 
 const accountingProjects: CatalogItem[] = [
@@ -577,7 +880,158 @@ const marketingCertifications: CatalogItem[] = [
       "CareerStack Certificate in Marketing Foundations",
     ),
   },
-  // Level 2 and level 3 Marketing certificates append here (see header note).
+  {
+    title: "CareerStack Certificate in Digital Marketing and Analytics",
+    slug: "digital-marketing-and-analytics",
+    description: [
+      "Learn how digital channels actually work, ad auctions,",
+      "SEO, email, and measurement that does not lie to you.",
+    ],
+    difficulty: 3,
+    levelLabel: "Intermediate",
+    icon: <ChartIcon className={iconClass} />,
+    overview:
+      "The intermediate step in the Marketing track, taken after the CareerStack Certificate in Marketing Foundations. Foundations taught the discipline; this certificate teaches the digital machinery underneath it: how ad auctions really price a click, search advertising built on intent, paid social and programmatic buying, how search engines rank, content run as a system, email lifecycle marketing, and then the measurement layer, social analytics, clean A/B testing, and attribution with its over-claiming named. The mechanics transfer across platforms, so this certificate names no platform and is not a Google or Meta credential. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn.",
+    highlights: [
+      "Ad auctions: bid times quality sets the rank, and the winner pays the runner-up's price",
+      "Search campaigns structured around intent, match types, negatives, and the search terms report",
+      "Paid social priced in CPM, reach and frequency, and fixing creative fatigue",
+      "Crawl, index, rank: diagnosing whether a search problem is indexation, intent, or authority",
+      "Content as a system and email as a lifecycle, triggered flows matched to subscriber stage",
+      "A/B tests with honest significance, and attribution models, including why platforms over-claim",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Paid Media Mechanics: How Auctions Actually Work",
+          detail:
+            "Bid times quality sets ad rank, and the winner pays just enough to beat the next rank.",
+        },
+        {
+          title: "Search Advertising in Depth",
+          detail:
+            "Campaigns structured around intent, match types and negative keywords used deliberately.",
+        },
+        {
+          title: "Paid Social and Programmatic Buying",
+          detail:
+            "CPM pricing, reach and frequency, and recognizing and fixing creative fatigue.",
+        },
+        {
+          title: "SEO: How Search Engines Rank",
+          detail:
+            "Crawl, index, rank, and diagnosing indexation, intent mismatch, and authority problems.",
+        },
+        {
+          title: "Content Systems",
+          detail:
+            "Pillars, repurposing, and a calendar that compounds instead of filling dates.",
+        },
+        {
+          title: "Email Lifecycle Marketing",
+          detail:
+            "Triggered flows matched to subscriber stage, segmentation, and deliverability that protects the list.",
+        },
+        {
+          title: "Social Analytics in Depth",
+          detail:
+            "Reading performance by cohort and share of voice, and what a rising engagement rate can hide.",
+        },
+        {
+          title: "Experimentation and A/B Testing",
+          detail:
+            "A real hypothesis, one variable, a pre-set run rule, and an honest read of significance.",
+        },
+        {
+          title: "Attribution and Measurement Honesty",
+          detail:
+            "How attribution models split credit, why platform reports over-claim, and what incrementality proves.",
+        },
+      ],
+      [
+        "paid media mechanics, search advertising, and paid social",
+        "SEO, content systems, and email lifecycle marketing",
+        "social analytics, A/B testing, and attribution honesty",
+      ],
+      "CareerStack Certificate in Digital Marketing and Analytics",
+    ),
+  },
+  {
+    title: "CareerStack Certificate in Brand Strategy and Campaign Leadership",
+    slug: "brand-strategy-and-campaign-leadership",
+    description: [
+      "Lead brand and campaign decisions, architecture,",
+      "pricing, budgets, agencies, and measuring brand over time.",
+    ],
+    difficulty: 4,
+    levelLabel: "Advanced",
+    icon: <CameraIcon className={iconClass} />,
+    overview:
+      "The advanced capstone of the Marketing track, taken after Marketing Foundations. This certificate covers the decisions senior marketers own: brand architecture and portfolio roles, positioning defended under competition, pricing treated as a marketing decision, integrated campaign planning around one idea, budgets built by objective-and-task, leading agencies on briefs, fees, and scope, managing a live budget against kill criteria set in advance, and measuring brand over time instead of by last click. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This is a CareerStack course completion certificate; it is not an AMA credential and claims no affiliation with the AMA or any other body.",
+    highlights: [
+      "Brand architecture chosen on transfer, conflict, and cost, and a portfolio role for every brand",
+      "Defending a position, spotting the parity trap, and repositioning with its real costs named",
+      "Pricing as a marketing decision: elasticity, good-better-best, and defending a premium with proof",
+      "One idea across every touchpoint, and unduplicated reach computed across channels",
+      "Budgets by objective-and-task, share of voice vs. share of market, and arguing spend through a dip",
+      "Agency briefs and fee models, kill criteria set before launch, and brand trackers read for diagnosis",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Brand Architecture: Branded House, House of Brands, and Everything Between",
+          detail:
+            "Choosing the structure on transfer, conflict, and cost, and counting what every extra name costs.",
+        },
+        {
+          title: "Portfolio Roles and Brand Stretch: Extensions, Flankers, and Cannibalization",
+          detail:
+            "Assigning each brand a job, judging extensions, and computing volume after cannibalization.",
+        },
+        {
+          title: "Positioning Under Competition: Defending, Repositioning, and the Parity Trap",
+          detail:
+            "Defending a position against a challenger, and the real cost of moving one.",
+        },
+        {
+          title: "Pricing as a Marketing Decision: Signal, Architecture, and the Premium Defense",
+          detail:
+            "Elasticity, good-better-best tiers, and protecting a premium with proof instead of discounts.",
+        },
+        {
+          title: "Integrated Campaign Planning: One Idea, Every Touchpoint",
+          detail:
+            "Sequencing touchpoints around one idea, and computing unduplicated reach.",
+        },
+        {
+          title: "Setting the Campaign Budget: Objective-and-Task, Share of Voice, and the Dip",
+          detail:
+            "Building the budget from the objective, and arguing it through a sales dip.",
+        },
+        {
+          title: "Leading Agencies: Briefs, Fees, and Scope",
+          detail:
+            "Leadership-level briefs, fee models compared on real numbers, and scope controlled in writing.",
+        },
+        {
+          title: "In-Flight Budget Management: Reallocation, Kill Criteria, and Contingency",
+          detail:
+            "Kill criteria set before launch, reallocating on evidence, and using contingency without panic.",
+        },
+        {
+          title: "Measuring Brand Over Time: Trackers, Premium, and the Long Game",
+          detail:
+            "Reading a tracker for the real diagnosis, tracking price premium, and defending brand spend.",
+        },
+      ],
+      [
+        "brand architecture, portfolio roles, and positioning under competition",
+        "pricing, integrated campaign planning, and setting the budget",
+        "leading agencies, in-flight budget management, and measuring brand over time",
+      ],
+      "CareerStack Certificate in Brand Strategy and Campaign Leadership",
+    ),
+  },
 ];
 
 const marketingProjects: CatalogItem[] = [
@@ -787,7 +1241,158 @@ const managementCertifications: CatalogItem[] = [
       "CareerStack Certificate in Management Foundations",
     ),
   },
-  // Level 2 and level 3 Management certificates append here (see header note).
+  {
+    title: "CareerStack Certificate in Leading Teams and People",
+    slug: "leading-teams-and-people",
+    description: [
+      "Lead people day to day, delegation, coaching,",
+      "hard conversations, hiring, and change that sticks.",
+    ],
+    difficulty: 3,
+    levelLabel: "Intermediate",
+    icon: <NetworkIcon className={iconClass} />,
+    overview:
+      "The intermediate step in the Management track, taken after the CareerStack Certificate in Management Foundations. Foundations covered the discipline at a first pass; this certificate goes deeper on the daily craft of leading teams and people: delegation calibrated by authority level, coaching that builds capability instead of dependence, hard conversations landed and documented, conflict diagnosed before it is treated, hiring run in depth, performance systems run fairly, meetings that earn their cost, projects run day to day, and change led through its adoption curve. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This is a certificate of completion in the people work every line manager does; it is not the ICPM Certified Supervisor credential, and it does not teach the HR profession's body of knowledge.",
+    highlights: [
+      "Delegation with the authority level named out loud, and reverse delegation coached, not absorbed",
+      "Coaching conversations on the GROW structure, and development built into real assignments",
+      "Hard conversations opened, landed, and documented, and conflict diagnosed as task, process, or relationship",
+      "Hiring in depth: job analysis, independent scorecards, work samples, and a 30-60-90 plan",
+      "Performance systems: cascaded goals, calibration, rating errors, and fair improvement plans",
+      "Meetings that earn their time, projects run on RACI and a risk log, and change led to adoption",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Delegation That Actually Works",
+          detail:
+            "Authority levels named out loud, the brief as the work, and reverse delegation coached back.",
+        },
+        {
+          title: "Coaching and Developing People",
+          detail:
+            "The GROW conversation, and development built into stretch assignments instead of courses.",
+        },
+        {
+          title: "Feedback and Hard Conversations at Depth",
+          detail:
+            "Opening and landing a hard conversation, and leaving with an agreed, documented next step.",
+        },
+        {
+          title: "Conflict: Diagnosis and Resolution",
+          detail:
+            "Task, process, or relationship: diagnosing the conflict before choosing how to resolve it.",
+        },
+        {
+          title: "Hiring in Depth",
+          detail:
+            "Job analysis, independent scorecards, work samples, structured references, and onboarding.",
+        },
+        {
+          title: "Performance Systems",
+          detail:
+            "Cascaded goals, calibration, common rating errors, and improvement plans with real support.",
+        },
+        {
+          title: "Running Meetings That Earn Their Time",
+          detail:
+            "Designing meetings that earn their cost, and replacing the ones that should be documents.",
+        },
+        {
+          title: "Running Projects Day to Day",
+          detail:
+            "Scope, milestones, RACI, a risk log, a critical path, and honest status.",
+        },
+        {
+          title: "Leading Change",
+          detail:
+            "The adoption curve: diagnosing resistance, sequencing communication, and creating early wins.",
+        },
+      ],
+      [
+        "delegation, coaching, and hard conversations",
+        "conflict, hiring in depth, and performance systems",
+        "meetings, running projects, and leading change",
+      ],
+      "CareerStack Certificate in Leading Teams and People",
+    ),
+  },
+  {
+    title: "CareerStack Certificate in Strategy and Operations Management",
+    slug: "strategy-and-operations-management",
+    description: [
+      "Run strategy and operations at the top level,",
+      "five forces, capacity, quality, and an integrated capstone case.",
+    ],
+    difficulty: 4,
+    levelLabel: "Advanced",
+    icon: <BriefcaseIcon className={iconClass} />,
+    overview:
+      "The advanced capstone of the Management track, taken after Management Foundations. This certificate treats strategy and operations as analysis, not slogans: five forces and the value chain, growth judged by the better-off and best-owner tests, strategy execution, capacity and make-or-buy decisions, quality systems and the cost of quality, financial literacy for managers, change at scale, and governance and ethics, all threaded through one fictional company, Meridian Home Goods, whose invented numbers carry the worked examples and the final capstone case. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final test to earn the certificate for your portfolio and LinkedIn. This is a certificate of completion; it does not prepare you for the ICPM Certified Manager exams and claims no affiliation with ICPM or any university program.",
+    highlights: [
+      "Five forces and the value chain: finding where the industry's profit pool sits, and why",
+      "Growth judged by the better-off and best-owner tests, with synergies named and priced",
+      "Strategy execution: objectives, measures, and budgets that actually move",
+      "Capacity and make-or-buy decisions made on utilization, constraint, and cost numbers",
+      "Cost of quality and defects per million: where the next quality dollar should go",
+      "One fictional company, Meridian Home Goods, analyzed across all nine videos into a capstone case",
+    ],
+    roadmap: foundationsRoadmap(
+      [
+        {
+          title: "Competitive Strategy in Depth",
+          detail:
+            "Five forces rated from evidence, the profit pool, and advantage located in activities and their fit.",
+        },
+        {
+          title: "Growth and Corporate Strategy",
+          detail:
+            "Diversification, vertical integration, and acquisitions judged by the better-off and best-owner tests.",
+        },
+        {
+          title: "Strategy Execution and Measurement",
+          detail:
+            "Translating strategy into objectives, measures, and budgets, and spotting execution failures.",
+        },
+        {
+          title: "Operations Strategy and Capacity Decisions",
+          detail:
+            "Utilization, constraints, and make-or-buy decided on numbers rather than instinct.",
+        },
+        {
+          title: "Quality Systems and Lean at Scale",
+          detail:
+            "Cost of quality breakdowns and defects per million, and where the next quality dollar goes.",
+        },
+        {
+          title: "Financial Literacy for Managers",
+          detail:
+            "The three statements read together, the cash conversion cycle, and NPV for project decisions.",
+        },
+        {
+          title: "Leading Organizational Change at Scale",
+          detail:
+            "Change as a sequence: urgency, coalition, short-term wins, and anchoring what sticks.",
+        },
+        {
+          title: "Governance, Ethics, and Risk",
+          detail:
+            "Governance weaknesses and incentive designs that predictably produce misconduct.",
+        },
+        {
+          title: "The Capstone Case: Meridian Home Goods",
+          detail:
+            "One company from diagnosis to a sequenced, quantified recommendation with owners and risks.",
+        },
+      ],
+      [
+        "competitive strategy, growth and corporate strategy, and execution",
+        "operations strategy, quality systems, and financial literacy for managers",
+        "change at scale, governance and ethics, and the capstone case",
+      ],
+      "CareerStack Certificate in Strategy and Operations Management",
+    ),
+  },
 ];
 
 const managementProjects: CatalogItem[] = [
