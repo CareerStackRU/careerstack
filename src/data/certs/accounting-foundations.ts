@@ -58,7 +58,7 @@ export const LESSONS: Lesson[] = [
     "title": "The Accounting Cycle",
     "youtubeId": null,
     "coreConcepts": [
-      "The cycle turns raw transactions into statements in a fixed order: analyze, journalize, post, trial balance, adjust, adjusted trial balance, statements, close.",
+      "The cycle turns raw transactions into statements in a fixed order of nine steps: 1. Evidence: every transaction starts with a source document, such as a receipt, an invoice, or a bank alert; no document, no entry. 2. Analyze: examine the source document to decide which accounts the event affects and for how much. 3. Journal: record the entry in the journal, in the order it happened. 4. Post: copy each journal line into its ledger account. 5. Ledger: the record organized by account, so each account shows its running balance. 6. Trial balance: list every account's balance and prove the totals match. 7. Adjust: record adjusting entries for timing items, then prove the adjusted balances with an adjusted trial balance. 8. Statements: build the financial statements from the adjusted balances. 9. Close: empty the revenue and expense accounts into equity, so the next period starts counting from zero.",
       "The journal is the chronological record. Every entry shows date, accounts, debits, credits, and a short explanation.",
       "The ledger is the record organized by account. Posting copies each journal line into its account.",
       "A trial balance lists every account's balance and proves total debits equal total credits.",
@@ -91,7 +91,7 @@ export const LESSONS: Lesson[] = [
         "definition": "the span of time a set of statements covers."
       }
     ],
-    "anchorExample": "Build a trial balance for a small studio. Account balances after posting: Debits: Cash $8,000; Accounts Receivable $3,500; Supplies $900; Equipment $12,000; Rent Expense $1,600. Total debits = $8,000 + $3,500 + $900 + $12,000 + $1,600 = $26,000. Credits: Accounts Payable $2,400; Common Stock $15,000; Service Revenue $8,600. Total credits = $2,400 + $15,000 + $8,600 = $26,000. Debits equal credits, so the trial balance balances. Note that Rent Expense sits on the debit side: expenses carry debit balances, which is why they appear in the debit column even though they reduce equity.",
+    "anchorExample": "A second practice example, separate from the coffee cart example used in the video: Build a trial balance for a small studio. Account balances after posting: Debits: Cash $8,000; Accounts Receivable $3,500; Supplies $900; Equipment $12,000; Rent Expense $1,600. Total debits = $8,000 + $3,500 + $900 + $12,000 + $1,600 = $26,000. Credits: Accounts Payable $2,400; Common Stock $15,000; Service Revenue $8,600. Total credits = $2,400 + $15,000 + $8,600 = $26,000. Debits equal credits, so the trial balance balances. Note that Rent Expense sits on the debit side: expenses carry debit balances, which is why they appear in the debit column even though they reduce equity.",
     "walkAway": [
       "Journal first (by date), ledger second (by account), trial balance third (proof of equality).",
       "A balanced trial balance is a math check, not a correctness guarantee.",
