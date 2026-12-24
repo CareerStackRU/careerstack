@@ -18,7 +18,9 @@ export const LESSONS: Lesson[] = [
       "A performance obligation is distinct when the customer can benefit from the good or service on its own and it is separately identifiable from the other promises in the contract. A machine and a service plan it can run without are usually two obligations. Installation that fundamentally customizes the machine may merge with it into one.",
       "An obligation is satisfied over time when the customer simultaneously receives and consumes the benefit (a monthly service), when the work creates or improves an asset the customer controls, or when the asset has no alternative use and the seller has an enforceable right to payment for work done. Otherwise it is satisfied at a point in time, usually delivery.",
       "A contract liability (unearned or deferred revenue) is recorded when the customer pays before the seller performs. A contract asset or receivable is recorded when the seller performs before the right to payment is unconditional.",
-      "The allocation step is where bundle discounts land: a discount is spread across obligations in proportion to standalone prices unless it clearly belongs to one obligation."
+      "The allocation step is where bundle discounts land: a discount is spread across obligations in proportion to standalone prices unless it clearly belongs to one obligation.",
+      "Step one is a real gate, not a formality: a contract counts only when both sides have approved it, the rights and the payment terms are identifiable, the deal has commercial substance, and collection is probable. A handshake with a customer who plainly cannot pay is not step one material.",
+      "Contracts change after signing. A modification that adds distinct goods or services at prices reflecting their standalone selling prices is treated as a separate new contract. A modification that does not meet that test is folded into the original contract, sometimes rewriting revenue already booked. The five steps rerun every time the deal itself changes."
     ],
     "keyTerms": [
       {
@@ -44,6 +46,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Distinct",
         "definition": "a good or service the customer can benefit from on its own and that is separately identifiable from other promises in the contract."
+      },
+      {
+        "term": "Contract modification",
+        "definition": "a change to an approved contract's scope or price; treated as a separate contract when it adds distinct goods at prices reflecting their standalone selling prices, and folded into the original contract otherwise."
       }
     ],
     "anchorExample": "A software company signs a contract for $13,500 covering implementation work plus a 12 month subscription. The implementation sells separately for $3,000 and the subscription sells separately for $12,000. Total standalone prices: $3,000 + $12,000 = $15,000. Subscription share: $12,000 / $15,000 = 80 percent. Allocated price: 80 percent of $13,500 = $10,800. Implementation share: $3,000 / $15,000 = 20 percent. Allocated price: 20 percent of $13,500 = $2,700. Check: $10,800 + $2,700 = $13,500, the full contract price. The implementation is completed at the start of the contract, so its $2,700 is recognized at that point in time. The subscription is satisfied over time: $10,800 / 12 months = $900 of revenue per month. If the customer paid the full $13,500 up front, the company would start with a $13,500 contract liability and draw it down as it performs: $2,700 at implementation, then $900 a month.",
@@ -63,7 +69,8 @@ export const LESSONS: Lesson[] = [
       "Sales with a right of return: the seller recognizes revenue only for the goods it expects not to come back, records a refund liability for the expected returns, and records a returns asset for the cost of goods it expects to recover.",
       "Bill-and-hold: revenue before physical delivery is allowed only when strict criteria are met: a substantive reason for the arrangement, the product is identified separately as the customer's, it is ready for transfer, and the seller cannot use it or sell it to someone else.",
       "Contract costs: incremental costs of obtaining a contract (such as a sales commission) are capitalized and amortized when the contract is longer than a year, rather than expensed immediately.",
-      "Each of these judgments is disclosed in the revenue note of a real 10-K, which is where a reader checks whether a company's growth is built on generous calls."
+      "The financing component: when a customer pays long before delivery, or long after, part of the price is really interest for the wait, and it is separated from revenue when the gap is significant. A customer paying two years early is partly lending the company money, so some of that price is interest expense, not revenue. Paying long after delivery flips it: part of the price is interest income the company earns by financing the customer. Gaps of twelve months or less get a practical expedient and skip the split.",
+      "Each of these judgments is disclosed in the revenue note of a real 10-K, and a reader hunts four things there: disaggregated revenue (growth broken into lines that make sense, not one flattering total), contract balances (how much customers prepaid and how much performance is still owed), remaining performance obligations (the contracted backlog waiting to be earned), and the significant judgments section, where the company describes its own calls. Aggressive companies describe them in the smallest print they can get away with, which is itself information."
     ],
     "keyTerms": [
       {
@@ -89,6 +96,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Bill-and-hold",
         "definition": "an arrangement where the seller bills the customer and holds the product, which the customer has accepted, for later delivery."
+      },
+      {
+        "term": "Financing component",
+        "definition": "the interest element hiding inside a contract price when payment and performance sit far apart in time, separated from revenue when the gap is significant."
       }
     ],
     "anchorExample": "A marketplace sells a hotel room night for $500. The marketplace keeps a 10 percent commission and sends the rest to the hotel. The hotel controls the room, sets the service, and bears the fulfillment risk. The marketplace is an agent. Marketplace revenue is the commission only: 10 percent of $500 = $50, reported net. The $450 sent to the hotel is never the marketplace's revenue. If the same company bought room nights in bulk, held the inventory risk, and set its own resale prices, it would be a principal: revenue of $500 gross and a $450 cost. Same $50 of profit, a tenfold difference in reported revenue. This is why gross versus net is one of the most consequential presentation calls in reporting. Second check, right of return: a seller ships 500 units at $40 each and expects 5 percent to be returned. Revenue is recognized on the 95 percent expected to stay sold: 500 × $40 × 0.95 = $19,000, with a refund liability of $1,000 for the rest.",
@@ -109,7 +120,8 @@ export const LESSONS: Lesson[] = [
       "Weighted average: every unit is costed at the average cost of goods available, landing between FIFO and LIFO on every measure.",
       "The LIFO conformity rule: a US company that uses LIFO on its tax return must also use LIFO in its financial statements. The tax benefit cannot be taken while showing investors FIFO profits.",
       "The LIFO reserve is the disclosed difference between LIFO inventory and what inventory would be under FIFO. Analysts add it back: FIFO inventory = LIFO inventory + LIFO reserve. A liquidation of old LIFO layers can spike profit when old cheap costs flow into cost of goods sold.",
-      "Inventory is written down when net realizable value falls below cost (for FIFO and weighted average) and the write down cannot be reversed under US GAAP."
+      "Inventory is written down when net realizable value falls below cost (for FIFO and weighted average) and the write down cannot be reversed under US GAAP.",
+      "Inventory turnover and days on hand are the speedometer: they translate the method into operations. Inventory piling up faster than sales grow is a warning under any method, because unsold stock is where optimistic forecasts go to be stored."
     ],
     "keyTerms": [
       {
@@ -139,6 +151,14 @@ export const LESSONS: Lesson[] = [
       {
         "term": "LIFO liquidation",
         "definition": "selling into old, low cost LIFO layers, which drops those costs into cost of goods sold and inflates profit."
+      },
+      {
+        "term": "Inventory turnover",
+        "definition": "how many times inventory is sold and replaced in a period, computed as cost of goods sold divided by average inventory."
+      },
+      {
+        "term": "Days on hand",
+        "definition": "the average number of days inventory sits before it sells; the inverse view of turnover."
       }
     ],
     "anchorExample": "A parts dealer holds these purchases: beginning inventory 100 units at $10 ($1,000), then buys 200 units at $12 ($2,400), then 200 units at $14 ($2,800). Goods available: 500 units costing $6,200. During the period it sells 350 units, leaving 150 in ending inventory. FIFO cost of goods sold: 100 × $10 + 200 × $12 + 50 × $14 = $1,000 + $2,400 + $700 = $4,100. Ending inventory: 150 × $14 = $2,100. Check: $4,100 + $2,100 = $6,200. LIFO cost of goods sold: 200 × $14 + 150 × $12 = $2,800 + $1,800 = $4,600. Ending inventory: 100 × $10 + 50 × $12 = $1,000 + $600 = $1,600. Check: $4,600 + $1,600 = $6,200. Weighted average: average cost = $6,200 / 500 = $12.40 per unit. Cost of goods sold: 350 × $12.40 = $4,340. Ending inventory: 150 × $12.40 = $1,860. Check: $4,340 + $1,860 = $6,200. LIFO reserve in this period: $2,100 − $1,600 = $500. Prices rose all period, so the pattern is exact: LIFO reports $500 more cost of goods sold and $500 less profit before tax than FIFO, and pays less tax. Nothing physical differed at all.",
@@ -154,12 +174,15 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Capitalize costs that get the asset ready for its intended use: purchase price, freight, installation, testing, and site preparation. Expense costs that merely maintain the asset: routine repairs, cleaning, and minor parts.",
-      "A major overhaul or component replacement that extends life, increases capacity, or improves efficiency is capitalized, because it creates future benefit beyond the original plan.",
+      "A major overhaul or component replacement that extends life or adds capacity is capitalized, because it creates future benefit beyond the original plan.",
       "Depreciable base is cost minus salvage value. Land is not depreciated. Construction in progress is not depreciated until the asset is placed in service.",
       "Straight line spreads the base evenly. Double declining balance applies a fixed rate (twice the straight line rate) to the shrinking book value and ignores salvage in the yearly calculation, never letting book value fall below salvage. Units of production ties depreciation to actual output.",
       "Method choice is an earnings pattern choice: declining balance front loads expense, straight line levels it, units of production follows activity. Total depreciation over the life is the same depreciable base under all three.",
       "Changes in useful life or salvage value are changes in estimate: applied prospectively over the remaining life, with no restatement of prior years and no going back to fix earlier depreciation.",
-      "Fully depreciated assets still in use stay on the books at cost and accumulated depreciation until they are retired or sold."
+      "Component depreciation: big assets are really bundles. An airframe, its engines, and its seats have very different lives, so each component gets its own depreciation schedule instead of pretending the whole asset ages as one.",
+      "Where depreciation lands matters: depreciation on factory machines is a product cost that pools into inventory and reaches the income statement inside cost of goods sold only when the goods sell. Depreciation on the headquarters building is a period expense, straight to the income statement. Same word, two different roads, and the road decides when profit feels it.",
+      "Fully depreciated assets still in use stay on the books at cost and accumulated depreciation until they are retired or sold.",
+      "Reading the fleet: analysts compare accumulated depreciation with total asset cost to estimate how old a company's asset base is. A fleet running near fully depreciated is a fleet whose replacement spending is coming, a future cash demand that never appears in this year's depreciation line."
     ],
     "keyTerms": [
       {
@@ -185,6 +208,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Change in estimate",
         "definition": "a revision of life or salvage based on new information, applied prospectively only."
+      },
+      {
+        "term": "Component depreciation",
+        "definition": "depreciating the significant parts of a large asset separately, each on its own life and schedule."
       }
     ],
     "anchorExample": "A machine costs $60,000, with an estimated salvage value of $6,000 and a six year life. Depreciable base: $60,000 − $6,000 = $54,000. Straight line: $54,000 / 6 = $9,000 per year. Double declining balance: the rate is 2 / 6 = one third of book value. Year 1: $60,000 × 1/3 = $20,000, leaving a book value of $40,000. Year 2: $40,000 × 1/3 = $13,333, leaving $26,667. Salvage is not subtracted first under this method; it only acts as a floor. Units of production: expected lifetime output is 90,000 units, so the rate is $54,000 / 90,000 = $0.60 per unit. A year producing 12,000 units records 12,000 × $0.60 = $7,200. Change in estimate: after two years of straight line, accumulated depreciation is $18,000 and book value is $42,000. Management revises the remaining life to seven more years and salvage to $7,000. New yearly depreciation: ($42,000 − $7,000) / 7 = $5,000 per year, starting now. The first two years are never restated.",
@@ -204,6 +231,9 @@ export const LESSONS: Lesson[] = [
       "Step 2, measurement: if the test fails, the impairment loss is carrying value minus fair value, and the written down amount becomes the new cost basis. Under US GAAP the loss is never written back up if value recovers.",
       "Assets held for sale are measured at the lower of carrying value or fair value less cost to sell, and depreciation stops while they are held for sale.",
       "Disposals: remove the asset's cost and its accumulated depreciation, record what was received, and report the difference between proceeds and book value as a gain or loss. A sale, an abandonment, and a trade in all follow this shape.",
+      "Abandonment has its own wrinkle: an asset to be abandoned keeps being depreciated, on a shortened life, until the day it actually stops being used. Calling something abandoned does not let a company dump its remaining cost into one dramatic quarter.",
+      "Goodwill plays by different rules entirely: it is tested for impairment at least annually at the reporting unit level, with its own one step comparison. Do not drag the two step test onto it.",
+      "The undiscounted screen has a consequence readers should expect: an asset can be worth far less than its carrying value on the open market and still record no impairment, as long as using it generates enough raw cash to cover the books, so write downs tend to arrive late and in clusters. International rules differ on the exit: IFRS allows an impairment to reverse if value recovers; US rules forbid it.",
       "A write down is not a cash event. It is the accounting system admitting that past spending will not be recovered, and it cuts future depreciation because the basis shrank."
     ],
     "keyTerms": [
@@ -230,6 +260,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Book value (carrying value)",
         "definition": "cost minus accumulated depreciation and any impairment losses."
+      },
+      {
+        "term": "Goodwill",
+        "definition": "the intangible premium recorded when one company buys another; it is not run through the two step impairment test, but tested at least annually at the reporting unit level with its own one step comparison."
       }
     ],
     "anchorExample": "A production line has a carrying value of $500,000. Management's best estimate of its future undiscounted cash flows is $420,000, and its fair value is $360,000. Step 1: $420,000 of expected cash flows is less than the $500,000 carrying value. The asset fails the recoverability test. Step 2: impairment loss = $500,000 − $360,000 = $140,000. The line is written down to $360,000, its new basis. Contrast: if the undiscounted cash flows had been $520,000, there would be no impairment at all, even with fair value at $360,000, because the line will still earn back its carrying value in use. Disposal check: equipment costing $40,000 with accumulated depreciation of $28,000 has a book value of $12,000. Sold for $15,000, the gain is $15,000 − $12,000 = $3,000. Sold for $9,000, the loss is $12,000 − $9,000 = $3,000.",
@@ -250,7 +284,9 @@ export const LESSONS: Lesson[] = [
       "Finance lease expense is front loaded: interest on the liability plus straight line amortization of the ROU asset is highest in year one and falls each year, like a loan plus depreciation.",
       "Operating lease expense is a single straight line cost each period, even though the balance sheet still carries the asset and liability. The liability shrinks by payments minus the interest portion, and the ROU asset is the plug that keeps the expense level.",
       "Total cash paid over the lease is identical under both classifications. Only the expense pattern and the statement geography differ, which is why classification fights are about reported numbers, not economics.",
-      "Short term leases of 12 months or less can stay off the balance sheet by election, but the lease term includes renewal periods the lessee is reasonably certain to exercise, so serial 11 month leases on a location the business plainly needs do not escape."
+      "Short term leases of 12 months or less can stay off the balance sheet by election, but the lease term includes renewal periods the lessee is reasonably certain to exercise, so serial 11 month leases on a location the business plainly needs do not escape.",
+      "Sale and leaseback: a company sells an asset, often its headquarters, books the cash, and leases the building back for decades. The gain on the sale is real, but so is the new liability; readers who celebrate the cash without reading the lease note are reading half a transaction.",
+      "The lessor side of all this mirrors the same classification logic, with sales type and direct financing leases replacing the lessee's labels."
     ],
     "keyTerms": [
       {
@@ -276,9 +312,13 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Lease term",
         "definition": "the noncancellable period plus renewal or termination options whose exercise is reasonably certain."
+      },
+      {
+        "term": "Sale and leaseback",
+        "definition": "selling an asset and immediately leasing it back from the buyer, converting ownership into a long term lease obligation."
       }
     ],
-    "anchorExample": "A company leases equipment for three years at $10,000 per year, paid at each year end. The discount rate is 5 percent. Present value of the payments: the annuity factor for 5 percent and 3 years is 2.72325, so the lease liability and ROU asset at commencement are $10,000 × 2.72325 = $27,232. Finance lease, year 1: interest = $27,232 × 5 percent = $1,362. ROU amortization = $27,232 / 3 = $9,077. Total year 1 expense = $1,362 + $9,077 = $10,439. Liability after the first $10,000 payment: $27,232 + $1,362 − $10,000 = $18,594. Operating lease, year 1: a single expense of total payments divided by the term: $30,000 / 3 = $10,000. Same lease, same cash: the finance lease reports $10,439 of expense in year 1 and less later; the operating lease reports $10,000 every year. By year 3 the finance lease total falls below $10,000, and the three year totals match at $30,000 of payments plus the interest the discounting embedded.",
+    "anchorExample": "A company leases equipment for three years at $10,000 per year, paid at each year end. The discount rate is 5 percent. Present value of the payments: the annuity factor for 5 percent and 3 years is 2.72325, so the lease liability and ROU asset at commencement are $10,000 × 2.72325 = $27,232. Finance lease, year 1: interest = $27,232 × 5 percent = $1,362. ROU amortization = $27,232 / 3 = $9,077. Total year 1 expense = $1,362 + $9,077 = $10,439. Liability after the first $10,000 payment: $27,232 + $1,362 − $10,000 = $18,594. Operating lease, year 1: a single expense of total payments divided by the term: $30,000 / 3 = $10,000. Same lease, same cash: the finance lease reports $10,439 of expense in year 1 and less later; the operating lease reports $10,000 every year. By year 3 the finance lease total falls below $10,000, and across the whole lease both classifications account for the same cash: the three year totals match at $30,000 of payments.",
     "walkAway": [
       "ASC 842 puts both lease types on the balance sheet. Classification now changes the income statement pattern, not whether the lease appears.",
       "The liability is present value, never the sum of the payments. Discounting is the whole measurement.",
@@ -296,7 +336,8 @@ export const LESSONS: Lesson[] = [
       "The effective interest method: each period, interest expense equals the carrying value times the market rate. Cash interest equals face times the stated rate. The difference amortizes the premium or discount, and the carrying value walks toward face value at maturity.",
       "On a discount bond, expense exceeds cash paid and the carrying value climbs. On a premium bond, expense is less than cash paid and the carrying value falls. Straight line amortization exists but the effective interest method is the required default because it keeps the effective rate constant.",
       "Early extinguishment: if debt is retired before maturity, the gain or loss is the carrying value minus the price paid to retire it. Paying less than carrying value books a gain, which usually means the company's credit or market rates moved against the bondholders.",
-      "Current versus long term: the portion of principal due within a year is a current liability, and debt covenant violations can force the whole balance into current, which is why covenants are disclosed and watched."
+      "Current versus long term: the portion of principal due within a year is a current liability, and debt covenant violations can force the whole balance into current, which is why covenants are disclosed and watched.",
+      "Reading the debt footnote: the maturity ladder shows which years the principal comes due, and a wall of maturities in one year is a refinancing risk no ratio captures. The rate column separates fixed from floating, telling you whose problem rising rates become. Issuance costs, the legal and underwriting fees of borrowing, ride on the balance sheet as a reduction of the debt and amortize like a discount. Read the ladder, the rates, and the covenants together and you know not just what a company owes, but when it can hurt."
     ],
     "keyTerms": [
       {
@@ -326,6 +367,14 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Extinguishment",
         "definition": "retiring debt before or at maturity, producing a gain or loss for the difference between the price paid and the carrying value."
+      },
+      {
+        "term": "Maturity ladder",
+        "definition": "the schedule in the debt footnote showing how much principal comes due in each future year."
+      },
+      {
+        "term": "Issuance costs",
+        "definition": "the legal and underwriting fees of issuing debt, recorded as a reduction of the debt balance and amortized like a discount."
       }
     ],
     "anchorExample": "A company issues $100,000 of three year bonds with an 8 percent stated rate, interest paid annually. The market rate for similar debt is 10 percent. Cash interest each year: $100,000 × 8 percent = $8,000. Issue price: $8,000 × 2.48685 (annuity factor, 10 percent, 3 years) + $100,000 × 0.75131 (present value factor) = $19,895 + $75,131 = $95,026. The discount is $100,000 − $95,026 = $4,974. Year 1 interest expense: $95,026 × 10 percent = $9,503. Cash paid is $8,000, so discount amortized is $9,503 − $8,000 = $1,503, and the new carrying value is $95,026 + $1,503 = $96,529. Straight line would have amortized $4,974 / 3 = $1,658 a year and reported a different expense each year relative to the balance, which is why the effective interest method is preferred: the 10 percent rate stays exact. Early retirement: after year 1 the company repurchases the bonds at 95, paying $95,000. Gain on extinguishment: $96,529 − $95,000 = $1,529.",
@@ -376,6 +425,10 @@ export const LESSONS: Lesson[] = [
       {
         "term": "Basic earnings per share",
         "definition": "net income available to common shareholders divided by weighted average common shares outstanding."
+      },
+      {
+        "term": "Diluted earnings per share",
+        "definition": "earnings per share computed as if dilutive securities (options, warrants, and convertible bonds) had all turned into shares; always the lower, more conservative figure next to basic EPS."
       }
     ],
     "anchorExample": "A company issues 10,000 shares of $1 par common stock at $12 per share. Cash received: 10,000 × $12 = $120,000. Common stock: 10,000 × $1 = $10,000. APIC: $120,000 − $10,000 = $110,000. Treasury purchase: the company buys back 1,000 of its shares at $15. Treasury stock (contra equity) = 1,000 × $15 = $15,000, and equity falls by that amount. The shares are still issued, but no longer outstanding. Treasury reissue: it resells 400 of those shares at $18. Cash: 400 × $18 = $7,200. Treasury stock credited at cost: 400 × $15 = $6,000. The $1,200 excess goes to APIC from treasury stock. No gain is reported, even though the company took in more than it paid. Cash dividend: with 20,000 shares outstanding, a $0.50 dividend totals 20,000 × $0.50 = $10,000, recorded as a liability on the declaration date. Stock dividend: a 10 percent stock dividend on 20,000 shares issues 2,000 shares. At a $25 market price, $50,000 moves out of retained earnings: $2,000 to common stock (2,000 × $1 par) and $48,000 to APIC. Total equity is unchanged. EPS: net income $500,000, preferred dividends $20,000, weighted average shares 120,000. EPS = ($500,000 − $20,000) / 120,000 = $480,000 / 120,000 = $4.00 per share.",
@@ -391,8 +444,9 @@ export const LESSONS: Lesson[] = [
     "youtubeId": null,
     "coreConcepts": [
       "Earnings quality is how faithfully reported profit reflects the underlying cash economics of the business. High quality earnings are backed by operating cash flow, repeat period after period, and survive conservative accounting choices.",
-      "The first test is divergence: compare net income with cash flow from operations over several periods. Persistent profit well above operating cash flow means accruals are doing heavy lifting, and accruals reverse eventually.",
+      "The first test is divergence: compare net income with cash flow from operations over three or more years. Persistent profit well above operating cash flow means accruals are doing heavy lifting, and accruals reverse eventually.",
       "Receivables growing much faster than revenue is the classic companion flag: it suggests revenue is being booked earlier or more aggressively than customers are paying.",
+      "Inventory growing faster than sales is the twin gauge: receivables and inventory swelling together while revenue crawls is the fingerprint of stuffing and overproduction.",
       "Channel stuffing: shipping unordered or excessive product to distributors near period end to book revenue now. The revenue reverses through returns and dead demand in later periods, and receivables balloon first.",
       "Cookie jar reserves: over-accruing a liability (warranty, restructuring, loan losses) in a strong year, then quietly releasing it into income in a weak year. The reserve is the jar; the release is the cookie.",
       "Big bath: loading every possible write off and charge into one already bad year, often under a new CEO, so future years start from a cleared deck and look like a turnaround.",
@@ -433,7 +487,8 @@ export const LESSONS: Lesson[] = [
     "walkAway": [
       "Cash is the lie detector: profit that never turns into operating cash flow over several periods is a claim, not a result.",
       "The three classic games each have a fingerprint: channel stuffing shows in receivables, cookie jars show in reserves that fall in bad years, and big baths show in one enormous \"one time\" charge under new management.",
-      "Earnings management lives on a spectrum from legitimate estimate choices to fraud. Your job as a reader is to locate a company on it with evidence, not vibes."
+      "Earnings management lives on a spectrum from legitimate estimate choices to fraud. Your job as a reader is to locate a company on it with evidence, not vibes.",
+      "Run the routine every time: three years minimum, receivables versus revenue, inventory versus sales, and reserves in bad years. Quality is a trend, never a single year."
     ]
   }
 ];
