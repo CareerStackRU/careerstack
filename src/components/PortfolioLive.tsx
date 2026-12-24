@@ -1,12 +1,21 @@
 import Link from "next/link";
 import Card from "./Card";
 import Button from "./Button";
+import type { CatalogItem } from "./CatalogCard";
 import {
   certificationHref,
   getCertification,
   getProject,
   projectHref,
 } from "@/data/catalog";
+import {
+  getMajorCertification,
+  getMajorProject,
+  majorCatalogs,
+  majorCertificationHref,
+  majorKeys,
+  majorProjectHref,
+} from "@/data/majors";
 import type { Profile } from "@/lib/auth";
 
 export type ProgressRow = {
@@ -14,6 +23,66 @@ export type ProgressRow = {
   item_slug: string;
   status: "started" | "completed";
 };
+
+/** Steps finished out of the pathway total, per certification slug. */
+export type CertProgressMap = Record<string, { done: number; total: number }>;
+
+type ResolvedItem = {
+  row: ProgressRow;
+  item: CatalogItem;
+  majorName: string;
+  href: string;
+};
+
+/**
+ * A progress row names only a slug, so resolve it against EVERY
+ * catalog: Supply Chain lives in data/catalog, the other four majors
+ * in data/majors. Slugs are unique across all five catalogs. A row
+ * whose slug is in no catalog cannot be rendered honestly (no title,
+ * no link), so it is skipped, the same as before.
+ */
+function resolveProject(row: ProgressRow): ResolvedItem | null {
+  const sc = getProject(row.item_slug);
+  if (sc) {
+    return { row, item: sc, majorName: "Supply Chain", href: projectHref(sc) };
+  }
+  for (const key of majorKeys) {
+    const item = getMajorProject(key, row.item_slug);
+    if (item) {
+      return {
+        row,
+        item,
+        majorName: majorCatalogs[key].name,
+        href: majorProjectHref(key, item),
+      };
+    }
+  }
+  return null;
+}
+
+function resolveCertification(row: ProgressRow): ResolvedItem | null {
+  const sc = getCertification(row.item_slug);
+  if (sc) {
+    return {
+      row,
+      item: sc,
+      majorName: "Supply Chain",
+      href: certificationHref(sc),
+    };
+  }
+  for (const key of majorKeys) {
+    const item = getMajorCertification(key, row.item_slug);
+    if (item) {
+      return {
+        row,
+        item,
+        majorName: majorCatalogs[key].name,
+        href: majorCertificationHref(key, item),
+      };
+    }
+  }
+  return null;
+}
 
 /**
  * The REAL portfolio (accounts chunk), rendered on the server from
@@ -25,21 +94,23 @@ export type ProgressRow = {
 export default function PortfolioLive({
   profile,
   progress,
+  certProgress,
 }: {
   profile: Profile;
   progress: ProgressRow[];
+  certProgress?: CertProgressMap;
 }) {
   const startedProjects = progress
     .filter((r) => r.item_type === "project")
-    .map((r) => ({ row: r, item: getProject(r.item_slug) }))
-    .filter((x) => x.item);
+    .map(resolveProject)
+    .filter((x) => x !== null);
   const startedCerts = progress
     .filter((r) => r.item_type === "certification")
-    .map((r) => ({ row: r, item: getCertification(r.item_slug) }))
-    .filter((x) => x.item);
+    .map(resolveCertification)
+    .filter((x) => x !== null);
   const earnedBullets = startedProjects
-    .filter((x) => x.row.status === "completed" && x.item?.resumeLine)
-    .map((x) => x.item!.resumeLine!);
+    .filter((x) => x.row.status === "completed" && x.item.resumeLine)
+    .map((x) => x.item.resumeLine!);
 
   const identityLine = [profile.school, profile.major, profile.grad_year]
     .filter(Boolean)
@@ -76,14 +147,14 @@ export default function PortfolioLive({
         </Card>
       ) : (
         <div className="mt-4 flex flex-col gap-3">
-          {startedProjects.map(({ row, item }) => (
+          {startedProjects.map(({ row, item, href }) => (
             <Card key={row.item_slug} className="p-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <p className="text-[15px] font-bold text-cs-navy">
-                    {item!.title}
+                    {item.title}
                   </p>
-                  <p className="text-sm text-cs-gray-dark/60">{item!.tool}</p>
+                  <p className="text-sm text-cs-gray-dark/60">{item.tool}</p>
                 </div>
                 <span
                   className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
@@ -96,7 +167,7 @@ export default function PortfolioLive({
                 </span>
               </div>
               <div className="mt-3">
-                <Button href={projectHref(item!)} size="sm" variant="secondary">
+                <Button href={href} size="sm" variant="secondary">
                   {row.status === "completed" ? "Review project" : "Continue project"}
                 </Button>
               </div>
@@ -123,16 +194,24 @@ export default function PortfolioLive({
         </Card>
       ) : (
         <div className="mt-4 flex flex-col gap-3">
-          {startedCerts.map(({ row, item }) => (
+          {startedCerts.map(({ row, item, majorName, href }) => {
+            const steps =
+              row.status === "started" ? certProgress?.[row.item_slug] : undefined;
+            return (
             <Card key={row.item_slug} className="p-5">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>
                   <p className="text-[15px] font-bold text-cs-navy">
-                    {item!.title}
+                    {item.title}
                   </p>
                   <p className="text-sm text-cs-gray-dark/60">
-                    Supply Chain certification
+                    {majorName} certification
                   </p>
+                  {steps && steps.total > 0 && (
+                    <p className="text-sm text-cs-gray-dark/60">
+                      {steps.done} of {steps.total} steps complete
+                    </p>
+                  )}
                 </div>
                 <span
                   className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
@@ -146,7 +225,7 @@ export default function PortfolioLive({
               </div>
               <div className="mt-3">
                 <Button
-                  href={certificationHref(item!)}
+                  href={href}
                   size="sm"
                   variant="secondary"
                 >
@@ -154,7 +233,8 @@ export default function PortfolioLive({
                 </Button>
               </div>
             </Card>
-          ))}
+            );
+          })}
         </div>
       )}
 
