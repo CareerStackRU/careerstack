@@ -92,7 +92,7 @@ function foundationsRoadmap(
 
 const financeCertifications: CatalogItem[] = [
   {
-    title: "CareerStack Certificate in Finance Foundations",
+    title: "Certificate in Finance Foundations",
     slug: "finance-foundations",
     description: [
       "Learn how money, markets, and valuation work,",
@@ -102,7 +102,7 @@ const financeCertifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <ChartIcon className={iconClass} />,
     overview:
-      "The starting point for the Finance track. The CareerStack Certificate in Finance Foundations teaches the core machinery of finance in order: how money and markets work, how to read the three financial statements, the ratios analysts compute first, time value of money, valuation, portfolios, and the decisions companies make with all of it. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Finance track. The Certificate in Finance Foundations teaches the core machinery of finance in order: how money and markets work, how to read the three financial statements, the ratios analysts compute first, time value of money, valuation, portfolios, and the decisions companies make with all of it. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "How money moves through markets, and why a dollar today beats a dollar next year",
       "The three financial statements, and how they link together",
@@ -164,11 +164,11 @@ const financeCertifications: CatalogItem[] = [
         "time value of money, valuation, and how markets work",
         "portfolios, corporate finance decisions, and personal finance",
       ],
-      "CareerStack Certificate in Finance Foundations",
+      "Certificate in Finance Foundations",
     ),
   },
   {
-    title: "CareerStack Certificate in Financial Statement Analysis and Modeling",
+    title: "Certificate in Financial Statement Analysis and Modeling",
     slug: "financial-statement-analysis-and-modeling",
     description: [
       "Go past reading statements to modeling them,",
@@ -178,7 +178,7 @@ const financeCertifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardListIcon className={iconClass} />,
     overview:
-      "The intermediate step in the Finance track, taken after the CareerStack Certificate in Finance Foundations. This certificate goes from reading statements to working them: normalizing reported earnings, decomposing returns with DuPont, then building a real three-statement model in Excel, income statement, balance sheet, and cash flow statement linked so the model has to balance, and finishing with forecasting, scenarios, and a first valuation read off your own model. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This is a CareerStack course completion certificate; it is not the FMVA designation, and it does not prepare you for the FMVA, CFA, or CFP exams.",
+      "The intermediate step in the Finance track, taken after the Certificate in Finance Foundations. This certificate goes from reading statements to working them: normalizing reported earnings, decomposing returns with DuPont, then building a real three-statement model in Excel, income statement, balance sheet, and cash flow statement linked so the model has to balance, and finishing with forecasting, scenarios, and a first valuation read off your own model. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This is a CareerStack course completion certificate; it is not the FMVA designation, and it does not prepare you for the FMVA, CFA, or CFP exams.",
     highlights: [
       "Normalizing earnings: removing one-time items, after tax, before you analyze anything",
       "DuPont decomposition, common-size statements, and the cash conversion cycle",
@@ -240,11 +240,11 @@ const financeCertifications: CatalogItem[] = [
         "building the three linked statements",
         "forecasting, scenarios, and reading a decision off the model",
       ],
-      "CareerStack Certificate in Financial Statement Analysis and Modeling",
+      "Certificate in Financial Statement Analysis and Modeling",
     ),
   },
   {
-    title: "CareerStack Certificate in Investment and Portfolio Analysis",
+    title: "Certificate in Investment and Portfolio Analysis",
     slug: "investment-and-portfolio-analysis",
     description: [
       "Analyze securities and build portfolios,",
@@ -316,7 +316,7 @@ const financeCertifications: CatalogItem[] = [
         "portfolio theory, allocation, and hedging",
         "behavioral finance, performance measurement, and the capstone review",
       ],
-      "CareerStack Certificate in Investment and Portfolio Analysis",
+      "Certificate in Investment and Portfolio Analysis",
     ),
   },
 ];
@@ -450,7 +450,7 @@ const financeProjects: CatalogItem[] = [
 
 const accountingCertifications: CatalogItem[] = [
   {
-    title: "CareerStack Certificate in Accounting Foundations",
+    title: "Certificate in Accounting Foundations",
     slug: "accounting-foundations",
     description: [
       "Learn the language of business, debits and credits,",
@@ -460,7 +460,7 @@ const accountingCertifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <CalculatorIcon className={iconClass} />,
     overview:
-      "The starting point for the Accounting track. The CareerStack Certificate in Accounting Foundations teaches accounting the way the work actually flows: what accounting is, the cycle that turns transactions into statements, debits and credits, then each of the three statements in depth, and finally the professional layer, reading a real 10-K, internal controls, and audit and tax basics. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This certificate teaches foundations; it does not prepare or qualify anyone for the CPA exam or any license.",
+      "The starting point for the Accounting track. The Certificate in Accounting Foundations teaches accounting the way the work actually flows: what accounting is, the cycle that turns transactions into statements, debits and credits, then each of the three statements in depth, and finally the professional layer, reading a real 10-K, internal controls, and audit and tax basics. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This certificate teaches foundations; it does not prepare or qualify anyone for the CPA exam or any license.",
     highlights: [
       "The accounting equation and who actually uses financial information",
       "The accounting cycle, from transaction to finished statements",
@@ -522,11 +522,11 @@ const accountingCertifications: CatalogItem[] = [
         "the income statement, the balance sheet, and the cash flow statement",
         "reading a 10-K, internal controls, and audit and tax foundations",
       ],
-      "CareerStack Certificate in Accounting Foundations",
+      "Certificate in Accounting Foundations",
     ),
   },
   {
-    title: "CareerStack Certificate in Financial Reporting in Depth",
+    title: "Certificate in Financial Reporting in Depth",
     slug: "financial-reporting-in-depth",
     description: [
       "Learn the harder reporting rules, revenue, leases,",
@@ -536,7 +536,7 @@ const accountingCertifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ClipboardListIcon className={iconClass} />,
     overview:
-      "The intermediate step in the Accounting track, taken after the CareerStack Certificate in Accounting Foundations. Foundations taught the statements; this certificate teaches the harder rules that produce them: the five-step revenue recognition model and its judgment calls, inventory methods and their effects, depreciation and impairment choices, leases under ASC 842, bond premiums and discounts, earnings per share, and finally earnings quality, reading statements the way someone hunting for managed numbers reads them. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This certificate teaches intermediate reporting literacy; it does not prepare or qualify anyone for the CPA or CMA exams or any license.",
+      "The intermediate step in the Accounting track, taken after the Certificate in Accounting Foundations. Foundations taught the statements; this certificate teaches the harder rules that produce them: the five-step revenue recognition model and its judgment calls, inventory methods and their effects, depreciation and impairment choices, leases under ASC 842, bond premiums and discounts, earnings per share, and finally earnings quality, reading statements the way someone hunting for managed numbers reads them. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This certificate teaches intermediate reporting literacy; it does not prepare or qualify anyone for the CPA or CMA exams or any license.",
     highlights: [
       "The five-step revenue model run on a bundled contract, price allocated by standalone selling prices",
       "The classic revenue judgment calls: gross vs. net, variable consideration, returns, bill-and-hold",
@@ -598,11 +598,11 @@ const accountingCertifications: CatalogItem[] = [
         "long-lived assets, impairment, and leases",
         "debt and equity reporting, EPS, and earnings quality",
       ],
-      "CareerStack Certificate in Financial Reporting in Depth",
+      "Certificate in Financial Reporting in Depth",
     ),
   },
   {
-    title: "CareerStack Certificate in Audit, Controls, and Forensic Accounting",
+    title: "Certificate in Audit, Controls, and Forensic Accounting",
     slug: "audit-controls-and-forensic-accounting",
     description: [
       "Learn how audits actually work, evidence, sampling,",
@@ -674,7 +674,7 @@ const accountingCertifications: CatalogItem[] = [
         "testing controls, the fraud triangle, and fraud schemes",
         "forensic techniques, audit analytics, and how real cases were caught",
       ],
-      "CareerStack Certificate in Audit, Controls, and Forensic Accounting",
+      "Certificate in Audit, Controls, and Forensic Accounting",
     ),
   },
 ];
@@ -805,7 +805,7 @@ const accountingProjects: CatalogItem[] = [
 
 const marketingCertifications: CatalogItem[] = [
   {
-    title: "CareerStack Certificate in Marketing Foundations",
+    title: "Certificate in Marketing Foundations",
     slug: "marketing-foundations",
     description: [
       "Learn how marketing actually works, customers, brand,",
@@ -815,7 +815,7 @@ const marketingCertifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <MegaphoneIcon className={iconClass} />,
     overview:
-      "The starting point for the Marketing track. The CareerStack Certificate in Marketing Foundations teaches the discipline in the order the work happens: what marketing is, how to know the customer, brand, research that answers a real question, the digital channels and what each is for, then the analytics, campaign craft, and ethics that separate professionals from posters. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Marketing track. The Certificate in Marketing Foundations teaches the discipline in the order the work happens: what marketing is, how to know the customer, brand, research that answers a real question, the digital channels and what each is for, then the analytics, campaign craft, and ethics that separate professionals from posters. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "What marketing is beyond promotion: value, exchange, and the four Ps as a working checklist",
       "Segmentation, targeting, and positioning, and writing a positioning statement",
@@ -877,11 +877,11 @@ const marketingCertifications: CatalogItem[] = [
         "market research, digital channels, and social media marketing",
         "marketing analytics, campaigns, and ethics and claims",
       ],
-      "CareerStack Certificate in Marketing Foundations",
+      "Certificate in Marketing Foundations",
     ),
   },
   {
-    title: "CareerStack Certificate in Digital Marketing and Analytics",
+    title: "Certificate in Digital Marketing and Analytics",
     slug: "digital-marketing-and-analytics",
     description: [
       "Learn how digital channels actually work, ad auctions,",
@@ -891,7 +891,7 @@ const marketingCertifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <ChartIcon className={iconClass} />,
     overview:
-      "The intermediate step in the Marketing track, taken after the CareerStack Certificate in Marketing Foundations. Foundations taught the discipline; this certificate teaches the digital machinery underneath it: how ad auctions really price a click, search advertising built on intent, paid social and programmatic buying, how search engines rank, content run as a system, email lifecycle marketing, and then the measurement layer, social analytics, clean A/B testing, and attribution with its over-claiming named. The mechanics transfer across platforms, so this certificate names no platform and is not a Google or Meta credential. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
+      "The intermediate step in the Marketing track, taken after the Certificate in Marketing Foundations. Foundations taught the discipline; this certificate teaches the digital machinery underneath it: how ad auctions really price a click, search advertising built on intent, paid social and programmatic buying, how search engines rank, content run as a system, email lifecycle marketing, and then the measurement layer, social analytics, clean A/B testing, and attribution with its over-claiming named. The mechanics transfer across platforms, so this certificate names no platform and is not a Google or Meta credential. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "Ad auctions: bid times quality sets the rank, and the winner pays the runner-up's price",
       "Search campaigns structured around intent, match types, negatives, and the search terms report",
@@ -953,11 +953,11 @@ const marketingCertifications: CatalogItem[] = [
         "SEO, content systems, and email lifecycle marketing",
         "social analytics, A/B testing, and attribution honesty",
       ],
-      "CareerStack Certificate in Digital Marketing and Analytics",
+      "Certificate in Digital Marketing and Analytics",
     ),
   },
   {
-    title: "CareerStack Certificate in Brand Strategy and Campaign Leadership",
+    title: "Certificate in Brand Strategy and Campaign Leadership",
     slug: "brand-strategy-and-campaign-leadership",
     description: [
       "Lead brand and campaign decisions, architecture,",
@@ -1029,7 +1029,7 @@ const marketingCertifications: CatalogItem[] = [
         "pricing, integrated campaign planning, and setting the budget",
         "leading agencies, in-flight budget management, and measuring brand over time",
       ],
-      "CareerStack Certificate in Brand Strategy and Campaign Leadership",
+      "Certificate in Brand Strategy and Campaign Leadership",
     ),
   },
 ];
@@ -1166,7 +1166,7 @@ const marketingProjects: CatalogItem[] = [
 
 const managementCertifications: CatalogItem[] = [
   {
-    title: "CareerStack Certificate in Management Foundations",
+    title: "Certificate in Management Foundations",
     slug: "management-foundations",
     description: [
       "Learn what managers actually do, structure, motivation,",
@@ -1176,7 +1176,7 @@ const managementCertifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <PeopleIcon className={iconClass} />,
     overview:
-      "The starting point for the Management track. The CareerStack Certificate in Management Foundations teaches the generalist discipline honestly: what managers do, how companies are structured, motivation and behavior at work with the famous theories' limits stated, teams and leadership, decisions and the biases that bend them, operations thinking, strategy, and the people processes. One difference from the other tracks, stated up front: management has no equivalent of a published company dataset to run, so its projects lean on government records about companies and public filings, and this certificate teaches students to read those records without overstating them. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Management track. The Certificate in Management Foundations teaches the generalist discipline honestly: what managers do, how companies are structured, motivation and behavior at work with the famous theories' limits stated, teams and leadership, decisions and the biases that bend them, operations thinking, strategy, and the people processes. One difference from the other tracks, stated up front: management has no equivalent of a published company dataset to run, so its projects lean on government records about companies and public filings, and this certificate teaches students to read those records without overstating them. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "The four functions of management, and the shift from doing work to getting results through others",
       "Org structure: division of labor, hierarchy, spans of control, and decision rights",
@@ -1238,11 +1238,11 @@ const managementCertifications: CatalogItem[] = [
         "teams, leadership, and decisions and bias",
         "operations thinking, strategy basics, and managing people processes",
       ],
-      "CareerStack Certificate in Management Foundations",
+      "Certificate in Management Foundations",
     ),
   },
   {
-    title: "CareerStack Certificate in Leading Teams and People",
+    title: "Certificate in Leading Teams and People",
     slug: "leading-teams-and-people",
     description: [
       "Lead people day to day, delegation, coaching,",
@@ -1252,7 +1252,7 @@ const managementCertifications: CatalogItem[] = [
     levelLabel: "Intermediate",
     icon: <NetworkIcon className={iconClass} />,
     overview:
-      "The intermediate step in the Management track, taken after the CareerStack Certificate in Management Foundations. Foundations covered the discipline at a first pass; this certificate goes deeper on the daily craft of leading teams and people: delegation calibrated by authority level, coaching that builds capability instead of dependence, hard conversations landed and documented, conflict diagnosed before it is treated, hiring run in depth, performance systems run fairly, meetings that earn their cost, projects run day to day, and change led through its adoption curve. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This is a certificate of completion in the people work every line manager does; it is not the ICPM Certified Supervisor credential, and it does not teach the HR profession's body of knowledge.",
+      "The intermediate step in the Management track, taken after the Certificate in Management Foundations. Foundations covered the discipline at a first pass; this certificate goes deeper on the daily craft of leading teams and people: delegation calibrated by authority level, coaching that builds capability instead of dependence, hard conversations landed and documented, conflict diagnosed before it is treated, hiring run in depth, performance systems run fairly, meetings that earn their cost, projects run day to day, and change led through its adoption curve. Short, ordered lessons with a timed check at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn. This is a certificate of completion in the people work every line manager does; it is not the ICPM Certified Supervisor credential, and it does not teach the HR profession's body of knowledge.",
     highlights: [
       "Delegation with the authority level named out loud, and reverse delegation coached, not absorbed",
       "Coaching conversations on the GROW structure, and development built into real assignments",
@@ -1314,11 +1314,11 @@ const managementCertifications: CatalogItem[] = [
         "conflict, hiring in depth, and performance systems",
         "meetings, running projects, and leading change",
       ],
-      "CareerStack Certificate in Leading Teams and People",
+      "Certificate in Leading Teams and People",
     ),
   },
   {
-    title: "CareerStack Certificate in Strategy and Operations Management",
+    title: "Certificate in Strategy and Operations Management",
     slug: "strategy-and-operations-management",
     description: [
       "Run strategy and operations at the top level,",
@@ -1390,7 +1390,7 @@ const managementCertifications: CatalogItem[] = [
         "operations strategy, quality systems, and financial literacy for managers",
         "change at scale, governance and ethics, and the capstone case",
       ],
-      "CareerStack Certificate in Strategy and Operations Management",
+      "Certificate in Strategy and Operations Management",
     ),
   },
 ];

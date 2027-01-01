@@ -21,7 +21,7 @@ export const DATASET_NOTE =
 /** Supply Chain certifications from the founder's hub sketch. */
 export const certifications: CatalogItem[] = [
   {
-    title: "CareerStack Certificate in Supply Chain Foundations",
+    title: "Certificate in Supply Chain Foundations",
     slug: "supply-chain-fundamentals",
     description: [
       "Learn the core principles of supply chain management,",
@@ -31,7 +31,7 @@ export const certifications: CatalogItem[] = [
     levelLabel: "Beginner",
     icon: <TruckIcon className={iconClass} />,
     overview:
-      "The starting point for the Supply Chain track. The CareerStack Certificate in Supply Chain Foundations walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
+      "The starting point for the Supply Chain track. The Certificate in Supply Chain Foundations walks the full flow of a supply chain, planning, sourcing, inventory, logistics, and delivery, in short, ordered lessons with a check on what you've learned at each stage. Finish the roadmap and pass the final exam to earn the certificate for your portfolio and LinkedIn.",
     highlights: [
       "How supply chains are structured, from suppliers to end customers",
       "The core ideas behind planning and demand forecasting",
@@ -113,12 +113,12 @@ export const certifications: CatalogItem[] = [
         title: "Final Exam",
         kind: "Final exam",
         detail:
-          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Supply Chain Foundations.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the Certificate in Supply Chain Foundations.",
       },
     ],
   },
   {
-    title: "CareerStack Certificate in Inventory Planning and Control",
+    title: "Certificate in Inventory Planning and Control",
     slug: "inventory-management",
     description: [
       "Master inventory tracking, control methods,",
@@ -213,12 +213,12 @@ export const certifications: CatalogItem[] = [
         title: "Final Exam",
         kind: "Final exam",
         detail:
-          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Inventory Planning and Control.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the Certificate in Inventory Planning and Control.",
       },
     ],
   },
   {
-    title: "CareerStack Certificate in Logistics and Distribution Management",
+    title: "Certificate in Logistics and Distribution Management",
     slug: "logistics-and-distribution",
     description: [
       "Understand logistics networks, transportation,",
@@ -313,7 +313,7 @@ export const certifications: CatalogItem[] = [
         title: "Final Exam",
         kind: "Final exam",
         detail:
-          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the CareerStack Certificate in Logistics and Distribution Management.",
+          "30 questions covering the full roadmap, 60 minutes, timed. Pass it to earn the Certificate in Logistics and Distribution Management.",
       },
     ],
   },
