@@ -49,32 +49,30 @@ const majorItems = [
     name: "Finance",
     line: "Projects & certifications",
     icon: <ChartIcon className="h-6 w-6" />,
-    live: false,
+    live: true,
     href: "/finance" as string | null,
   },
   {
     name: "Accounting",
     line: "Projects & certifications",
     icon: <CalculatorIcon className="h-6 w-6" />,
-    live: false,
+    live: true,
     href: "/accounting" as string | null,
   },
   {
-    // All four newer majors have in-development pages with previewable
-    // catalogs, so they link like Supply Chain does; the chip still
-    // says "Coming soon" because none of those tracks can be started
-    // yet. Only Supply Chain is live.
+    // All five majors are available (founder, Dec 31, 2026); every
+    // row carries the same dim blue "Select" chip.
     name: "Marketing",
     line: "Projects & certifications",
     icon: <MegaphoneIcon className="h-6 w-6" />,
-    live: false,
+    live: true,
     href: "/marketing" as string | null,
   },
   {
     name: "Management",
     line: "Projects & certifications",
     icon: <PeopleIcon className="h-6 w-6" />,
-    live: false,
+    live: true,
     href: "/management" as string | null,
   },
 ];
@@ -97,14 +95,8 @@ function MajorRow({
         </span>
         <span className="block text-sm text-cs-gray-dark/70">{item.line}</span>
       </span>
-      <span
-        className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${
-          item.live
-            ? "bg-cs-blue text-white"
-            : "bg-cs-gray-light text-cs-gray-dark/70"
-        }`}
-      >
-        {item.live ? "Live now" : "Coming soon"}
+      <span className="rounded-full bg-cs-light px-2.5 py-0.5 text-xs font-bold text-cs-blue">
+        Select
       </span>
     </>
   );

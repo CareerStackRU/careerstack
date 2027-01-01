@@ -15,19 +15,22 @@ import {
 /**
  * "Select a major", the homepage carousel from the founder's Nov 30
  * sketch. The centered major is featured: its selling bullets and a
- * Select button. Side majors are smaller peeks; majors that aren't live
- * say "Coming soon" and have no Select. Each major's projects and
+ * Select button. Side majors are smaller peeks with a dim blue
+ * "Select" chip; clicking one brings it to the center. All five
+ * majors are available (founder, Dec 31, 2026). Each major's projects and
  * certifications live on that major's own page, never on the homepage.
  */
 const majors = [
   {
     name: "Finance",
     icon: <ChartIcon className="h-8 w-8" />,
-    live: false,
-    href: null as string | null,
+    live: true,
+    href: "/finance" as string | null,
     tagline: "Markets, modeling, and valuation",
     bullets: [
-      "Projects and certifications for finance students are in the works.",
+      "Hands-on projects built on real company financials",
+      "Certifications that prove what you learned",
+      "A portfolio you can link on your resume and LinkedIn",
     ],
   },
   {
@@ -45,31 +48,37 @@ const majors = [
   {
     name: "Accounting",
     icon: <CalculatorIcon className="h-8 w-8" />,
-    live: false,
-    href: null as string | null,
+    live: true,
+    href: "/accounting" as string | null,
     tagline: "Audit, tax, and financial reporting",
     bullets: [
-      "Projects and certifications for accounting students are in the works.",
+      "Hands-on projects built on real company filings",
+      "Certifications that prove what you learned",
+      "A portfolio you can link on your resume and LinkedIn",
     ],
   },
   {
     name: "Marketing",
     icon: <MegaphoneIcon className="h-8 w-8" />,
-    live: false,
-    href: null as string | null,
+    live: true,
+    href: "/marketing" as string | null,
     tagline: "Brands, campaigns, and customer insight",
     bullets: [
-      "Projects and certifications for marketing students are in the works.",
+      "Hands-on projects built on real campaign data",
+      "Certifications that prove what you learned",
+      "A portfolio you can link on your resume and LinkedIn",
     ],
   },
   {
     name: "Management",
     icon: <PeopleIcon className="h-8 w-8" />,
-    live: false,
-    href: null as string | null,
+    live: true,
+    href: "/management" as string | null,
     tagline: "Leadership, teams, and operations",
     bullets: [
-      "Projects and certifications for management students are in the works.",
+      "Hands-on projects built on real company operations",
+      "Certifications that prove what you learned",
+      "A portfolio you can link on your resume and LinkedIn",
     ],
   },
 ];
@@ -101,14 +110,8 @@ export default function SelectMajor() {
         <span className="mt-2 block text-sm leading-relaxed text-cs-gray-dark/70">
           {major.tagline}
         </span>
-        <span
-          className={`mt-3 rounded-full px-2.5 py-0.5 text-xs font-bold ${
-            major.live
-              ? "bg-cs-blue text-white"
-              : "bg-cs-gray-light text-cs-gray-dark/70"
-          }`}
-        >
-          {major.live ? "Live now" : "Coming soon"}
+        <span className="mt-3 rounded-full bg-cs-light px-2.5 py-0.5 text-xs font-bold text-cs-blue">
+          Select
         </span>
       </Card>
     </button>
